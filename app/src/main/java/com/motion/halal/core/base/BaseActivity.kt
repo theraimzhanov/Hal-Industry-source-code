@@ -6,6 +6,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.Observer
 import com.motion.halal.utils.networkConnectivityChecker.NetworkConnectivityChecker
 import kotlinx.android.synthetic.main.activity_choose.*
+import kotlinx.android.synthetic.main.activity_home.*
 
 
 abstract class BaseActivity(private val layout: Int) :
@@ -33,16 +34,13 @@ abstract class BaseActivity(private val layout: Int) :
     }
 
     private fun showDisconnectState() {
-        connectionContainer.visibility = View.VISIBLE
-        containerTwo.visibility = View.INVISIBLE
+
     }
 
     private fun showConnectedState() {
-        if (connectionContainer != null) {
-            connectionContainer.visibility = View.INVISIBLE
-            containerTwo.visibility = View.VISIBLE
-        }
+
     }
 
     abstract fun setupUI()
+
 }
