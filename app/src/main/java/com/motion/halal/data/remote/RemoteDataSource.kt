@@ -1,0 +1,28 @@
+package com.motion.halal.data.remote
+
+
+import com.motion.halal.network.BaseDataSource
+import com.motion.halal.helper.Question
+import org.koin.dsl.module
+
+val remoteDataSourceModule = module {
+    factory { RemoteDataSource(get()) }
+}
+
+class RemoteDataSource(private val apiService: Service) : BaseDataSource() {
+
+
+    suspend fun postQuestion(question: Question) = getResult {
+        apiService.postQuestion(question)
+    }
+
+    suspend fun getQuestionById(id: Int) = getResult {
+        apiService.getQuestionById(id)
+    }
+
+    suspend fun getAllQuestion() = getResult {
+        apiService.getAllQuestions()
+    }
+
+
+}
