@@ -5,4 +5,5 @@
     <string name="text_country">Страна</string>
     <string name="text_next">Далее</string>
     <string name="text_language">Язык</string>
+    <string name="no_internet">No Internet</string>
 </resources>
