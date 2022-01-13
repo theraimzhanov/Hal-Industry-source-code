@@ -30,14 +30,17 @@ abstract class BaseFragment(private val layout: Int) :
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         setupUI()
+        setupObservers()
         NetworkConnectivityChecker.observe(viewLifecycleOwner, liveDataObserver)
     }
 
-
+    abstract fun setupObservers()
 
     open fun setupUI() {}
 
     abstract fun showConnectedState()
+
+
 
     open fun showDisconnectState() {}
 }
