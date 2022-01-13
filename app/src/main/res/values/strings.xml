@@ -6,4 +6,15 @@
     <string name="text_next">Далее</string>
     <string name="text_language">Язык</string>
     <string name="no_internet">No Internet</string>
+    <string name="glavnuy">Главный</string>
+    <string name="catolog">Каталог</string>
+    <string name="text_calendar_btn">Хижрий</string>
+    <string name="text_calendar_data">22 Мухаррам 1443</string>
+    <string name="text_beshim">Бешим</string>
+    <string name="text_time_namaz">13:02</string>
+    <string name="text_search">Поищи здесь</string>
+    <string name="hint_search">Поиск</string>
+    <string name="E_scanner">E кодды</string>
+    <string name="Izbrannoy">Избранное</string>
+    <string name="Zayavka">Заявки</string>
 </resources>
