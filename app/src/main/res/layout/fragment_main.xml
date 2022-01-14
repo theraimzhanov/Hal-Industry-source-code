@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#DEDEDE"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".ui.main.fragment.MainFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
 
 
     <androidx.appcompat.widget.Toolbar
@@ -21,8 +29,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="right"
-            android:layout_marginRight="15dp"
-            android:src="@drawable/scanner_btn" />
+            android:layout_marginEnd="@dimen/toolbar_end"
+            android:src="@drawable/scanner_btn"
+            tools:ignore="RtlHardcoded" />
 
         <ImageView
             android:padding="10dp"
@@ -126,7 +135,6 @@
                 android:layout_width="@dimen/text_beshim_width"
                 android:layout_height="wrap_content"
                 android:layout_above="@+id/data"
-                android:textSize="@dimen/text_btn_main"
                 android:layout_alignParentEnd="true"
                 android:layout_marginStart="@dimen/sevendp"
                 android:layout_marginTop="@dimen/margintop_text"
@@ -134,9 +142,10 @@
                 android:layout_marginBottom="@dimen/bottom_text"
                 android:layout_toEndOf="@+id/img_clock"
                 android:fontFamily="@font/ttv"
-                android:textStyle="normal"
                 android:text="@string/text_beshim"
-                android:textColor="#FFFFFF" />
+                android:textColor="#FFFFFF"
+                android:textSize="@dimen/text_btn_main"
+                android:textStyle="normal" />
 
             <TextView
                 android:id="@+id/data"
@@ -205,19 +214,16 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/ed_Iskat">
 
-
         <ImageView
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:src="@drawable/banner" />
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:src="@drawable/banner" />
 
     </RelativeLayout>
-
     <RelativeLayout
         android:id="@+id/E_cod"
         android:layout_width="@dimen/droup_text_btn"
         android:layout_height="60dp"
-        android:layout_marginTop="40dp"
+        android:layout_marginTop="35dp"
         android:background="@drawable/btn_shape"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -226,14 +232,7 @@
 
         <ImageView
             android:id="@+id/img_scan"
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:layout_alignParentStart="true"
-            android:layout_alignParentTop="true"
-            android:layout_alignParentBottom="true"
-            android:layout_marginStart="@dimen/padd_back"
-            android:layout_marginTop="9dp"
-            android:layout_marginBottom="11dp"
+            style="@style/main_img"
             android:src="@drawable/e_scan" />
 
         <TextView
@@ -245,24 +244,16 @@
             android:layout_marginStart="57dp"
             android:layout_marginTop="17dp"
             android:layout_marginEnd="195dp"
-            android:layout_marginBottom="19dp"
+            android:layout_marginBottom="@dimen/main_top"
             android:fontFamily="@font/ttv"
-            android:textStyle="normal"
             android:text="@string/E_scanner"
             android:textColor="#FFFFFF"
-            android:textSize="18dp" />
+            android:textSize="18dp"
+            android:textStyle="normal" />
 
         <ImageView
             android:id="@+id/img_vector"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_alignParentTop="true"
-            android:layout_alignParentEnd="true"
-            android:layout_alignParentBottom="true"
-            android:layout_marginTop="21dp"
-            android:layout_marginEnd="31dp"
-            android:layout_marginBottom="21dp"
-            android:src="@drawable/btn_next_vector" />
+            style="@style/btn" />
 
 
     </RelativeLayout>
@@ -280,14 +271,7 @@
 
         <ImageView
             android:id="@+id/img_star"
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:layout_alignParentStart="true"
-            android:layout_alignParentTop="true"
-            android:layout_alignParentBottom="true"
-            android:layout_marginStart="@dimen/padd_back"
-            android:layout_marginTop="9dp"
-            android:layout_marginBottom="11dp"
+            style="@style/main_img"
             android:src="@drawable/star" />
 
         <TextView
@@ -301,24 +285,17 @@
             android:layout_alignParentBottom="true"
 
             android:layout_marginStart="57dp"
-            android:layout_marginTop="18dp"
+            android:layout_marginTop="@dimen/main_top"
             android:layout_marginEnd="155dp"
-            android:layout_marginBottom="18dp"
+            android:layout_marginBottom="@dimen/main_top"
             android:text="@string/Izbrannoy"
             android:textColor="#FFFFFF"
-            android:textSize="18dp" />
+            android:textSize="18dp"
+            tools:ignore="RelativeOverlap" />
 
         <ImageView
             android:id="@+id/img_vector_izbran"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_alignParentTop="true"
-            android:layout_alignParentEnd="true"
-            android:layout_alignParentBottom="true"
-            android:layout_marginTop="21dp"
-            android:layout_marginEnd="31dp"
-            android:layout_marginBottom="21dp"
-            android:src="@drawable/btn_next_vector" />
+            style="@style/btn" />
 
 
     </RelativeLayout>
@@ -337,14 +314,7 @@
 
         <ImageView
             android:id="@+id/img_zayavka"
-            android:layout_width="30dp"
-            android:layout_height="30dp"
-            android:layout_alignParentStart="true"
-            android:layout_alignParentTop="true"
-            android:layout_alignParentBottom="true"
-            android:layout_marginStart="@dimen/padd_back"
-            android:layout_marginTop="9dp"
-            android:layout_marginBottom="11dp"
+            style="@style/main_img"
             android:src="@drawable/img_zayavka" />
 
         <TextView
@@ -367,16 +337,9 @@
 
         <ImageView
             android:id="@+id/img_vector_zayavka"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_alignParentTop="true"
-            android:layout_alignParentEnd="true"
-            android:layout_alignParentBottom="true"
-            android:layout_marginTop="21dp"
-            android:layout_marginEnd="31dp"
-            android:layout_marginBottom="21dp"
-            android:src="@drawable/btn_next_vector" />
+            style="@style/btn"/>
     </RelativeLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
 
 

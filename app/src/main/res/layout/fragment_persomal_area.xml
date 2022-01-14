@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/halal"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.main.menu_fr.personal_area.PersomalAreaFragment">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/main_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/halal"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginEnd="@dimen/toolbar_end"
+                android:src="@drawable/scanner_btn"
+                tools:ignore="RtlHardcoded"
+                android:contentDescription="@string/todo" />
+
+            <ImageView
+                android:id="@+id/btn_back_menu"
+                android:padding="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/nazad"
+                android:contentDescription="TODO" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/ttv"
+                android:textStyle="normal"
+                android:text="@string/text_personaal_area"
+                android:textColor="@color/white"
+                android:textSize="@dimen/textsize_toolbar" />
+        </androidx.appcompat.widget.Toolbar>
+
+
+
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:src="@drawable/group11"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolbar" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="88dp"
+        android:layout_marginEnd="20dp"
+        android:src="@drawable/photo_rectangle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolbar" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="108dp"
+        android:src="@drawable/icon_camera"
+        app:layout_constraintEnd_toEndOf="@+id/imageView5"
+        app:layout_constraintStart_toStartOf="@+id/imageView5"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolbar" />
+
+
+    <TextView
+        android:id="@+id/text_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ttv"
+        android:gravity="start"
+        android:text="@string/name"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_btn_main"
+        android:textStyle="normal"
+        app:layout_constraintStart_toStartOf="@+id/et_name"
+        app:layout_constraintTop_toBottomOf="@+id/imageView5" />
+
+    <EditText
+        android:id="@+id/et_name"
+        android:layout_width="374dp"
+        android:layout_height="@dimen/et_height_user"
+        android:background="@drawable/et_shape_user"
+        android:hint="Иван Петров"
+        android:paddingStart="@dimen/et_pading"
+        android:textColor="@color/black"
+        android:textColorHint="#BE5C5959"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_name" />
+
+    <TextView
+        android:id="@+id/text_phone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ttv"
+        android:layout_marginTop="@dimen/et_pading"
+        android:text="@string/phone_user"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_btn_main"
+        android:textStyle="normal"
+        app:layout_constraintStart_toStartOf="@+id/et_name"
+        app:layout_constraintTop_toBottomOf="@+id/et_name" />
+
+    <EditText
+        android:id="@+id/et_phone"
+        android:layout_width="374dp"
+        android:layout_height="@dimen/et_height_user"
+        android:background="@drawable/et_shape_user"
+        android:hint="0550 43 56 82"
+        android:inputType="number"
+        android:paddingStart="@dimen/et_pading"
+        android:textColorHint="#BE5C5959"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_phone" />
+
+
+    <TextView
+        android:id="@+id/et_pochta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ttv"
+        android:text="@string/pochta"
+        android:layout_marginTop="@dimen/et_pading"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_btn_main"
+        android:textStyle="normal"
+        app:layout_constraintStart_toStartOf="@+id/et_phone"
+        app:layout_constraintTop_toBottomOf="@+id/et_phone" />
+
+    <EditText
+        android:id="@+id/et_email.com"
+        android:layout_width="374dp"
+        android:layout_height="@dimen/et_height_user"
+        android:background="@drawable/et_shape_user"
+        android:hint="erfrxcdx@mail.com"
+        android:paddingStart="@dimen/et_pading"
+        android:textColorHint="#BE5C5959"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_pochta" />
+
+    <TextView
+        android:id="@+id/text_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ttv"
+        android:layout_marginTop="@dimen/et_pading"
+        android:text="@string/password_user"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_btn_main"
+        android:textStyle="normal"
+        app:layout_constraintStart_toStartOf="@+id/et_email.com"
+        app:layout_constraintTop_toBottomOf="@+id/et_email.com" />
+
+    <EditText
+        android:id="@+id/et_password"
+        android:layout_width="374dp"
+        android:layout_height="@dimen/et_height_user"
+        android:background="@drawable/et_shape_user"
+        android:hint="***********"
+
+        android:paddingStart="@dimen/et_pading"
+        android:textColorHint="#BE5C5959"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_password" />
+
+    <TextView
+        android:id="@+id/text_povtor_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ttv"
+        android:text="@string/povtor_pasword_user"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_btn_main"
+        android:layout_marginTop="@dimen/et_pading"
+        android:textStyle="normal"
+        app:layout_constraintStart_toStartOf="@+id/et_password"
+        app:layout_constraintTop_toBottomOf="@+id/et_password" />
+
+    <EditText
+        android:id="@+id/et_povtor_password"
+        android:layout_width="374dp"
+        android:layout_height="@dimen/et_height_user"
+        android:background="@drawable/et_shape_user"
+        android:hint="***********"
+        android:paddingStart="@dimen/et_pading"
+        android:textColorHint="#BE5C5959"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/text_povtor_password" />
+
+    <TextView
+        android:id="@+id/text_gender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ttv"
+        android:text="@string/pol_user"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_btn_main"
+        android:textStyle="normal"
+        android:layout_marginTop="@dimen/et_pading"
+        app:layout_constraintStart_toStartOf="@+id/et_povtor_password"
+        app:layout_constraintTop_toBottomOf="@+id/et_povtor_password" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="140dp"
+        android:layout_height="80dp"
+        app:layout_constraintStart_toStartOf="@+id/et_povtor_password"
+        app:layout_constraintTop_toBottomOf="@+id/text_gender">
+
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ttv"
+            android:paddingStart="@dimen/toolbar_end"
+            android:text="@string/jenskiy_user_radio"
+            android:textColor="@color/white"
+            android:textSize="@dimen/paddingAll"
+            android:textStyle="normal" />
+
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ttv"
+            android:paddingStart="@dimen/toolbar_end"
+            android:text="@string/mujskoi_user"
+            android:textColor="@color/white"
+            android:textSize="@dimen/paddingAll"
+            android:textStyle="normal" />
+
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="374dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/et_pading"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroup">
+
+        <TextView
+            android:id="@+id/BtnCancel"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="70dp"
+            android:background="@drawable/shape_btn_soh"
+            android:fontFamily="@font/ttv"
+            android:gravity="center"
+            android:text="@string/otmena_btn"
+            android:textColor="@color/white"
+            android:textSize="18dp" />
+
+        <TextView
+            android:id="@+id/BtnSave"
+            android:layout_width="160dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/shape_btn_soh"
+            android:fontFamily="@font/ttv"
+            android:gravity="center"
+            android:text="@string/sohranit_btn"
+            android:textColor="@color/white"
+            android:textSize="18dp" />
+
+    </LinearLayout>
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/imageView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:src="@drawable/imd_user_personal"
+        app:civ_border_color="#FFFF"
+        app:civ_border_width="2dp"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView4"
+        app:layout_constraintStart_toStartOf="@+id/text_name"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolbar" />
+
+    <TextView
+        android:id="@+id/text_name_user_long"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:textSize="@dimen/text_user_name_long"
+        android:text="@string/AkylbekuuluKubanysh"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView4"
+        app:layout_constraintStart_toEndOf="@+id/imageView8"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolbar" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
