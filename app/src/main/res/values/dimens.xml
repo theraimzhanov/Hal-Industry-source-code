@@ -32,4 +32,36 @@
     <dimen name="top_height">44dp</dimen>
     <dimen name="banner_height">191dp</dimen>
     <dimen name="top_dp">30dp</dimen>
+    <dimen name="main_top">19dp</dimen>
+    <dimen name="toolbar_end">15dp</dimen>
+    <dimen name="img_cricle">100dp</dimen>
+    <dimen name="top_img">81dp</dimen>
+    <dimen name="text_user">206dp</dimen>
+    <dimen name="text_user_heigth">26dp</dimen>
+    <dimen name="text_user_top">115dp</dimen>
+    <dimen name="user_start">69dp</dimen>
+    <dimen name="icon_width">25dp</dimen>
+    <dimen name="icon_height">25dp</dimen>
+    <dimen name="text_size_btn_menu">15sp</dimen>
+    <dimen name="txt_start">69dp</dimen>
+    <dimen name="txt_start_btn">290dp</dimen>
+    <dimen name="cdfygbhnjk">69dp</dimen>
+    <dimen name="img_left">22dp</dimen>
+    <dimen name="img_lefft">30dp</dimen>
+    <dimen name="next_btn_vector_width">9dp</dimen>
+    <dimen name="marginleft_btn">11dp</dimen>
+    <dimen name="dp">12dp</dimen>
+    <dimen name="lin_height">120dp</dimen>
+    <dimen name="dimenn">56dp</dimen>
+    <dimen name="text_user_name">40dp</dimen>
+    <dimen name="et_pading">20dp</dimen>
+    <dimen name="et_height_user">35dp</dimen>
+    <dimen name="text_user_name_long">20sp</dimen>
+    <dimen name="settings">347dp</dimen>
+    <dimen name="setting_height">40dp</dimen>
+    <dimen name="setting_btn">15dp</dimen>
+    <dimen name="setting_start">69dp</dimen>
+    <dimen name="setting_img">25dp</dimen>
+
+
 </resources>
