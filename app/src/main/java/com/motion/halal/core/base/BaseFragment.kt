@@ -43,4 +43,5 @@ abstract class BaseFragment(private val layout: Int) :
 
 
     open fun showDisconnectState() {}
+
 }

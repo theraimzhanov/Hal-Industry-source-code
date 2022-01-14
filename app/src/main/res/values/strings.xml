@@ -1,44 +1,9 @@
 <resources>
     <string name="app_name">Halal.MWL</string>
+    <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="text_country">Страна</string>
     <string name="text_next">Далее</string>
     <string name="text_language">Язык</string>
     <string name="no_internet">No Internet</string>
-    <string name="glavnuy">Главный</string>
-    <string name="catolog">Каталог</string>
-    <string name="text_calendar_btn">Хижрий</string>
-    <string name="text_calendar_data">22 Мухаррам 1443</string>
-    <string name="text_beshim">Бешим</string>
-    <string name="text_time_namaz">13:02</string>
-    <string name="text_search">Поищи здесь</string>
-    <string name="hint_search">Поиск</string>
-    <string name="E_scanner">E кодды</string>
-    <string name="Izbrannoy">Избранное</string>
-    <string name="Zayavka">Заявки</string>
-    <string name="menu">Меню</string>
-    <string name="AkylbekuuluKubanysh">Акылбек у Кубаныч</string>
-    <string name="user_cabinet">Личный кабинет</string>
-    <string name="text_settings">Настройки</string>
-    <string name="text_share">Поделиться в...</string>
-    <string name="o_app">О приложении</string>
-    <string name="text_sertificat_halal">Об органе по сертификации халяль</string>
-    <string name="text_questions_and_answers">Вопросы и ответы</string>
-    <string name="text_event">Событие</string>
-    <string name="text_personaal_area">Личный кабинет</string>
-    <string name="name">Имя</string>
-    <string name="phone_user">Телефон</string>
-    <string name="pochta">Почта</string>
-    <string name="password_user">Пароль</string>
-    <string name="povtor_pasword_user">Повторить пароль</string>
-    <string name="pol_user">Пол</string>
-    <string name="jenskiy_user_radio">Женский</string>
-    <string name="mujskoi_user">Мужской</string>
-    <string name="otmena_btn">Отмена</string>
-    <string name="sohranit_btn">Сохранить</string>
-    <string name="todo">TODO</string>
-    <string name="settings">Настройки</string>
-    <string name="strana_text">Выберите страна</string>
-    <string name="lang_text">Выберите язык</string>
-    <string name="theme_setting">Тема</string>
 </resources>

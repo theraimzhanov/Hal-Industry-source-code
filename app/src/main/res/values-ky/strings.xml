@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="text_country">Мамлекет</string>
+    <string name="text_next">Кийинки</string>
+    <string name="text_language">Тил</string>
+    <string name="text_ru">Русский</string>
+    <string name="text_ky">Кыргызча</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="country_1">Австралия</string>
+    <string name="country_2">Азия</string>
+    <string name="country_3">Африка</string>
+    <string name="country_4">Европа</string>
+    <string name="country_5">США</string>
+    <string name="country_6">Кыргызстан</string>
+    <string name="country_7">Россия</string>
+    <string name="country_8">Северная Америка</string>
+    <string name="country_9">Южная Америка</string>
+</resources>

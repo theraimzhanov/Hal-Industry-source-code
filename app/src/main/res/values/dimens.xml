@@ -11,7 +11,8 @@
     <dimen name="marginTopRecyclerView">50dp</dimen>
     <dimen name="marginBetweenCheckAndText">10dp</dimen>
     <dimen name="textSize">20sp</dimen>
-    <dimen name="padd_back">10dp</dimen>
+    <dimen name="pad_back">10dp</dimen>
+    <dimen name="padding_all">10dp</dimen>
     <dimen name="textsize_toolbar">19sp</dimen>
     <dimen name="margintop">11dp</dimen>
     <dimen name="margin_btn">9dp</dimen>

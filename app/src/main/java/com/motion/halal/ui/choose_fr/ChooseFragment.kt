@@ -1,6 +1,8 @@
 package com.motion.halal.ui.choose_fr
 
+import android.annotation.SuppressLint
 import android.app.Activity
+import android.content.Context
 import android.content.Intent
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
@@ -33,11 +35,20 @@ open class ChooseFragment : BaseFragment(R.layout.fragment_choose) {
             (activity as ChooseActivity).navController.navigate(R.id.action_chooseFragment_to_languageFragment)
         }
         btnNext.setOnClickListener {
+            saveOnBoard(true)
             val intent = Intent(activity?.application, HomeActivity::class.java)
             startActivity(intent)
             (activity as Activity?)!!.overridePendingTransition(0, 0)
             requireActivity().finish()
         }
+    }
+
+    @SuppressLint("CommitPrefEdits")
+    private fun saveOnBoard( click:Boolean) {
+        val sharedPreferences = requireActivity().getSharedPreferences("sharedPrefs",Context.MODE_PRIVATE)
+            sharedPreferences.edit().apply{
+                putBoolean("click",click)
+            }.apply()
     }
 
 }
