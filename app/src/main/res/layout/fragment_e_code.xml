@@ -13,7 +13,7 @@
         tools:ignore="MissingConstraints">
 
     <ImageView
-        android:id="@+id/btnBackFromCountry"
+        android:id="@+id/btnBackFromEcode"
         style="@style/back_image" />
 
     <TextView
