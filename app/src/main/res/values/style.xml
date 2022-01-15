@@ -114,4 +114,34 @@
     </style>
 
     <dimen name="padd_back">10dp</dimen>
+
+
+
+
+
+    <style name="scanner">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_width">wrap_content</item>
+       <item name="android:layout_gravity">right</item>
+        <item name="android:layout_marginEnd">@dimen/toolbar_end</item>
+        <item name="android:src">@drawable/scanner_btn</item>
+    </style>
+
+    <style name="btn_app">
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_width">120dp</item>
+        <item name="android:background">@drawable/shape_btn_soh</item>
+
+    </style>
+    <style name="et_text" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorControlNormal">#fff</item>
+        <item name="colorControlActivated">#fff</item>
+        <item name="colorControlHighlight">#ffff</item>
+    </style>
+    <style name="appbar">
+        <item name="android:statusBarColor">@color/white</item>
+    </style>
+
+
+
 </resources>

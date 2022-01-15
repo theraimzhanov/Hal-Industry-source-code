@@ -9,7 +9,14 @@
         android:id="@+id/mainFragment"
         android:name="com.motion.halal.ui.main.fragment.MainFragment"
         android:label="fragment_main"
-        tools:layout="@layout/fragment_main" />
+        tools:layout="@layout/fragment_main" >
+        <action
+            android:id="@+id/action_mainFragment_to_applications_Fragment"
+            app:destination="@id/applications_Fragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_e_CodeFragment"
+            app:destination="@id/e_CodeFragment" />
+    </fragment>
     <fragment
         android:id="@+id/catologFragment"
         android:name="com.motion.halal.ui.main.fragment.CatologFragment"
@@ -80,5 +87,23 @@
         <action
             android:id="@+id/action_about_applicationFragment_to_menuFragment"
             app:destination="@id/menuFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/applications_Fragment"
+        android:name="com.motion.halal.ui.main.applications_zayavka.Applications_Fragment"
+        android:label="fragment_applications_"
+        tools:layout="@layout/fragment_applications_" >
+        <action
+            android:id="@+id/action_applications_Fragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/e_CodeFragment"
+        android:name="com.motion.halal.ui.main.e_code.E_CodeFragment"
+        android:label="fragment_e_code"
+        tools:layout="@layout/fragment_e_code" >
+        <action
+            android:id="@+id/action_e_CodeFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
     </fragment>
 </navigation>

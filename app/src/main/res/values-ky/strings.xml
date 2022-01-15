@@ -43,4 +43,14 @@
     <string name="lang_text">Тилди тандаңыз</string>
     <string name="theme_setting">Тема</string>
     <string name="simple_label_country">Олколор</string>
+    <string name="e_code_text">Тамак -аш кошулмалары E105 (Yellow Yellow AB) - бул синтетикалык сары боек...</string>
+    <string name="text_haram">Харам</string>
+    <string name="text_add">Kошуу</string>
+    <string name="o_cappania">Kомпания жөнүндө</string>
+    <string name="motion_web">Motion Web</string>
+    <string name="name_company">Компаниянын аты</string>
+    <string name="INN">ИНН</string>
+    <string name="tip_pradukt">Буюмдун түрү</string>
+    <string name="kontack_inff">Байланыш маалымат</string>
+    <string name="fio">Ф.И.О</string>
 </resources>
