@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#E5E5E5"
+    android:layout_height="match_parent"
+    tools:context=".сatalog.CatalogFragment">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/main_toolnar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/halal"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/icon_scanner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:layout_marginRight="15dp"
+            android:src="@drawable/ic_baseline_qr_code_scanner_24" />
+
+        <ImageView
+            android:padding="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/nazad" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/catolog_main"
+            android:fontFamily="@font/ttv"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+    </androidx.appcompat.widget.Toolbar>
+
+
+    <LinearLayout
+        android:id="@+id/line_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolnar">
+
+        <RelativeLayout
+            android:layout_width="170dp"
+            android:layout_height="51dp"
+
+            android:background="@drawable/shape_halal_abdu">
+
+            <ImageView
+                android:id="@+id/calender_hijriy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="11dp"
+                android:layout_marginBottom="9dp"
+                android:src="@drawable/hijriy" />
+
+            <TextView
+                android:id="@+id/namaz"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="7dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="70dp"
+                android:layout_marginBottom="8dp"
+                android:layout_toEndOf="@+id/calender_hijriy"
+                android:text="@string/hijriy"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/saat"
+                android:layout_width="121dp"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="7dp"
+                android:layout_marginEnd="2dp"
+                android:layout_marginBottom="8dp"
+                android:layout_toEndOf="@+id/calender_hijriy"
+                android:text="@string/data"
+                android:textColor="#FFFFFF"
+                android:textSize="11dp" />
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:id="@+id/namazubakyty_catolog"
+            android:layout_width="170dp"
+            android:layout_height="51dp"
+            android:layout_marginStart="32dp"
+            android:background="@drawable/shape_halal_abdu">
+
+            <ImageView
+                android:id="@+id/img_clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="11dp"
+                android:layout_marginBottom="9dp"
+                android:src="@drawable/ocklok" />
+
+            <TextView
+                android:id="@+id/hojriy"
+                android:layout_width="54dp"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/data"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="7dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="69dp"
+                android:layout_marginBottom="4dp"
+                android:layout_toEndOf="@+id/img_clock"
+                android:text="@string/beshim"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/data"
+                android:layout_width="121dp"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="7dp"
+                android:layout_marginEnd="2dp"
+                android:layout_marginBottom="8dp"
+                android:layout_toEndOf="@+id/img_clock"
+                android:text="@string/ocklock"
+                android:textColor="#FFFFFF"
+                android:textSize="11dp" />
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="76dp"
+        android:layout_marginEnd="238dp"
+        android:layout_marginBottom="5dp"
+        android:text="@string/search"
+        android:textSize="14dp"
+        app:layout_constraintBottom_toTopOf="@+id/ed_Iskat"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/line_btn" />
+
+    <EditText
+        android:id="@+id/ed_Iskat"
+        android:layout_width="374dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="44dp"
+        android:background="@drawable/shape_editext_abdu"
+        android:drawableStart="@drawable/naiti_icon"
+        android:drawablePadding="10dp"
+        android:elevation="5dp"
+        android:hint="Поиск"
+        android:paddingStart="10sp"
+        android:alpha="0.2"
+        android:soundEffectsEnabled="true"
+        android:textIsSelectable="false"
+        android:textSize="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/line_btn"
+        app:textInputLayoutFocusedRectEnabled="false">
+
+    </EditText>
+
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="238dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="630dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:background="@drawable/radious_shape">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/icon_fast_fud"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <TextView
+                    android:layout_width="88dp"
+                    android:layout_height="21dp"
+                    android:textStyle="normal"
+                    android:textSize="17dp"
+                    android:textColor="#0A8791"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"
+                    android:text="@string/fast_fud"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/myaso_i_producty"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <TextView
+                    android:layout_width="220dp"
+                    android:layout_height="22dp"
+                    android:textStyle="normal"
+                    android:textSize="17dp"
+                    android:textColor="#0A8791"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"
+                    android:text="@string/myasoiproducty"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/sahar_i_konditerskoe"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <TextView
+                    android:layout_width="245dp"
+                    android:layout_height="20dp"
+                    android:textStyle="normal"
+                    android:textSize="16dp"
+                    android:textColor="#0A8791"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"
+                    android:text="@string/Sahariconditerskoe"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:background="@drawable/radious_shape">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/zernoe_i_zernowie_producty"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <TextView
+                    android:layout_width="223dp"
+                    android:layout_height="22dp"
+                    android:textStyle="normal"
+                    android:textSize="16dp"
+                    android:textColor="#0A8791"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"
+                    android:text="@string/zernoe_zernowyeproducty"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:background="@drawable/radious_shape">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/fructy_i_ovoshi"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <TextView
+                    android:layout_width="135dp"
+                    android:layout_height="32dp"
+                    android:textStyle="normal"
+                    android:textSize="17dp"
+                    android:textColor="#0A8791"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"
+                    android:text="Фрукты и овощи"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginTop="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:background="@drawable/radious_shape">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/myed_i_producty_pshelovodstvo"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"/>
+
+                <TextView
+                    android:layout_width="245dp"
+                    android:layout_height="20dp"
+                    android:textStyle="normal"
+                    android:textSize="17dp"
+                    android:textColor="#0A8791"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"
+                    android:text="@string/myed_i_producty_pshelovodstbo"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

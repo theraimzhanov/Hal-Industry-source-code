@@ -2,4 +2,15 @@
     <string name="app_name">Halal.MWL</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="fast_fud">Фаст фуд</string>
+    <string name="catolog_main">Каталог</string>
+    <string name="hijriy">Xижрий</string>
+    <string name="data">22 Мухаррам 1443</string>
+    <string name="beshim">Бешим</string>
+    <string name="ocklock">13:02</string>
+    <string name="search">Бул жерден издеңиз</string>
+    <string name="myasoiproducty">Мясо и мясопродукты</string>
+    <string name="Sahariconditerskoe">Сахар и кондитерские изделия</string>
+    <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
+    <string name="myed_i_producty_pshelovodstbo">Мёд и продукты пчеловодства</string>
 </resources>
