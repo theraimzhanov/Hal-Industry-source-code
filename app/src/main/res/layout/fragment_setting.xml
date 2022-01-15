@@ -54,6 +54,7 @@
 
 
         <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/setting_country"
             style="@style/setting_group">
 
             <ImageView
@@ -91,6 +92,7 @@
         </androidx.constraintlayout.widget.ConstraintLayout>
 
         <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/setting_lang"
             style="@style/setting_group"
             app:layout_constraintEnd_toEndOf="parent"
             android:layout_marginTop="10dp"

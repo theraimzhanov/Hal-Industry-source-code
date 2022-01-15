@@ -11,8 +11,7 @@ import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ui.choose.ChooseActivity
 import com.motion.halal.ui.main.HomeActivity
-import kotlinx.android.synthetic.main.fragment_choose.*
-import kotlinx.android.synthetic.main.fragment_main.*
+
 import kotlinx.android.synthetic.main.fragment_menu.*
 
 open class MenuFragment : BaseFragment(R.layout.fragment_menu) {
