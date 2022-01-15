@@ -34,9 +34,9 @@
             android:layout_gravity="center"
             android:fontFamily="@font/ttv"
             android:textStyle="normal"
-            android:text="@string/catolog"
+            android:text="@string/catalog"
             android:textColor="@color/white"
-            android:textSize="@dimen/textsize_toolbar" />
+            android:textSize="@dimen/text_size_toolbar" />
     </androidx.appcompat.widget.Toolbar>
 
 

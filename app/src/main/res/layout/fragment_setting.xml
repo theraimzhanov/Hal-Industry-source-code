@@ -39,7 +39,7 @@
             android:textStyle="normal"
             android:text="@string/text_settings"
             android:textColor="@color/white"
-            android:textSize="@dimen/textsize_toolbar" />
+            android:textSize="@dimen/text_size_toolbar" />
     </androidx.appcompat.widget.Toolbar>
 
     <LinearLayout
@@ -70,7 +70,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="@dimen/setting_start"
                 android:fontFamily="@font/ttv"
-                android:text="@string/strana_text"
+                android:text="@string/country_text"
                 android:textStyle="normal"
                 android:textColor="#0A8791"
                 android:textSize="15dp"

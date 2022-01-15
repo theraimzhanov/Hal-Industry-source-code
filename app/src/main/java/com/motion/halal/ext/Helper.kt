@@ -19,11 +19,17 @@ class Helper(var context: Context) {
             context.resources.updateConfiguration(config, context.resources.displayMetrics)
         }
 
-        fun setData(context: Context){
+        fun setLocale(context: Context,key:String,value:Any){
             val sharedPreferences =context.getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
             sharedPreferences.edit().apply{
-               // putInt("checked",value)
+               putString(key, value.toString())
+               putInt(key, value as Int)
             }.apply()
+        }
+        fun setChecked(context: Context,key:String): Boolean {
+            val sharedPreferences =context.getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
+            return sharedPreferences.getBoolean(key,false)
         }
     }
 }
+
