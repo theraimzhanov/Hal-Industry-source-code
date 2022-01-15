@@ -60,5 +60,8 @@
     <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
     <string name="Fruits">Фрукты и овощи</string>
     <string name="myed_i_producty_pshelovodstbo">Мёд и продукты пчеловодства</string>
+    <string name="catalog_directory">Каталог компании</string>
+    <string name="answer_otprav">Суроо бериңиз</string>
+    <string name="hint_text">Нажмите, чтобы отправить вопрос</string>
 
 </resources>

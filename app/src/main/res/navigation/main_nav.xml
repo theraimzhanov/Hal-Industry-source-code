@@ -16,12 +16,22 @@
         <action
             android:id="@+id/action_mainFragment_to_e_CodeFragment"
             app:destination="@id/e_CodeFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_namazTimeFragment"
+            app:destination="@id/namazTimeFragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_favorite_Fragment"
+            app:destination="@id/favorite_Fragment" />
     </fragment>
     <fragment
         android:id="@+id/catologFragment"
         android:name="com.motion.halal.ui.main.fragment.CatologFragment"
         android:label="fragment_catolog"
-        tools:layout="@layout/fragment_catolog" />
+        tools:layout="@layout/fragment_catalog2">
+        <action
+            android:id="@+id/action_catologFragment_to_company_directory_Fragment"
+            app:destination="@id/company_directory_Fragment" />
+    </fragment>
     <fragment
         android:id="@+id/menuFragment"
         android:name="com.motion.halal.ui.main.fragment.MenuFragment"
@@ -104,6 +114,45 @@
         tools:layout="@layout/fragment_e_code" >
         <action
             android:id="@+id/action_e_CodeFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+        <action
+            android:id="@+id/action_e_CodeFragment_to_e_Code_Text_Fragment"
+            app:destination="@id/e_Code_Text_Fragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/company_directory_Fragment"
+        android:name="com.motion.halal.ui.main.сompany_directory.Company_directory_Fragment"
+        android:label="fragment_company_directory_"
+        tools:layout="@layout/fragment_company_directory_" >
+        <action
+            android:id="@+id/action_company_directory_Fragment_to_catologFragment"
+            app:destination="@id/catologFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/namazTimeFragment"
+        android:name="com.motion.halal.ui.time.NamazTimeFragment"
+        android:label="fragment_namaz_time"
+        tools:layout="@layout/fragment_namaz_time" >
+        <action
+            android:id="@+id/action_namazTimeFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/e_Code_Text_Fragment"
+        android:name="com.motion.halal.ui.main.e_code.e_code_text.E_Code_Text_Fragment"
+        android:label="fragment_e__code__text"
+        tools:layout="@layout/fragment_e__code__text" >
+        <action
+            android:id="@+id/action_e_Code_Text_Fragment_to_e_CodeFragment"
+            app:destination="@id/e_CodeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/favorite_Fragment"
+        android:name="com.motion.halal.ui.main.favorite.Favorite_Fragment"
+        android:label="fragment_favorite"
+        tools:layout="@layout/fragment_favorite" >
+        <action
+            android:id="@+id/action_favorite_Fragment_to_mainFragment"
             app:destination="@id/mainFragment" />
     </fragment>
 </navigation>

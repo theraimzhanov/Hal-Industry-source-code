@@ -110,7 +110,7 @@
 
 
         <RelativeLayout
-            android:id="@+id/namazubakyty"
+            android:id="@+id/namaz_taime"
             android:layout_width="@dimen/btn_width_main"
             android:layout_height="@dimen/btn_height_main"
             android:layout_marginStart="32dp"

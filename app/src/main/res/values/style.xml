@@ -74,6 +74,7 @@
     </style>
 
     <style name="back_image">
+        <item name="android:padding">10dp</item>
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:src">@drawable/ic_back</item>

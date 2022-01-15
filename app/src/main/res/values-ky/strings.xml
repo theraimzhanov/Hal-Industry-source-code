@@ -53,11 +53,14 @@
     <string name="tip_pradukt">Буюмдун түрү</string>
     <string name="kontack_inff">Байланыш маалымат</string>
     <string name="fio">Ф.И.О</string>
-    <string name="fast_fud">Фаст фуды</string>
+    <string name="fast_fud">Tез тамак-аш</string>
     ///
-    <string name="myasoiproducty">Мясо и мясопродукты</string>
-    <string name="Sahariconditerskoe">Сахар и кондитерские изделия</string>
-    <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
-    <string name="Fruits">Фрукты и овощи</string>
-    <string name="myed_i_producty_pshelovodstbo">Мёд и продукты пчеловодства</string>
+    <string name="myasoiproducty">Эт жана эт азыктары</string>
+    <string name="Sahariconditerskoe">Кант ж-а кондитердик азыктар</string>
+    <string name="zernoe_zernowyeproducty">Дан жана дан азыктары</string>
+    <string name="Fruits">Жемиштер жана жашылчалар</string>
+    <string name="myed_i_producty_pshelovodstbo">Бал жана аары азыктары</string>
+    <string name="catalog_directory">Компаниянын каталогу</string>
+    <string name="answer_otprav">Отправить вопрос</string>
+    <string name="hint_text">Суроо берүү үчүн чыкылдатыңыз</string>
 </resources>
