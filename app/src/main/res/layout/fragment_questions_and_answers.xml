@@ -3,6 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#DEDEDE"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".ui.main.questions_and_answers.Questions_and_answersFragment">
 
@@ -41,5 +42,32 @@
             android:textSize="@dimen/text_size_toolbar" />
     </androidx.appcompat.widget.Toolbar>
 
+    <TextView
+        android:id="@+id/tv_questions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:textColor="@color/halal"
+        android:textSize="24dp"
+        android:layout_marginTop="21dp"
+        android:text="@string/answer_otprav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolnar" />
 
+
+    <EditText
+        android:id="@+id/message"
+        android:layout_width="374dp"
+        android:singleLine="true"
+        android:gravity="top"
+        android:padding="10dp"
+        android:hint="@string/hint_text"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/black"
+        android:layout_height="120dp"
+        android:background="@drawable/et_shape_answers"
+        android:inputType="textCapSentences|textAutoCorrect"
+        app:layout_constraintStart_toStartOf="@+id/tv_questions"
+        app:layout_constraintTop_toBottomOf="@+id/tv_questions" />
 </androidx.constraintlayout.widget.ConstraintLayout>
+

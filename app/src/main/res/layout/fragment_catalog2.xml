@@ -5,8 +5,8 @@
     android:layout_width="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:background="#E5E5E5"
-    android:layout_height="match_parent"
-    tools:context=".сatalog.CatalogFragment">
+    tools:context=".ui.main.fragment.CatologFragment"
+    android:layout_height="match_parent">
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/main_toolnar"
@@ -209,6 +209,7 @@
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
+                android:id="@+id/btn_fast_fud"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 android:background="@drawable/radious_shape">
@@ -223,7 +224,7 @@
                     app:layout_constraintBottom_toBottomOf="parent"/>
 
                 <TextView
-                    android:layout_width="88dp"
+                    android:layout_width="150dp"
                     android:layout_height="21dp"
                     android:textStyle="normal"
                     android:textSize="17dp"
@@ -384,7 +385,7 @@
 
                 <TextView
                     android:layout_width="135dp"
-                    android:layout_height="32dp"
+                    android:layout_height="wrap_content"
                     android:textStyle="normal"
                     android:textSize="17dp"
                     android:textColor="#0A8791"

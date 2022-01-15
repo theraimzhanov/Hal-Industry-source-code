@@ -316,6 +316,7 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="347dp"
         android:layout_height="40dp"
+        android:id="@+id/btn_share_menu"
         android:background="@drawable/btn_shape_rectangle"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

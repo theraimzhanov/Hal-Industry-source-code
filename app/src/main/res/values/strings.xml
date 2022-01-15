@@ -60,6 +60,11 @@
     <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
     <string name="Fruits">Фрукты и овощи</string>
     <string name="myed_i_producty_pshelovodstbo">Мёд и продукты пчеловодства</string>
+
+    <string name="catalog_directory">Каталог компании</string>
+    <string name="answer_otprav">Суроо бериңиз</string>
+    <string name="hint_text">Нажмите, чтобы отправить вопрос</string>
+
     <string name="country_1">Кыргызстан</string>
     <string name="country_2">Австралия</string>
     <string name="country_3">Азия</string>
@@ -69,5 +74,6 @@
     <string name="country_7">Россия</string>
     <string name="country_8">Северная Америка</string>
     <string name="country_9">Южная Америка</string>
+
 
 </resources>

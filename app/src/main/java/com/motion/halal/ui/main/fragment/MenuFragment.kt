@@ -1,5 +1,6 @@
 package com.motion.halal.ui.main.fragment
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
@@ -19,6 +20,7 @@ open class MenuFragment : BaseFragment(R.layout.fragment_menu) {
     override fun setupUI() {
         super.setupUI()
         nextUser()
+        shareApp()
     }
     override fun setupObservers() {}
     override fun showConnectedState() {}
@@ -41,6 +43,15 @@ open class MenuFragment : BaseFragment(R.layout.fragment_menu) {
         }
 
 
+    }
+    private fun shareApp() {
+        btn_share_menu.setOnClickListener {
+            val intent = Intent()
+            intent.action = Intent.ACTION_SEND
+            intent.putExtra(Intent.EXTRA_TEXT, "Hey Check out this Great app:")
+            intent.type = "text/plain"
+            startActivity(Intent.createChooser(intent, "Share To:"))
+        }
     }
 
 }

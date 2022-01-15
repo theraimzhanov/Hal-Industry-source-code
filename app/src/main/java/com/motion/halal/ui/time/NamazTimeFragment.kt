@@ -6,22 +6,26 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import com.motion.halal.R
+import com.motion.halal.core.base.BaseFragment
+import com.motion.halal.ui.main.HomeActivity
+import kotlinx.android.synthetic.main.fragment_namaz_time.*
 
 
-class NamazTimeFragment : Fragment() {
-
-
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-
+class NamazTimeFragment : BaseFragment(R.layout.fragment_namaz_time) {
+    override fun setupObservers() {
     }
 
-    override fun onCreateView(
-        inflater: LayoutInflater, container: ViewGroup?,
-        savedInstanceState: Bundle?
-    ): View? {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_namaz_time, container, false)
+    override fun showConnectedState() {
     }
+
+    override fun setupUI() {
+        super.setupUI()
+    }
+    private fun backMain(){
+        btn_back_main_to_prear.setOnClickListener{
+            (activity as HomeActivity).navController.navigate(R.id.action_namazTimeFragment_to_mainFragment)
+        }
+    }
+
 
 }
