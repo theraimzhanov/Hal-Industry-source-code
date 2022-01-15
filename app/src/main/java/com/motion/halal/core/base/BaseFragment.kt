@@ -6,6 +6,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.Observer
+import com.motion.halal.R
 import com.motion.halal.utils.networkConnectivityChecker.NetworkConnectivityChecker
 
 abstract class BaseFragment(private val layout: Int) :
