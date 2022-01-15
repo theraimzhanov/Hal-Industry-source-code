@@ -37,14 +37,14 @@
             android:textStyle="normal"
             android:text="@string/menu"
             android:textColor="@color/white"
-            android:textSize="@dimen/textsize_toolbar" />
+            android:textSize="@dimen/text_size_toolbar" />
     </androidx.appcompat.widget.Toolbar>
 
 
     <de.hdodenhof.circleimageview.CircleImageView
         android:id="@+id/img_menu"
-        android:layout_width="@dimen/img_cricle"
-        android:layout_height="@dimen/img_cricle"
+        android:layout_width="@dimen/img_circle"
+        android:layout_height="@dimen/img_circle"
         android:layout_marginTop="@dimen/top_img"
         app:layout_constraintStart_toStartOf="parent"
         android:src="@drawable/img_avatar"
@@ -59,10 +59,10 @@
     <TextView
         android:fontFamily="@font/ttv"
         android:layout_width="@dimen/text_user"
-        android:layout_height="@dimen/text_user_heigth"
-        android:text="@string/AkylbekuuluKubanysh"
+        android:layout_height="@dimen/text_user_heg"
+        android:text="@string/label_user"
         android:layout_marginTop="@dimen/text_user_top"
-        android:textSize="@dimen/textsize_toolbar"
+        android:textSize="@dimen/text_size_toolbar"
         android:layout_alignParentLeft="true"
         android:gravity="top"
         android:layout_marginStart="100dp"
@@ -87,7 +87,7 @@
             android:id="@+id/img_adam"
             android:layout_width="@dimen/icon_width"
             android:layout_height="@dimen/icon_height"
-            android:layout_marginLeft="@dimen/marginleft_btn"
+            android:layout_marginLeft="@dimen/margin_left_btn"
             android:layout_alignParentLeft="true"
             android:layout_alignParentRight="true"
             android:layout_alignParentTop="true"
@@ -137,7 +137,7 @@
             android:id="@+id/imageView"
             android:layout_width="@dimen/icon_width"
             android:layout_height="@dimen/icon_height"
-            android:layout_marginLeft="@dimen/marginleft_btn"
+            android:layout_marginLeft="@dimen/margin_left_btn"
             android:src="@drawable/icon_vector_ad"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -190,7 +190,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"
-            android:layout_marginLeft="@dimen/marginleft_btn"/>
+            android:layout_marginLeft="@dimen/margin_left_btn"/>
 
         <TextView
             android:id="@+id/voprosy_i_otvety_text"
@@ -237,14 +237,14 @@
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"
             android:src="@drawable/icon_medal"
-            android:layout_marginLeft="@dimen/marginleft_btn"/>
+            android:layout_marginLeft="@dimen/margin_left_btn"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="@dimen/padd_back"
             android:fontFamily="@font/ttv"
-            android:text="@string/text_sertificat_halal"
+            android:text="@string/text_сr_hal"
             android:textColor="#0A8791"
             android:textSize="@dimen/text_size_btn_menu"
             android:textStyle="normal"
@@ -284,7 +284,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"
-            android:layout_marginLeft="@dimen/marginleft_btn"/>
+            android:layout_marginLeft="@dimen/margin_left_btn"/>
 
         <TextView
             android:id="@+id/o_prilojenii"
@@ -326,7 +326,7 @@
             android:id="@+id/imageView2"
             android:layout_width="@dimen/icon_width"
             android:layout_height="@dimen/icon_height"
-            android:layout_marginLeft="@dimen/marginleft_btn"
+            android:layout_marginLeft="@dimen/margin_left_btn"
             android:src="@drawable/icon_share"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -377,7 +377,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"
-            android:layout_marginLeft="@dimen/marginleft_btn"/>
+            android:layout_marginLeft="@dimen/margin_left_btn"/>
 
         <TextView
             android:id="@+id/settingS"

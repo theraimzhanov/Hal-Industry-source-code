@@ -22,6 +22,8 @@
     </androidx.appcompat.widget.Toolbar>
   <androidx.recyclerview.widget.RecyclerView
       android:id="@+id/recycler_country"
+      android:layout_marginHorizontal="@dimen/marginTop"
+      android:layout_marginTop="@dimen/recycler_margin_top"
       app:layout_constraintTop_toBottomOf="@id/country_toolbar"
       app:layout_constraintRight_toRightOf="parent"
       app:layout_constraintLeft_toLeftOf="parent"

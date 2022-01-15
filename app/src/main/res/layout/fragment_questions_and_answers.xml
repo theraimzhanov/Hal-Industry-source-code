@@ -38,7 +38,7 @@
             android:textStyle="normal"
             android:text="@string/text_questions_and_answers"
             android:textColor="@color/white"
-            android:textSize="@dimen/textsize_toolbar" />
+            android:textSize="@dimen/text_size_toolbar" />
     </androidx.appcompat.widget.Toolbar>
 
 

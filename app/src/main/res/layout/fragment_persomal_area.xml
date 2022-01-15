@@ -44,9 +44,9 @@
                 android:layout_gravity="center"
                 android:fontFamily="@font/ttv"
                 android:textStyle="normal"
-                android:text="@string/text_personaal_area"
+                android:text="@string/text_personal_area"
                 android:textColor="@color/white"
-                android:textSize="@dimen/textsize_toolbar" />
+                android:textSize="@dimen/text_size_toolbar" />
         </androidx.appcompat.widget.Toolbar>
 
 
@@ -105,7 +105,7 @@
         android:layout_height="@dimen/et_height_user"
         android:background="@drawable/et_shape_user"
         android:hint="Иван Петров"
-        android:paddingStart="@dimen/et_pading"
+        android:paddingStart="@dimen/et_padding"
         android:textColor="@color/black"
         android:textColorHint="#BE5C5959"
         app:layout_constraintEnd_toEndOf="parent"
@@ -117,7 +117,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="@font/ttv"
-        android:layout_marginTop="@dimen/et_pading"
+        android:layout_marginTop="@dimen/et_padding"
         android:text="@string/phone_user"
         android:textColor="@color/white"
         android:textSize="@dimen/text_btn_main"
@@ -132,7 +132,7 @@
         android:background="@drawable/et_shape_user"
         android:hint="0550 43 56 82"
         android:inputType="number"
-        android:paddingStart="@dimen/et_pading"
+        android:paddingStart="@dimen/et_padding"
         android:textColorHint="#BE5C5959"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -144,8 +144,8 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="@font/ttv"
-        android:text="@string/pochta"
-        android:layout_marginTop="@dimen/et_pading"
+        android:text="@string/mail"
+        android:layout_marginTop="@dimen/et_padding"
         android:textColor="@color/white"
         android:textSize="@dimen/text_btn_main"
         android:textStyle="normal"
@@ -158,7 +158,7 @@
         android:layout_height="@dimen/et_height_user"
         android:background="@drawable/et_shape_user"
         android:hint="erfrxcdx@mail.com"
-        android:paddingStart="@dimen/et_pading"
+        android:paddingStart="@dimen/et_padding"
         android:textColorHint="#BE5C5959"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -169,7 +169,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="@font/ttv"
-        android:layout_marginTop="@dimen/et_pading"
+        android:layout_marginTop="@dimen/et_padding"
         android:text="@string/password_user"
         android:textColor="@color/white"
         android:textSize="@dimen/text_btn_main"
@@ -184,7 +184,7 @@
         android:background="@drawable/et_shape_user"
         android:hint="***********"
 
-        android:paddingStart="@dimen/et_pading"
+        android:paddingStart="@dimen/et_padding"
         android:textColorHint="#BE5C5959"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -195,10 +195,10 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="@font/ttv"
-        android:text="@string/povtor_pasword_user"
+        android:text="@string/repeat_password_user"
         android:textColor="@color/white"
         android:textSize="@dimen/text_btn_main"
-        android:layout_marginTop="@dimen/et_pading"
+        android:layout_marginTop="@dimen/et_padding"
         android:textStyle="normal"
         app:layout_constraintStart_toStartOf="@+id/et_password"
         app:layout_constraintTop_toBottomOf="@+id/et_password" />
@@ -209,7 +209,7 @@
         android:layout_height="@dimen/et_height_user"
         android:background="@drawable/et_shape_user"
         android:hint="***********"
-        android:paddingStart="@dimen/et_pading"
+        android:paddingStart="@dimen/et_padding"
         android:textColorHint="#BE5C5959"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -224,7 +224,7 @@
         android:textColor="@color/white"
         android:textSize="@dimen/text_btn_main"
         android:textStyle="normal"
-        android:layout_marginTop="@dimen/et_pading"
+        android:layout_marginTop="@dimen/et_padding"
         app:layout_constraintStart_toStartOf="@+id/et_povtor_password"
         app:layout_constraintTop_toBottomOf="@+id/et_povtor_password" />
 
@@ -240,7 +240,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="@font/ttv"
             android:paddingStart="@dimen/toolbar_end"
-            android:text="@string/jenskiy_user_radio"
+            android:text="@string/female_user_radio"
             android:textColor="@color/white"
             android:textSize="@dimen/paddingAll"
             android:textStyle="normal" />
@@ -250,7 +250,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="@font/ttv"
             android:paddingStart="@dimen/toolbar_end"
-            android:text="@string/mujskoi_user"
+            android:text="@string/male_user"
             android:textColor="@color/white"
             android:textSize="@dimen/paddingAll"
             android:textStyle="normal" />
@@ -261,7 +261,7 @@
         android:layout_width="374dp"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:layout_marginTop="@dimen/et_pading"
+        android:layout_marginTop="@dimen/et_padding"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/radioGroup">
@@ -274,7 +274,7 @@
             android:background="@drawable/shape_btn_soh"
             android:fontFamily="@font/ttv"
             android:gravity="center"
-            android:text="@string/otmena_btn"
+            android:text="@string/cancel_btn"
             android:textColor="@color/white"
             android:textSize="18dp" />
 
@@ -286,7 +286,7 @@
             android:background="@drawable/shape_btn_soh"
             android:fontFamily="@font/ttv"
             android:gravity="center"
-            android:text="@string/sohranit_btn"
+            android:text="@string/save_btn"
             android:textColor="@color/white"
             android:textSize="18dp" />
 
@@ -310,7 +310,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="30dp"
         android:textSize="@dimen/text_user_name_long"
-        android:text="@string/AkylbekuuluKubanysh"
+        android:text="@string/label_user"
         app:layout_constraintBottom_toBottomOf="@+id/imageView4"
         app:layout_constraintStart_toEndOf="@+id/imageView8"
         app:layout_constraintTop_toBottomOf="@+id/main_toolbar" />
