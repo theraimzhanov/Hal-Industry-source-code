@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/halal"
+    style="@style/appbar"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.main.applications_zayavka.Applications_Fragment">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/main_toolnar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:layout_marginEnd="@dimen/toolbar_end"
+            android:src="@drawable/scan_blue"
+            tools:ignore="RtlHardcoded" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:src="@drawable/img_back_blue" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/ttv"
+            android:text="@string/zav_ka"
+            android:textColor="@color/halal"
+            android:textSize="@dimen/text_size_toolbar"
+            android:textStyle="normal" />
+    </androidx.appcompat.widget.Toolbar>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="374dp"
+        android:layout_height="266dp"
+        android:layout_marginTop="100dp"
+        android:background="@drawable/shape_zav_ka_const"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/main_toolnar" >
+
+
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:textStyle="normal"
+            android:textSize="18dp"
+            android:fontFamily="@font/ttv"
+            android:textColor="@color/white"
+            android:layout_marginTop="14dp"
+            android:text="@string/o_cappania"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView8"
+            android:textStyle="normal"
+            android:textSize="10dp"
+            android:textColor="#80FFFFFF"
+            android:fontFamily="@font/ttv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="23dp"
+            android:text="@string/name_company"
+            app:layout_constraintStart_toStartOf="@+id/textView7"
+            app:layout_constraintTop_toBottomOf="@+id/textView7" />
+
+        <EditText
+            android:id="@+id/editText"
+            style="@style/et_text"
+            android:textColor="@color/white"
+            android:layout_width="349dp"
+            android:layout_height="35dp"
+            android:inputType="textCapWords"
+            android:backgroundTint="@color/white"
+            android:drawableEnd="@drawable/pen_img"
+            android:hint="@string/motion_web"
+            android:textColorHint="@color/white"
+            app:layout_constraintStart_toStartOf="@+id/textView8"
+            app:layout_constraintTop_toBottomOf="@+id/textView8" />
+
+
+        <TextView
+            android:id="@+id/ttd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ttv"
+            android:text="@string/INN"
+            android:textColor="#80FFFFFF"
+            android:layout_marginTop="23dp"
+            android:textSize="10dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="@+id/editText"
+            app:layout_constraintTop_toBottomOf="@+id/editText" />
+
+        <EditText
+            android:id="@+id/editText2"
+            style="@style/et_text"
+            android:layout_width="349dp"
+            android:textColor="@color/white"
+            android:layout_height="35dp"
+            android:backgroundTint="@color/white"
+            android:drawableEnd="@drawable/pen_img"
+            android:hint="4 70000016228 "
+            android:inputType="number"
+            android:textColorHint="@color/white"
+            app:layout_constraintStart_toStartOf="@+id/ttd"
+            app:layout_constraintTop_toBottomOf="@+id/ttd" />
+
+        <TextView
+            android:id="@+id/rr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ttv"
+            android:text="@string/tip_pradukt"
+            android:textColor="#80FFFFFF"
+            android:textSize="10dp"
+            android:layout_marginTop="25dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="@+id/editText2"
+            app:layout_constraintTop_toBottomOf="@+id/editText2" />
+
+        <EditText
+            style="@style/et_text"
+            android:layout_width="349dp"
+            android:layout_height="35dp"
+            android:backgroundTint="@color/white"
+            android:drawableEnd="@drawable/pen_img"
+            android:hint="Сендивич"
+            android:inputType="textCapWords"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            app:layout_constraintStart_toStartOf="@+id/rr"
+            app:layout_constraintTop_toBottomOf="@+id/rr" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
+        android:layout_width="374dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/shape_zav_ka_const"
+        app:layout_constraintEnd_toEndOf="@+id/constraintLayout"
+        app:layout_constraintStart_toStartOf="@+id/constraintLayout"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout" >
+
+        <TextView
+            android:id="@+id/in_ff"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:textStyle="normal"
+            android:textSize="18dp"
+            android:fontFamily="@font/ttv"
+            android:textColor="@color/white"
+            android:layout_marginTop="14dp"
+            android:text="@string/kontack_inff"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/F_I_O"
+            android:textStyle="normal"
+            android:textSize="10dp"
+            android:textColor="#80FFFFFF"
+            android:fontFamily="@font/ttv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/fio"
+            app:layout_constraintStart_toStartOf="@+id/in_ff"
+            app:layout_constraintTop_toBottomOf="@+id/in_ff" />
+
+
+        <EditText
+            android:id="@+id/et_F.I.O"
+            style="@style/et_text"
+            android:layout_width="349dp"
+            android:layout_height="35dp"
+            android:backgroundTint="@color/white"
+            android:drawableEnd="@drawable/pen_img"
+            android:hint="Акылбек у Кубаныч"
+            android:inputType="textCapWords"
+            android:textColor="@color/white"
+            android:textColorHint="@color/white"
+            app:layout_constraintStart_toStartOf="@+id/F_I_O"
+            app:layout_constraintTop_toBottomOf="@+id/F_I_O"  />
+
+        <TextView
+            android:id="@+id/tv_phone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ttv"
+            android:text="Тел: "
+            android:textColor="#80FFFFFF"
+            android:layout_marginTop="23dp"
+            android:textSize="10dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="@+id/et_F.I.O"
+            app:layout_constraintTop_toBottomOf="@+id/et_F.I.O" />
+
+        <EditText
+            android:id="@+id/et_phone_zav_ka"
+            style="@style/et_text"
+            android:layout_width="349dp"
+            android:textColor="@color/white"
+            android:layout_height="35dp"
+            android:backgroundTint="@color/white"
+            android:drawableEnd="@drawable/pen_img"
+            android:hint="0550012208"
+            android:inputType="number"
+            android:textColorHint="@color/white"
+            app:layout_constraintStart_toStartOf="@+id/tv_phone"
+            app:layout_constraintTop_toBottomOf="@+id/tv_phone" />
+
+        <TextView
+            android:id="@+id/tv_fio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ttv"
+            android:text="@string/fio"
+            android:textColor="#80FFFFFF"
+            android:textSize="10dp"
+            android:layout_marginTop="25dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="@+id/et_phone_zav_ka"
+            app:layout_constraintTop_toBottomOf="@+id/et_phone_zav_ka" />
+
+        <EditText
+            style="@style/et_text"
+            android:layout_width="349dp"
+            android:layout_height="35dp"
+            android:backgroundTint="@color/white"
+            android:drawableEnd="@drawable/pen_img"
+            android:hint="Акылбек у Кубаныч"
+            android:textColor="@color/white"
+            android:inputType="textCapWords"
+            android:textColorHint="@color/white"
+            app:layout_constraintStart_toStartOf="@+id/tv_fio"
+            app:layout_constraintTop_toBottomOf="@+id/tv_fio" />
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/textView5"
+        style="@style/btn_app"
+        android:fontFamily="@font/ttv"
+        android:text="@string/text_add"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:textSize="16dp"
+        android:textStyle="normal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/textView6"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout2" />
+
+    <TextView
+        android:id="@+id/textView6"
+        style="@style/btn_app"
+        android:layout_marginStart="139dp"
+        android:text="@string/cancel_btn"
+        android:textSize="16dp"
+        android:textStyle="normal"
+        android:fontFamily="@font/ttv"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:background="@drawable/shape_btn_soh"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout2" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
