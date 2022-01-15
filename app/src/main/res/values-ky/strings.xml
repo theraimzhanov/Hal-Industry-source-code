@@ -54,7 +54,15 @@
     <string name="kontack_inff">Байланыш маалымат</string>
     <string name="fio">Ф.И.О</string>
     <string name="fast_fud">Фаст фуды</string>
-    ///
+    <string name="country_1">Кыргызстан</string>
+    <string name="country_2">Австралия</string>
+    <string name="country_3">Азия</string>
+    <string name="country_4">Африка</string>
+    <string name="country_5">Европа</string>
+    <string name="country_6">США</string>
+    <string name="country_7">Россия</string>
+    <string name="country_8">Тундук Америка</string>
+    <string name="country_9">Туштук Америка</string>
     <string name="myasoiproducty">Мясо и мясопродукты</string>
     <string name="Sahariconditerskoe">Сахар и кондитерские изделия</string>
     <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>

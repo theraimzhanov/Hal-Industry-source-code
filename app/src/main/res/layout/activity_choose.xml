@@ -3,36 +3,53 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
+    android:background="@drawable/start_photo"
     android:layout_height="match_parent"
     tools:context=".ui.choose.ChooseActivity">
 
 
-
-
-    <androidx.constraintlayout.widget.ConstraintLayout
-        android:id="@+id/containerTwo"
+    <View
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" >
+        android:backgroundTint="@color/color_view" />
 
-        <fragment
-            android:id="@+id/fragmentContainer_view"
-            android:name="androidx.navigation.fragment.NavHostFragment"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            app:defaultNavHost="true"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="0.0"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintVertical_bias="1.0"
-            app:navGraph="@navigation/choose_nav"
-            tools:ignore="FragmentTagUsage"
-            tools:layout="@layout/fragment_choose" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView
+        android:id="@+id/btnCountry"
+        style="@style/text"
+        android:layout_marginHorizontal="@dimen/marginWidthBtn"
+        android:background="@drawable/input_shape"
+        android:text="@string/text_country"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/btnLanguage"
+        style="@style/text"
+        android:layout_marginBottom="@dimen/marginBetweenBtn"
+        android:background="@drawable/input_shape"
+        android:text="@string/text_language"
+        android:textColor="@color/white"
+        android:textSize="@dimen/sizeOfButton"
+        app:layout_constraintBottom_toTopOf="@id/btnCountry"
+        app:layout_constraintEnd_toEndOf="@id/btnCountry"
+        app:layout_constraintStart_toStartOf="@id/btnCountry" />
+
+    <TextView
+        android:id="@+id/btnNext"
+        style="@style/text"
+        android:layout_marginTop="@dimen/marginBetweenBtn"
+        android:background="@drawable/shape_button"
+        android:text="@string/text_next"
+        android:textColor="#00B8D4"
+        app:layout_constraintEnd_toEndOf="@id/btnCountry"
+        app:layout_constraintStart_toStartOf="@id/btnCountry"
+        app:layout_constraintTop_toBottomOf="@id/btnCountry" />
+
+
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

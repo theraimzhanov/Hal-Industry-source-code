@@ -13,7 +13,12 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.HalalMWL">
-
+        <activity
+            android:name=".ui.choose.CountryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.choose.LanguageActivity"
+            android:exported="false" />
         <activity
             android:name=".ui.main.HomeActivity"
             android:exported="false" />
