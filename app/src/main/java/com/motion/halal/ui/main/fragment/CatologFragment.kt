@@ -8,7 +8,7 @@ import android.view.ViewGroup
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 
- open class CatologFragment : BaseFragment(R.layout.fragment_catolog) {
+ open class CatologFragment : BaseFragment(R.layout.fragment_catalog2) {
 
 
 
