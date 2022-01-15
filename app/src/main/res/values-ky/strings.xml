@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="text_country">Мамлекет</string>
+    <string name="text_next">Кийинки</string>
+    <string name="text_language">Тил</string>
+    <string name="text_ru">Русский</string>
+    <string name="text_ky">Кыргызча</string>
+    <string name="main">Негизги</string>
+    <string name="catalog">Каталог</string>
+    <string name="text_calendar_btn">Хижрий</string>
+    <string name="text_calendar_data">22 Мухаррам 1443</string>
+    <string name="text_prayer">Бешим</string>
+    <string name="text_time_nz">13:02</string>
+    <string name="text_search">Бул жерден издөө</string>
+    <string name="hint_search">Издөө</string>
+    <string name="E_scanner">E кодду</string>
+    <string name="Favorites">Тандалгандар</string>
+    <string name="zav_ka">Тиркемелер</string>
+    <string name="menu">Меню</string>
+    <string name="label_user">Раимжанов Нурсултан</string>
+    <string name="user_cabinet">Жеке бөлмө</string>
+    <string name="text_settings">Орнотуулар</string>
+    <string name="text_share">Бөлүшүү...</string>
+    <string name="o_app">Колдонмо жөнүндө</string>
+    <string name="text_сr_hal">Халал сертификаттоо органы жөнүндө</string>
+    <string name="text_questions_and_answers">Суроолор жана жооптор</string>
+    <string name="text_event">Окуя</string>
+    <string name="text_personal_area">Жеке бөлмө</string>
+    <string name="name">Аты</string>
+    <string name="phone_user">Телефон</string>
+    <string name="mail">Почта</string>
+    <string name="password_user">Пароль</string>
+    <string name="repeat_password_user">Паролду кайталаныз</string>
+    <string name="pol_user">Жыныс</string>
+    <string name="female_user_radio">Аял</string>
+    <string name="male_user">Эркек</string>
+    <string name="cancel_btn">Баш тартуу</string>
+    <string name="save_btn">Сактоо</string>
+    <string name="todo">Кылуу</string>
+    <string name="settings">Орнотуулар</string>
+    <string name="country_text">Өлкөнү тандаңыз</string>
+    <string name="lang_text">Тилди тандаңыз</string>
+    <string name="theme_setting">Тема</string>
+    <string name="simple_label_country">Олколор</string>
+</resources>

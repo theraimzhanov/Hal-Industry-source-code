@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragmentContainerView"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.motion.halal.ui.main.fragment.MainFragment"
+        android:label="fragment_main"
+        tools:layout="@layout/fragment_main" />
+    <fragment
+        android:id="@+id/catologFragment"
+        android:name="com.motion.halal.ui.main.fragment.CatologFragment"
+        android:label="fragment_catolog"
+        tools:layout="@layout/fragment_catolog" />
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.motion.halal.ui.main.fragment.MenuFragment"
+        android:label="fragment_menu"
+        tools:layout="@layout/fragment_menu" >
+        <action
+            android:id="@+id/action_menuFragment_to_persomalAreaFragment"
+            app:destination="@id/persomalAreaFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_settingFragment"
+            app:destination="@id/settingFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_eventFragment"
+            app:destination="@id/eventFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_questions_and_answersFragment"
+            app:destination="@id/questions_and_answersFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_about_applicationFragment"
+            app:destination="@id/about_applicationFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/persomalAreaFragment"
+        android:name="com.motion.halal.ui.main.menu_fr.personal_area.PersomalAreaFragment"
+        android:label="fragment_persomal_area"
+        tools:layout="@layout/fragment_persomal_area" >
+        <action
+            android:id="@+id/action_persomalAreaFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.motion.halal.ui.main.menu.setting_fr.SettingFragment"
+        android:label="fragment_setting"
+        tools:layout="@layout/fragment_setting" >
+        <action
+            android:id="@+id/action_settingFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/eventFragment"
+        android:name="com.motion.halal.ui.main.Event.EventFragment"
+        android:label="fragment_event"
+        tools:layout="@layout/fragment_event" >
+        <action
+            android:id="@+id/action_eventFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/questions_and_answersFragment"
+        android:name="com.motion.halal.ui.main.questions_and_answers.Questions_and_answersFragment"
+        android:label="fragment_questions_and_answers"
+        tools:layout="@layout/fragment_questions_and_answers" >
+        <action
+            android:id="@+id/action_questions_and_answersFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/about_applicationFragment"
+        android:name="com.motion.halal.ui.main.about_application.About_applicationFragment"
+        android:label="fragment_about_application"
+        tools:layout="@layout/fragment_about_application" >
+        <action
+            android:id="@+id/action_about_applicationFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+    </fragment>
+</navigation>

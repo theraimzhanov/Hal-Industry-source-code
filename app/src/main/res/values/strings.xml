@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Halal.MWL</string>
+    <string name="app_name" translatable="false">Halal.MWL</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="fast_fud">Фаст фуд</string>
@@ -13,4 +13,48 @@
     <string name="Sahariconditerskoe">Сахар и кондитерские изделия</string>
     <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
     <string name="myed_i_producty_pshelovodstbo">Мёд и продукты пчеловодства</string>
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+    <string name="text_country">Страна</string>
+    <string name="text_next">Далее</string>
+    <string name="text_language">Язык</string>
+    <string name="main">Главный</string>
+    <string name="text_ru">Русский</string>
+    <string name="text_ky">Кыргызча</string>
+    <string name="catalog">Каталог</string>
+    <string name="text_calendar_btn">Хижрий</string>
+    <string name="text_calendar_data">22 Мухаррам 1443</string>
+    <string name="text_prayer">Бешим</string>
+    <string name="text_time_nz">13:02</string>
+    <string name="text_search">Поищи здесь</string>
+    <string name="hint_search">Поиск</string>
+    <string name="E_scanner">E кодды</string>
+    <string name="Favorites">Избранное</string>
+    <string name="zav_ka">Заявки</string>
+    <string name="menu">Меню</string>
+    <string name="label_user">Акылбек у Кубаныч</string>
+    <string name="user_cabinet">Личный кабинет</string>
+    <string name="text_settings">Настройки</string>
+    <string name="text_share">Поделиться в...</string>
+    <string name="o_app">О приложении</string>
+    <string name="text_сr_hal">Об органе по сертификации халяль</string>
+    <string name="text_questions_and_answers">Вопросы и ответы</string>
+    <string name="text_event">Событие</string>
+    <string name="text_personal_area">Личный кабинет</string>
+    <string name="name">Имя</string>
+    <string name="phone_user">Телефон</string>
+    <string name="mail">Почта</string>
+    <string name="password_user">Пароль</string>
+    <string name="repeat_password_user">Повторить пароль</string>
+    <string name="pol_user">Пол</string>
+    <string name="female_user_radio">Женский</string>
+    <string name="male_user">Мужской</string>
+    <string name="cancel_btn">Отмена</string>
+    <string name="save_btn">Сохранить</string>
+    <string name="todo">TODO</string>
+    <string name="settings">Настройки</string>
+    <string name="country_text">Выберите страна</string>
+    <string name="lang_text">Выберите язык</string>
+    <string name="theme_setting">Тема</string>
+    <string name="simple_label_country">Страны</string>
+
 </resources>
