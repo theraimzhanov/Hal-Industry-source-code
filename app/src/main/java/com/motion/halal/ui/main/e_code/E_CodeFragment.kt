@@ -27,7 +27,7 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
 
          override fun setupUI() {
                  super.setupUI()
-             initRecycler()
+             initRecycler()//
          }
      private fun initRecycler() {
          tec_e_code.layoutManager = LinearLayoutManager(context)
