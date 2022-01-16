@@ -6,7 +6,6 @@
     android:background="#DEDEDE"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".ui.main.questions_and_answers.Questions_and_answersFragment">
-
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/main_toolnar"
         android:layout_width="match_parent"
@@ -54,20 +53,30 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/main_toolnar" />
 
-
-    <EditText
-        android:id="@+id/message"
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="374dp"
-        android:singleLine="true"
-        android:gravity="top"
-        android:padding="10dp"
-        android:hint="@string/hint_text"
-        android:layout_marginTop="4dp"
-        android:textColor="@color/black"
         android:layout_height="120dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="17dp"
         android:background="@drawable/et_shape_answers"
-        android:inputType="textCapSentences|textAutoCorrect"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="@+id/tv_questions"
-        app:layout_constraintTop_toBottomOf="@+id/tv_questions" />
+        app:layout_constraintTop_toBottomOf="@+id/tv_questions">
+   <EditText
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:gravity="start"
+       android:textColorLink="@color/halal"
+       android:hint="@string/hint_text"
+       android:textSize="15dp"
+       android:textColor="@color/halal"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>
 

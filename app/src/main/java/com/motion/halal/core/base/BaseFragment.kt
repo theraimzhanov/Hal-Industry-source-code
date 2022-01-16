@@ -4,10 +4,12 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Toolbar
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.Observer
 import com.motion.halal.R
 import com.motion.halal.utils.networkConnectivityChecker.NetworkConnectivityChecker
+import kotlinx.android.synthetic.main.fragment_main.*
 
 abstract class BaseFragment(private val layout: Int) :
     Fragment() {
@@ -26,6 +28,7 @@ abstract class BaseFragment(private val layout: Int) :
         savedInstanceState: Bundle?
     ): View? {
         return inflater.inflate(layout, container, false)
+
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -44,5 +47,7 @@ abstract class BaseFragment(private val layout: Int) :
 
 
     open fun showDisconnectState() {}
+
+
 
 }
