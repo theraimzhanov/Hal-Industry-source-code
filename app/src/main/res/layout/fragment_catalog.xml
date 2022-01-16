@@ -35,13 +35,12 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:text="@string/catolog_main"
+            android:text="@string/catalaog_main"
             android:fontFamily="@font/ttv"
             android:textStyle="normal"
             android:textColor="@color/white"
             android:textSize="20sp" />
     </androidx.appcompat.widget.Toolbar>
-
 
     <LinearLayout
         android:id="@+id/line_btn"
@@ -56,7 +55,6 @@
         <RelativeLayout
             android:layout_width="170dp"
             android:layout_height="51dp"
-
             android:background="@drawable/shape_halal_abdu">
 
             <ImageView
@@ -98,7 +96,6 @@
                 android:textColor="#FFFFFF"
                 android:textSize="11dp" />
         </RelativeLayout>
-
 
         <RelativeLayout
             android:id="@+id/namazubakyty_catolog"
@@ -193,263 +190,637 @@
         android:layout_marginTop="238dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="630dp"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
             android:gravity="center"
             android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent">
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
-                app:layout_constraintStart_toStartOf="parent"
+                android:background="@drawable/radious_shape"
                 app:layout_constraintEnd_toEndOf="parent"
-                android:background="@drawable/radious_shape">
+                app:layout_constraintStart_toStartOf="parent">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:layout_marginLeft="33px"
                     android:src="@drawable/icon_fast_fud"
+                    app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"/>
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
                     android:layout_width="88dp"
                     android:layout_height="21dp"
-                    android:textStyle="normal"
-                    android:textSize="17dp"
-                    android:textColor="#0A8791"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="97dp"
-                    android:text="@string/fast_fud"/>
+                    android:text="@string/fast_fud"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <ImageView
                     android:layout_width="8dp"
                     android:layout_height="15dp"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="350dp"
-                    android:src="@drawable/rectangle_next"/>
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
                 android:layout_marginTop="20dp"
-                android:background="@drawable/radious_shape">
+                android:background="@drawable/radious_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:layout_marginLeft="33px"
                     android:src="@drawable/myaso_i_producty"
+                    app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"/>
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
                     android:layout_width="220dp"
                     android:layout_height="22dp"
-                    android:textStyle="normal"
-                    android:textSize="17dp"
-                    android:textColor="#0A8791"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="97dp"
-                    android:text="@string/myasoiproducty"/>
+                    android:text="@string/myasoiproducty"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <ImageView
                     android:layout_width="8dp"
                     android:layout_height="15dp"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="350dp"
-                    android:src="@drawable/rectangle_next"/>
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
                 android:layout_marginTop="20dp"
-                android:background="@drawable/radious_shape">
+                android:background="@drawable/radious_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:layout_marginLeft="33px"
-                    android:src="@drawable/sahar_i_konditerskoe"
+                    android:src="@drawable/rectangle_abdu"
+                    app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"/>
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="29dp"
+                    android:layout_height="29dp"
+                    android:layout_marginLeft="23dp"
+                    android:src="@drawable/myaso_i_ptisy"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
-                    android:layout_width="245dp"
+                    android:layout_width="200dp"
                     android:layout_height="20dp"
-                    android:textStyle="normal"
-                    android:textSize="16dp"
-                    android:textColor="#0A8791"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="97dp"
-                    android:text="@string/Sahariconditerskoe"/>
+                    android:layout_marginBottom="20dp"
+                    android:text="Мясо птицы, яйца птицы "
+                    android:textColor="#0A8791"
+                    android:textSize="16dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="220dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="97dp"
+                    android:layout_marginTop="16dp"
+                    android:text="и продукция их переработки"
+                    android:textColor="#0A8791"
+                    android:textSize="16dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <ImageView
                     android:layout_width="8dp"
                     android:layout_height="15dp"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="350dp"
-                    android:src="@drawable/rectangle_next"/>
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
-                app:layout_constraintStart_toStartOf="parent"
                 android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
                 app:layout_constraintEnd_toEndOf="parent"
-                android:background="@drawable/radious_shape">
+                app:layout_constraintStart_toStartOf="parent">
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/rectangle_abdu"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="29dp"
+                    android:layout_marginLeft="23dp"
+                    android:src="@drawable/moloko_moloshnye"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="245dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="97dp"
+                    android:text="@string/moloko_i_moloshnye"
+                    android:textColor="#0A8791"
+                    android:textSize="16dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:layout_marginLeft="33px"
                     android:src="@drawable/zernoe_i_zernowie_producty"
+                    app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"/>
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
                     android:layout_width="223dp"
                     android:layout_height="22dp"
-                    android:textStyle="normal"
-                    android:textSize="16dp"
-                    android:textColor="#0A8791"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="97dp"
-                    android:text="@string/zernoe_zernowyeproducty"/>
+                    android:text="@string/zernoe_zernowyeproducty"
+                    android:textColor="#0A8791"
+                    android:textSize="16dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <ImageView
                     android:layout_width="8dp"
                     android:layout_height="15dp"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="350dp"
-                    android:src="@drawable/rectangle_next"/>
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
-                app:layout_constraintStart_toStartOf="parent"
                 android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
                 app:layout_constraintEnd_toEndOf="parent"
-                android:background="@drawable/radious_shape">
+                app:layout_constraintStart_toStartOf="parent">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/rectangle_abdu"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="9dp"
+                    android:layout_height="28dp"
+                    android:layout_marginLeft="20dp"
+                    android:src="@drawable/suu"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="28dp"
+                    android:layout_marginLeft="33dp"
+                    android:src="@drawable/maslo"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="250dp"
+                    android:layout_height="22dp"
+                    android:layout_marginLeft="97dp"
+                    android:layout_marginBottom="20dp"
+                    android:text="Масла и жиры растительного "
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="220dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="93dp"
+                    android:layout_marginTop="15dp"
+                    android:text="и животного происхождения"
+                    android:textColor="#0A8791"
+                    android:textSize="16dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:layout_marginLeft="33px"
                     android:src="@drawable/fructy_i_ovoshi"
+                    app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"/>
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
-                    android:layout_width="135dp"
-                    android:layout_height="32dp"
-                    android:textStyle="normal"
-                    android:textSize="17dp"
-                    android:textColor="#0A8791"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_width="220dp"
+                    android:layout_height="20dp"
                     android:layout_marginLeft="97dp"
-                    android:text="Фрукты и овощи"/>
+                    android:layout_marginBottom="20dp"
+                    android:text="Фрукты, овощи "
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="150dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="97dp"
+                    android:layout_marginTop="15dp"
+                    android:text="и продукты из них"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <ImageView
                     android:layout_width="8dp"
                     android:layout_height="15dp"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"
                     android:layout_marginLeft="350dp"
-                    android:src="@drawable/rectangle_next"/>
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
-                app:layout_constraintStart_toStartOf="parent"
                 android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
                 app:layout_constraintEnd_toEndOf="parent"
-                android:background="@drawable/radious_shape">
+                app:layout_constraintStart_toStartOf="parent">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/rectangle_abdu"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="10dp"
+                    android:src="@drawable/sahar_i_conditerskoe_izdelia"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="220dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="97dp"
+                    android:layout_marginBottom="20dp"
+                    android:text="Сахар и кондитерские"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_marginBaseline="20dp" />
+
+                <TextView
+                    android:layout_width="100dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="97dp"
+                    android:layout_marginTop="15dp"
+                    android:text=" изделия"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/rectangle_abdu"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="35dp"
+                    android:src="@drawable/cola"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="23dp"/>
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/coca_cola"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="0dp"/>
+
+                <ImageView
+                    android:layout_width="10dp"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="40dp"
+                    android:src="@drawable/flesh_up"
+                    android:layout_marginTop="10dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="245dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="97dp"
+                    android:text="Вода и напитки"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:textStyle="normal"
+                    android:layout_marginBottom="20dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="145dp"
+                    android:layout_height="20dp"
+                    android:text=" (безалкоогольные)"
+                    android:textColor="#0A8791"
+                    android:textStyle="normal"
+                    android:layout_marginTop="15dp"
+                    android:textSize="17dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:layout_marginLeft="33px"
                     android:src="@drawable/myed_i_producty_pshelovodstvo"
+                    app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toTopOf="parent"
-                    app:layout_constraintBottom_toBottomOf="parent"/>
+                    app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
                     android:layout_width="245dp"
                     android:layout_height="20dp"
-                    android:textStyle="normal"
-                    android:textSize="17dp"
+                    android:layout_marginLeft="97dp"
+                    android:text="Мёд и продукты"
                     android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:layout_marginBottom="20dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="120dp"
+                    android:layout_height="20dp"
+                    android:text="пеловодства"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:layout_marginTop="15dp"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintBottom_toBottomOf="parent"
-                    android:layout_marginLeft="97dp"
-                    android:text="@string/myed_i_producty_pshelovodstbo"/>
+                    android:layout_marginLeft="97dp"/>
 
                 <ImageView
                     android:layout_width="8dp"
                     android:layout_height="15dp"
+                    android:layout_marginLeft="350dp"
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="374dp"
+                android:layout_height="77dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/radious_shape"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/rectangle_abdu"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="33px"
+                    android:src="@drawable/pishevye_dobavki"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="245dp"
+                    android:layout_height="20dp"
+                    android:layout_marginLeft="97dp"
+                    android:text="Пищевые добавки,"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:layout_marginBottom="20dp"
+                    android:textStyle="normal"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:layout_width="120dp"
+                    android:layout_height="20dp"
+                    android:text=" смеси и ингредиенты"
+                    android:textColor="#0A8791"
+                    android:textSize="17dp"
+                    android:layout_marginTop="15dp"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintBottom_toBottomOf="parent"
+                    android:layout_marginLeft="97dp"/>
+
+                <ImageView
+                    android:layout_width="8dp"
+                    android:layout_height="15dp"
                     android:layout_marginLeft="350dp"
-                    android:src="@drawable/rectangle_next"/>
+                    android:src="@drawable/rectangle_next"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
         </LinearLayout>
 
     </ScrollView>
-
-
-
 
 </androidx.constraintlayout.widget.ConstraintLayout>

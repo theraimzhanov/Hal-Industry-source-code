@@ -43,4 +43,21 @@
     <string name="lang_text">Тилди тандаңыз</string>
     <string name="theme_setting">Тема</string>
     <string name="simple_label_country">Олколор</string>
+    <string name="zernoe_zernowyeproducty">Дан жана дан азыктары</string>
+    <string name="Sahariconditerskoe">Кант жана кондитердик азыктар</string>
+    <string name="myasoiproducty">Эт жана эт азыктары</string>
+    <string name="myaso_ptisa_yaysa_ptisy">Бакма канаттуулардын эти, бакма канаттуулардын жумурткалары жана аларды кайра иштетүү продуктылары</string>
+    <string name="moloko_i_moloshnye">Сүт жана сүт азыктары</string>
+    <string name="lisenzia">ЛИЦЕНЗИЯЛАР</string>
+    <string name="versia">Версия 2.21.17.24</string>
+    <string name="halal_industria_years">2021-2022 “Халал индустриясы“</string>
+    <string name="halal_industria">Халал индустриясы</string>
+    <string name="catalaog_main">каталог</string>
+    <string name="fast_fud">Фаст фуд</string>
+    <string name="search">Бул жерден издеңиз</string>
+    <string name="ocklock">13:02</string>
+    <string name="beshim">Бешим</string>
+    <string name="data">22 Мухаррам 1443</string>
+    <string name="hijriy">Xижрий</string>
+    <string name="o_prilojenye">Колдонмо жөнүндө</string>
 </resources>

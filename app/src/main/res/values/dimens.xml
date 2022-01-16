@@ -66,4 +66,6 @@
     <dimen name="setting_img">25dp</dimen>
     <dimen name="recycler_margin_horizontal">20dp</dimen>
     <dimen name="margin_top">10dp</dimen>
+    <dimen name="time_size">20dp</dimen>
+    <dimen name="day_namaz">30sp</dimen>
 </resources>
