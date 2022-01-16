@@ -182,6 +182,7 @@
 
     <androidx.recyclerview.widget.RecyclerView
         android:layout_width="match_parent"
+        android:id="@+id/tec_e_code"
         android:layout_height="0dp"
         android:layout_marginTop="16dp"
         tools:listitem="@layout/list_e_code"

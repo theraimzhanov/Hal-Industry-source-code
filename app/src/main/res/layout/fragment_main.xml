@@ -161,8 +161,7 @@
         app:layout_constraintBottom_toTopOf="@+id/ed_Iskat"
         app:layout_constraintStart_toStartOf="@+id/ed_Iskat"
         app:layout_constraintTop_toTopOf="@+id/line_btn" />
-
-    <EditText
+    <SearchView
         android:id="@+id/ed_Iskat"
         android:layout_width="@dimen/drop_text_btn"
         android:layout_height="@dimen/et_height"
@@ -174,18 +173,16 @@
         android:elevation="@dimen/margin_top_text"
         android:fontFamily="@font/ttv"
         android:textStyle="normal"
-        android:hint="@string/hint_search"
+        android:queryHint="@string/hint_search"
         android:alpha="0.6"
         android:paddingStart="@dimen/start_et"
-        android:soundEffectsEnabled="true"
-        android:textIsSelectable="false"
         android:textSize="@dimen/recycler_margin_top"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/line_btn"
         app:textInputLayoutFocusedRectEnabled="false">
 
-    </EditText>
+    </SearchView>
 
     <RelativeLayout
         android:id="@+id/banner"
