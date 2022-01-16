@@ -1,5 +1,14 @@
 package com.motion.halal.ui.main.fragment
 
+import android.os.Bundle
+import android.view.View
+import android.widget.SearchView
+import android.widget.Toast
+import android.widget.Toolbar
+import androidx.core.content.ContextCompat
+import androidx.navigation.fragment.findNavController
+import androidx.navigation.ui.AppBarConfiguration
+import androidx.navigation.ui.setupWithNavController
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ui.main.HomeActivity
@@ -16,10 +25,13 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
 
     }
 
+
     override fun setupUI() {
         super.setupUI()
         nextFragment()
+
     }
+
 
     private fun nextFragment() {
         zayavka.setOnClickListener {
@@ -37,4 +49,12 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
 
 
     }
+
+
+
+
+
+
+
+
 }

@@ -2,9 +2,11 @@ package com.motion.halal.ui.main
 
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
+import androidx.appcompat.widget.Toolbar
 import androidx.navigation.NavController
 import androidx.navigation.fragment.NavHostFragment
 import androidx.navigation.fragment.findNavController
+import androidx.navigation.ui.setupActionBarWithNavController
 import androidx.navigation.ui.setupWithNavController
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import com.motion.halal.R
@@ -26,4 +28,5 @@ class HomeActivity : BaseActivity(R.layout.activity_home) {
         val navHostFragment = supportFragmentManager.findFragmentById(R.id.fragmentContainerViewmain) as NavHostFragment
         navController = navHostFragment.navController
     }
+
 }
