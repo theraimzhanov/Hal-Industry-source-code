@@ -1,5 +1,6 @@
 package com.motion.halal.ui.main.fragment
 
+import android.view.View
 import android.os.Bundle
 import android.view.View
 import android.widget.SearchView
@@ -12,6 +13,7 @@ import androidx.navigation.ui.setupWithNavController
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ui.main.HomeActivity
+import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_main.*
 
 
@@ -20,7 +22,11 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
     override fun setupObservers() {
 
     }
+    override fun showBottomNavigation() {
+        super.showBottomNavigation()
+        requireActivity().bottomNavigationView.visibility = View.VISIBLE
 
+    }
     override fun showConnectedState() {
 
     }
@@ -46,7 +52,9 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
         Izbrannoe.setOnClickListener{
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_favorite_Fragment)
         }
-
+        btnBackFromMain.setOnClickListener {
+            activity?.finish()
+        }
 
     }
 

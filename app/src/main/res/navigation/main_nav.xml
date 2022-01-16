@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/fragmentContainerView"
-    app:startDestination="@id/mainFragment">
+    app:startDestination="@id/screenFragment">
 
     <fragment
         android:id="@+id/mainFragment"
@@ -31,6 +31,9 @@
         <action
             android:id="@+id/action_catologFragment_to_company_directory_Fragment"
             app:destination="@id/company_directory_Fragment" />
+        <action
+            android:id="@+id/action_catologFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
     </fragment>
     <fragment
         android:id="@+id/menuFragment"
@@ -52,6 +55,9 @@
         <action
             android:id="@+id/action_menuFragment_to_about_applicationFragment"
             app:destination="@id/about_applicationFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_catologFragment"
+            app:destination="@id/catologFragment" />
     </fragment>
     <fragment
         android:id="@+id/persomalAreaFragment"
@@ -70,6 +76,12 @@
         <action
             android:id="@+id/action_settingFragment_to_menuFragment"
             app:destination="@id/menuFragment" />
+        <action
+            android:id="@+id/action_settingFragment_to_langFragment"
+            app:destination="@id/langFragment" />
+        <action
+            android:id="@+id/action_settingFragment_to_countryFragment"
+            app:destination="@id/countryFragment" />
     </fragment>
     <fragment
         android:id="@+id/eventFragment"
@@ -154,5 +166,62 @@
         <action
             android:id="@+id/action_favorite_Fragment_to_mainFragment"
             app:destination="@id/mainFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/screenFragment"
+        android:name="com.motion.halal.ui.choose.ScreenFragment"
+        android:label="fragment_screen"
+        tools:layout="@layout/fragment_screen" >
+        <action
+            app:popUpTo="@id/fragmentContainerView"
+            app:popUpToInclusive="true"
+            android:id="@+id/action_screenFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+        <action
+            app:popUpTo="@id/fragmentContainerView"
+            app:popUpToInclusive="true"
+            android:id="@+id/action_screenFragment_to_chooseFragment"
+            app:destination="@id/chooseFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/chooseFragment"
+        android:name="com.motion.halal.ui.choose.ChooseFragment"
+        android:label="fragment_choose"
+        tools:layout="@layout/fragment_choose" >
+        <action
+            android:id="@+id/action_chooseFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:popUpTo="@id/fragmentContainerView"
+            app:popUpToInclusive="true"/>
+        <action
+            android:id="@+id/action_chooseFragment_to_langFragment"
+            app:destination="@id/langFragment" />
+        <action
+            android:id="@+id/action_chooseFragment_to_countryFragment"
+            app:destination="@id/countryFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/countryFragment"
+        android:name="com.motion.halal.ui.choose.CountryFragment"
+        android:label="fragment_country"
+        tools:layout="@layout/fragment_country" >
+        <action
+            android:id="@+id/action_countryFragment_to_chooseFragment"
+            app:destination="@id/chooseFragment" />
+        <action
+            android:id="@+id/action_countryFragment_to_settingFragment"
+            app:destination="@id/settingFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/langFragment"
+        android:name="com.motion.halal.ui.choose.LangFragment"
+        android:label="fragment_lang"
+        tools:layout="@layout/fragment_lang" >
+        <action
+            android:id="@+id/action_langFragment_to_chooseFragment"
+            app:destination="@id/chooseFragment" />
+        <action
+            android:id="@+id/action_langFragment_to_settingFragment"
+            app:destination="@id/settingFragment" />
     </fragment>
 </navigation>

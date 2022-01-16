@@ -13,21 +13,11 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.HalalMWL">
-        <activity
-            android:name=".ui.choose.CountryActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.choose.LanguageActivity"
-            android:exported="false" />
+
         <activity
             android:name=".ui.main.HomeActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.choose.ChooseActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.splash.MainActivity"
-            android:exported="true">
+            android:exported="true" >
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 

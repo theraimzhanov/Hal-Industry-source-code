@@ -1,14 +1,14 @@
 package com.motion.halal.ui.main.menu.setting_fr
 
+import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
-import androidx.activity.OnBackPressedCallback
+import android.view.View
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
-import com.motion.halal.ui.choose.CountryActivity
-import com.motion.halal.ui.choose.LanguageActivity
 import com.motion.halal.ui.main.HomeActivity
+import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_setting.*
 
 
@@ -18,30 +18,38 @@ class SettingFragment : BaseFragment(R.layout.fragment_setting) {
         navigate()
 
     }
+    override fun showBottomNavigation() {
+        super.showBottomNavigation()
+        requireActivity().bottomNavigationView.visibility = View.VISIBLE
+
+    }
 
     override fun setupObservers() {}
 
     override fun showConnectedState() {}
 
     private fun navigate() {
+        saveClick(true)
         btn_back_menu_to_settings.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_settingFragment_to_menuFragment)
         }
         setting_country.setOnClickListener {
-            val intent = Intent(activity?.application, CountryActivity::class.java)
-            intent.putExtra("fr",true)
-            startActivity(intent)
-            (activity as Activity?)!!.overridePendingTransition(0, 0)
+            (activity as HomeActivity).navController.navigate(R.id.action_settingFragment_to_countryFragment)
         }
         setting_lang.setOnClickListener {
-            val intent = Intent(activity?.application, LanguageActivity::class.java)
-            intent.putExtra("fr",true)
-            startActivity(intent)
-            (activity as Activity?)!!.overridePendingTransition(0, 0)
+            (activity as HomeActivity).navController.navigate(R.id.action_settingFragment_to_langFragment)
         }
         repair_theme.setOnClickListener {
 
         }
     }
+    @SuppressLint("CommitPrefEdits")
+    private fun saveClick(click: Boolean) {
+        val sharedPreferences =
+            requireActivity().getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
+        sharedPreferences.edit().apply {
+            putBoolean("oneTime", click)
+        }.apply()
 
+    }
 }
