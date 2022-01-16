@@ -2,29 +2,42 @@ package com.motion.halal.ui.choose
 
 import android.annotation.SuppressLint
 import android.content.Context
-import android.content.Intent
 import android.content.SharedPreferences
-import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
+import androidx.fragment.app.Fragment
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
 import com.motion.halal.R
-import com.motion.halal.core.base.BaseActivity
+import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ext.Helper
 import com.motion.halal.ui.main.HomeActivity
-import com.motion.halal.ui.main.menu.setting_fr.SettingFragment
-import kotlinx.android.synthetic.main.activity_language.*
+import kotlinx.android.synthetic.main.activity_home.*
+import kotlinx.android.synthetic.main.fragment_lang.*
 
-class LanguageActivity : BaseActivity(R.layout.activity_language) {
+
+open class LangFragment : BaseFragment(R.layout.fragment_lang) {
 
     private lateinit var sharedPreferences: SharedPreferences
 
+    override fun setupObservers() {
 
+    }
+
+    override fun showBottomNavigation() {
+        super.showBottomNavigation()
+        requireActivity().bottomNavigationView.visibility = View.GONE
+    }
     override fun setupUI() {
-        sharedPreferences = getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
+        super.setupUI()
+        sharedPreferences = requireActivity().getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
         navigate()
         installRadioButton()
         setValue()
-    }
 
+    }
+    override fun showConnectedState() {
+    }
     private fun installRadioButton() {
         val state = sharedPreferences.getInt("checked", 3)
         if (state == 1) {
@@ -33,7 +46,6 @@ class LanguageActivity : BaseActivity(R.layout.activity_language) {
             btn_ru.isChecked = true
         }
     }
-
     private fun setValue() {
         group_lang.setOnCheckedChangeListener { radioGroup, i ->
 
@@ -48,14 +60,13 @@ class LanguageActivity : BaseActivity(R.layout.activity_language) {
             }
         }
     }
-
     @SuppressLint("CommitPrefEdits")
     private fun saveLang(value: String) {
 
         sharedPreferences.edit().apply {
             putString("lang", value)
         }.apply()
-        Helper.setLang(this)
+        Helper.setLang(requireContext())
     }
 
     @SuppressLint("CommitPrefEdits")
@@ -66,18 +77,13 @@ class LanguageActivity : BaseActivity(R.layout.activity_language) {
     }
 
     private fun navigate() {
+        val oneTime = sharedPreferences.getBoolean("oneTime",false)
         btnBackFromLanguage.setOnClickListener {
-            val intent = intent
-            val fr = intent.getBooleanExtra("fr", false)
-            if (fr) {
-                startActivity(Intent(this, HomeActivity::class.java))
-                finish()
-            } else {
-                startActivity(Intent(this, ChooseActivity::class.java))
-
+          when(oneTime){
+           true -> (activity as HomeActivity).navController.navigate(R.id.action_langFragment_to_settingFragment)
+           false-> (activity as HomeActivity).navController.navigate(R.id.action_langFragment_to_chooseFragment)
             }
+        }
         }
     }
 
-
-}

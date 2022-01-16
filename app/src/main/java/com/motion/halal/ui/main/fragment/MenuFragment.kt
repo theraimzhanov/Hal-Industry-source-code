@@ -1,16 +1,8 @@
 package com.motion.halal.ui.main.fragment
 
 import android.content.Intent
-import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
-import androidx.navigation.NavController
-import androidx.navigation.Navigation
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
-import com.motion.halal.ui.choose.ChooseActivity
 import com.motion.halal.ui.main.HomeActivity
 
 import kotlinx.android.synthetic.main.fragment_menu.*
@@ -41,7 +33,10 @@ open class MenuFragment : BaseFragment(R.layout.fragment_menu) {
         btn_application.setOnClickListener{
             (activity as HomeActivity).navController.navigate(R.id.action_menuFragment_to_about_applicationFragment)
         }
+        btnBackFromMain.setOnClickListener {
+            (activity as HomeActivity).navController.navigate(R.id.action_menuFragment_to_catologFragment)
 
+        }
 
     }
     private fun shareApp() {

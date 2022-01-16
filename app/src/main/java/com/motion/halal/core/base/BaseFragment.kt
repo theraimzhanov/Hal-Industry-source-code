@@ -25,7 +25,9 @@ abstract class BaseFragment(private val layout: Int) :
         container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View? {
+        showBottomNavigation()
         return inflater.inflate(layout, container, false)
+
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -33,6 +35,9 @@ abstract class BaseFragment(private val layout: Int) :
         setupUI()
         setupObservers()
         NetworkConnectivityChecker.observe(viewLifecycleOwner, liveDataObserver)
+    }
+
+    open fun showBottomNavigation() {
     }
 
     abstract fun setupObservers()
