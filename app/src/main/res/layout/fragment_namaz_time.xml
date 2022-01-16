@@ -55,7 +55,7 @@
         android:gravity="center"
         android:text="10:18:24"
         android:textColor="#F3DC4A"
-        android:textSize="30sp"
+        android:textSize="@dimen/day_namaz"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -81,7 +81,7 @@
         android:layout_marginTop="60dp"
         android:text="Багымдат"
         android:textColor="#F3DC4A"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         android:textStyle="normal"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -94,7 +94,7 @@
         android:layout_marginTop="60dp"
         android:text="04:46"
         android:textColor="#F3DC4A"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -107,7 +107,7 @@
         android:layout_marginTop="95dp"
         android:text="Кундун чыгуусу"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -119,7 +119,7 @@
         android:layout_marginTop="95dp"
         android:text="06:26"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -132,7 +132,7 @@
         android:layout_marginTop="125dp"
         android:text="Бешим"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -144,7 +144,7 @@
         android:layout_marginTop="125dp"
         android:text="13:02"
         android:textColor="@color/white"
-        android:textSize="20sp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -157,7 +157,7 @@
         android:layout_marginTop="155dp"
         android:text="Аср"
         android:textColor="@color/white"
-        android:textSize="20sp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -169,7 +169,7 @@
         android:layout_marginTop="155dp"
         android:text="17:41"
         android:textColor="@color/white"
-        android:textSize="20sp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -182,7 +182,7 @@
         android:layout_marginTop="185dp"
         android:text="Шам"
         android:textColor="@color/white"
-        android:textSize="20sp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -194,7 +194,7 @@
         android:layout_marginTop="185dp"
         android:text="19:41"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -207,7 +207,7 @@
         android:layout_marginTop="215dp"
         android:text="Куптан"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -219,7 +219,7 @@
         android:layout_marginTop="215dp"
         android:text="21:08"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -232,7 +232,7 @@
         android:layout_marginTop="245dp"
         android:text="Тахажжуд"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -244,7 +244,7 @@
         android:layout_marginTop="245dp"
         android:text="03:32"
         android:textColor="@color/white"
-        android:textSize="20dp"
+        android:textSize="@dimen/time_size"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />

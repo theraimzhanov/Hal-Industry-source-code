@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name" translatable="false">Halal.MWL</string>
     <!-- TODO: Remove or change this placeholder text -->
+
     <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
     <string name="text_country">Страна</string>
     <string name="text_next">Далее</string>
@@ -54,7 +55,6 @@
     <string name="tip_pradukt">Тип продукта</string>
     <string name="kontack_inff">Контактная информация</string>
     <string name="fio">Ф.И.О</string>
-    <string name="fast_fud">Фаст фуды</string>
     <string name="myasoiproducty">Мясо и мясопродукты</string>
     <string name="Sahariconditerskoe">Сахар и кондитерские изделия</string>
     <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
