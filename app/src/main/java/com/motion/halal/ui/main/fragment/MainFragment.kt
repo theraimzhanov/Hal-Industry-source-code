@@ -2,7 +2,6 @@ package com.motion.halal.ui.main.fragment
 
 import android.view.View
 import android.os.Bundle
-import android.view.View
 import android.widget.SearchView
 import android.widget.Toast
 import android.widget.Toolbar
