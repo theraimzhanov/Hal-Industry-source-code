@@ -47,5 +47,37 @@
     <string name="lang_text">Выберите язык</string>
     <string name="theme_setting">Тема</string>
     <string name="simple_label_country">Страны</string>
+    <string name="e_code_text">Тамак -аш кошулмалары E105 (Yellow Yellow AB) - бул синтетикалык сары боек...</string>
+    <string name="text_haram">Харам</string>
+    <string name="text_add">Добавить</string>
+    <string name="o_cappania">О компании</string>
+    <string name="motion_web">Motion Web</string>
+    <string name="name_company">Имя компании</string>
+    <string name="INN">ИНН</string>
+    <string name="tip_pradukt">Тип продукта</string>
+    <string name="kontack_inff">Контактная информация</string>
+    <string name="fio">Ф.И.О</string>
+    <string name="fast_fud">Фаст фуды</string>
+    <string name="myasoiproducty">Мясо и мясопродукты</string>
+    <string name="Sahariconditerskoe">Сахар и кондитерские изделия</string>
+    <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
+    <string name="Fruits">Фрукты и овощи</string>
+    <string name="myed_i_producty_pshelovodstbo">Мёд и продукты пчеловодства</string>
+
+    <string name="catalog_directory">Каталог компании</string>
+    <string name="answer_otprav">Суроо бериңиз</string>
+    <string name="hint_text">Нажмите, чтобы отправить вопрос</string>
+
+
+    <string name="country_1">Кыргызстан</string>
+    <string name="country_2">Австралия</string>
+    <string name="country_3">Азия</string>
+    <string name="country_4">Африка</string>//
+    <string name="country_5">Европа</string>
+    <string name="country_6">США</string>
+    <string name="country_7">Россия</string>
+    <string name="country_8">Северная Америка</string>
+    <string name="country_9">Южная Америка</string>
+
 
 </resources>
