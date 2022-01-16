@@ -31,6 +31,9 @@ open class CatologFragment : BaseFragment(R.layout.fragment_catalog2) {
          btn_fast_fud.setOnClickListener{
              (activity as HomeActivity).navController.navigate(R.id.action_catologFragment_to_company_directory_Fragment)
          }
+         btnBackFromCatalog.setOnClickListener {
+             (activity as HomeActivity).navController.navigate(R.id.action_catologFragment_to_mainFragment)
+         }
      }
 
 

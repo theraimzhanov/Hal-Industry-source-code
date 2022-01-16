@@ -5,7 +5,6 @@ import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.Observer
 import com.motion.halal.utils.networkConnectivityChecker.NetworkConnectivityChecker
-import kotlinx.android.synthetic.main.activity_choose.*
 import kotlinx.android.synthetic.main.activity_home.*
 
 

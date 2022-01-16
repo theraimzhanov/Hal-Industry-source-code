@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:background="@drawable/start_photo"
     android:layout_height="match_parent"
-    tools:context=".ui.choose.ChooseActivity">
-
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/start_photo"
+    tools:context=".ui.choose.ChooseFragment">
 
     <View
         android:layout_width="match_parent"
@@ -48,8 +47,6 @@
         app:layout_constraintEnd_toEndOf="@id/btnCountry"
         app:layout_constraintStart_toStartOf="@id/btnCountry"
         app:layout_constraintTop_toBottomOf="@id/btnCountry" />
-
-
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
