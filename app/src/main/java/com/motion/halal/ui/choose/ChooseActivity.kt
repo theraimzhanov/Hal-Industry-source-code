@@ -1,20 +1,43 @@
 package com.motion.halal.ui.choose
 
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.Intent
 import androidx.navigation.NavController
-import androidx.navigation.fragment.NavHostFragment
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseActivity
-import com.motion.halal.ui.choose_fr.MainViewModel
-import com.motion.halal.utils.networkConnectivityChecker.NetworkConnectivityChecker
+import com.motion.halal.ui.main.HomeActivity
 import kotlinx.android.synthetic.main.activity_choose.*
 import org.koin.android.ext.android.inject
 
 class ChooseActivity : BaseActivity(R.layout.activity_choose) {
 
-    lateinit var navController: NavController
     private val viewModel: MainViewModel by inject()
     override fun setupUI() {
-        val navHostFragment = supportFragmentManager.findFragmentById(R.id.fragmentContainer_view) as NavHostFragment
-        navController = navHostFragment.navController
+        navigate()
     }
+
+    private fun navigate() {
+        btnCountry.setOnClickListener {
+         startActivity(Intent(this,CountryActivity::class.java))
+        }
+        btnLanguage.setOnClickListener {
+            startActivity(Intent(this,LanguageActivity::class.java))
+
+        }
+        btnNext.setOnClickListener {
+            saveOnBoard(true)
+            startActivity(Intent(this,HomeActivity::class.java))
+            finish()
+
+        }
+    }
+    @SuppressLint("CommitPrefEdits")
+    private fun saveOnBoard( click:Boolean) {
+        val sharedPreferences = getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
+        sharedPreferences.edit().apply{
+            putBoolean("click",click)
+        }.apply()
+    }
+
 }

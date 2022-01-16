@@ -1,6 +1,6 @@
 package com.motion.halal.di
 
-import com.motion.halal.ui.choose_fr.MainViewModel
+import com.motion.halal.ui.choose.MainViewModel
 import org.koin.androidx.viewmodel.dsl.viewModel
 
 import org.koin.core.module.Module

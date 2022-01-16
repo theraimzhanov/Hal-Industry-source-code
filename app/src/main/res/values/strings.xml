@@ -47,19 +47,5 @@
     <string name="lang_text">Выберите язык</string>
     <string name="theme_setting">Тема</string>
     <string name="simple_label_country">Страны</string>
-    <string name="o_prilojenye">О приложении</string>
-    <string name="halal_industria">Халал индустрия</string>
-    <string name="halal_industria_years">2021-2022 “Халал индустрия“</string>
-    <string name="versia">Версия 2.21.17.24</string>
-    <string name="lisenzia">ЛИЦЕНЗИИ</string>
-    <string name="catalaog_main">каталог</string>
-    <string name="fast_fud">Фаст фуд</string>
-    <string name="ocklock">13:02</string>
-    <string name="beshim">Бешим</string>
-    <string name="data">22 Мухаррам 1443</string>
-    <string name="hijriy">Xижрий</string>
-    <string name="search">Поищи здесь</string>
-    <string name="moloko_i_moloshnye">Молоко и молочные продукты</string>
-    <string name="myaso_ptisa_yaysa_ptisy">Мясо птицы, яйца птицы и продукция их переработки</string>
 
 </resources>

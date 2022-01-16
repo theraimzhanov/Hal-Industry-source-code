@@ -5,8 +5,8 @@
     android:layout_width="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:background="#E5E5E5"
-    android:layout_height="match_parent"
-    tools:context=".сatalog.CatalogFragment">
+    tools:context=".ui.main.fragment.CatologFragment"
+    android:layout_height="match_parent">
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/main_toolnar"
@@ -35,6 +35,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
+            android:text="@string/catalog"
             android:text="@string/catalaog_main"
             android:fontFamily="@font/ttv"
             android:textStyle="normal"
@@ -79,7 +80,7 @@
                 android:layout_marginEnd="70dp"
                 android:layout_marginBottom="8dp"
                 android:layout_toEndOf="@+id/calender_hijriy"
-                android:text="@string/hijriy"
+                android:text="@string/text_calendar_btn"
                 android:textColor="#FFFFFF" />
 
             <TextView
@@ -92,7 +93,7 @@
                 android:layout_marginEnd="2dp"
                 android:layout_marginBottom="8dp"
                 android:layout_toEndOf="@+id/calender_hijriy"
-                android:text="@string/data"
+                android:text="@string/text_calendar_data"
                 android:textColor="#FFFFFF"
                 android:textSize="11dp" />
         </RelativeLayout>
@@ -127,7 +128,7 @@
                 android:layout_marginEnd="69dp"
                 android:layout_marginBottom="4dp"
                 android:layout_toEndOf="@+id/img_clock"
-                android:text="@string/beshim"
+                android:text="@string/text_prayer"
                 android:textColor="#FFFFFF" />
 
             <TextView
@@ -140,7 +141,7 @@
                 android:layout_marginEnd="2dp"
                 android:layout_marginBottom="8dp"
                 android:layout_toEndOf="@+id/img_clock"
-                android:text="@string/ocklock"
+                android:text="@string/text_time_nz"
                 android:textColor="#FFFFFF"
                 android:textSize="11dp" />
 
@@ -154,7 +155,7 @@
         android:layout_marginTop="76dp"
         android:layout_marginEnd="238dp"
         android:layout_marginBottom="5dp"
-        android:text="@string/search"
+        android:text="@string/text_search"
         android:textSize="14dp"
         app:layout_constraintBottom_toTopOf="@+id/ed_Iskat"
         app:layout_constraintEnd_toEndOf="parent"
@@ -190,24 +191,24 @@
         android:layout_marginTop="238dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="1.0">
+        app:layout_constraintTop_toTopOf="parent">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="630dp"
-            android:gravity="center"
-            android:orientation="vertical"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
+            android:gravity="center"
+            android:orientation="vertical"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent">
 
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="374dp"
                 android:layout_height="77dp"
+                android:id="@+id/btn_fast_fud"
+                app:layout_constraintStart_toStartOf="parent"
                 android:background="@drawable/radious_shape"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent">
@@ -222,7 +223,7 @@
                     app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
-                    android:layout_width="88dp"
+                    android:layout_width="150dp"
                     android:layout_height="21dp"
                     android:layout_marginLeft="97dp"
                     android:text="@string/fast_fud"
@@ -524,6 +525,8 @@
                     app:layout_constraintTop_toTopOf="parent" />
 
                 <TextView
+                    android:layout_width="135dp"
+                    android:layout_height="wrap_content"
                     android:layout_width="220dp"
                     android:layout_height="20dp"
                     android:layout_marginLeft="97dp"
@@ -610,6 +613,8 @@
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent" />
+                    android:layout_marginLeft="97dp"
+                    android:text="@string/Fruits"/>
 
                 <ImageView
                     android:layout_width="8dp"
@@ -822,5 +827,8 @@
         </LinearLayout>
 
     </ScrollView>
+
+
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

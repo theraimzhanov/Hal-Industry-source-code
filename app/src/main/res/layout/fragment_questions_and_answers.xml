@@ -3,9 +3,9 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#DEDEDE"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".ui.main.questions_and_answers.Questions_and_answersFragment">
-
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/main_toolnar"
         android:layout_width="match_parent"
@@ -41,5 +41,42 @@
             android:textSize="@dimen/text_size_toolbar" />
     </androidx.appcompat.widget.Toolbar>
 
+    <TextView
+        android:id="@+id/tv_questions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:textColor="@color/halal"
+        android:textSize="24dp"
+        android:layout_marginTop="21dp"
+        android:text="@string/answer_otprav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_toolnar" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="374dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="17dp"
+        android:background="@drawable/et_shape_answers"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/tv_questions"
+        app:layout_constraintTop_toBottomOf="@+id/tv_questions">
+   <EditText
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:gravity="start"
+       android:textColorLink="@color/halal"
+       android:hint="@string/hint_text"
+       android:textSize="15dp"
+       android:textColor="@color/halal"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+

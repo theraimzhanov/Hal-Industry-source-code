@@ -7,8 +7,10 @@ import android.view.View
 import android.view.ViewGroup
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
+import com.motion.halal.ui.main.HomeActivity
+import kotlinx.android.synthetic.main.fragment_catalog2.*
 
- open class CatologFragment : BaseFragment(R.layout.fragment_catolog) {
+open class CatologFragment : BaseFragment(R.layout.fragment_catalog2) {
 
 
 
@@ -22,8 +24,14 @@ import com.motion.halal.core.base.BaseFragment
 
     override fun setupUI() {
         super.setupUI()
+        nextCatolog()
 
     }
+     private fun nextCatolog(){
+         btn_fast_fud.setOnClickListener{
+             (activity as HomeActivity).navController.navigate(R.id.action_catologFragment_to_company_directory_Fragment)
+         }
+     }
 
 
 }
