@@ -59,12 +59,9 @@
     <string name="zernoe_zernowyeproducty">Зерно и зерновые продукты</string>
     <string name="Fruits">Фрукты и овощи</string>
     <string name="myed_i_producty_pshelovodstbo">Мёд и продукты пчеловодства</string>
-
     <string name="catalog_directory">Каталог компании</string>
     <string name="answer_otprav">Суроо бериңиз</string>
     <string name="hint_text">Нажмите, чтобы отправить вопрос</string>
-
-
     <string name="country_1">Кыргызстан</string>
     <string name="country_2">Австралия</string>
     <string name="country_3">Азия</string>
@@ -74,6 +71,11 @@
     <string name="country_7">Россия</string>
     <string name="country_8">Северная Америка</string>
     <string name="country_9">Южная Америка</string>
+    <string name="vybrat_theme">Выберите тему</string>
+    <string name="svetlaya_tx">Светлая</string>
+    <string name="theme_otmena_btn">ОТМЕНА</string>
+    <string name="theme_ok_btn">ОК</string>
+    <string name="temnay">Тёмная</string>
     <string name="hint_name" translatable="false">Раимжанов Нурсултан</string>
     <string name="hint_phone" translatable="false">0707 43 43 90</string>
     <string name="hint_gmail" translatable="false">raimjanovnursultan@mail.com</string>

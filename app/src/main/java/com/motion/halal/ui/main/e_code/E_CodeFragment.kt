@@ -30,7 +30,7 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
         }
 
         override fun showConnectedState() {
-initData()
+        initData()
             adapter.setItemClickListener(object :E_Code_Adapter.ItemClickListener{
                 override fun onItemClick(position: Int) {
                  val id =adapter.getList()[position].id

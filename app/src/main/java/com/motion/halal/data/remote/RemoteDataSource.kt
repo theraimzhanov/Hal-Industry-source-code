@@ -24,10 +24,23 @@ class RemoteDataSource(private val apiService: Service) : BaseDataSource() {
         apiService.getAllQuestions()
     }
 
-   suspend fun getAllCodes() = getResult {
-       apiService.getAllCodes()
-   }
+    suspend fun getAllCodes() = getResult {
+        apiService.getAllCodes()
+    }
+
     suspend fun getCodeById(id: Int) = getResult {
         apiService.getCodeByID(id)
+    }
+
+
+
+    suspend fun getAllTime() = getResult {
+     apiService.getAllTimes()
+    }
+    suspend fun getAllDateTime(date:String) = getResult {
+        apiService.getAllDateTime(date)
+    }
+    suspend fun deleteDateTime(date:String) = getResult {
+        apiService.deleteDate(date)
     }
 }

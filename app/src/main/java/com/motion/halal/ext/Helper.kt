@@ -2,6 +2,8 @@ package com.motion.halal.ext
 
 import android.content.Context
 import android.content.SharedPreferences
+import androidx.appcompat.app.AppCompatDelegate
+import kotlinx.android.synthetic.main.theme.*
 import java.util.*
 
 class Helper(var context: Context) {
@@ -18,18 +20,17 @@ class Helper(var context: Context) {
             context.createConfigurationContext(config)
             context.resources.updateConfiguration(config, context.resources.displayMetrics)
         }
+        fun changeTheme(context: Context){
+            val sharedPreferences =
+                context.getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
+            val state = sharedPreferences.getInt("change", 1)
+            if (state == 1) {
+                AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO)
+            } else if (state == 2) {
+                AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES)
+            }
+        }
 
-        fun setLocale(context: Context,key:String,value:Any){
-            val sharedPreferences =context.getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
-            sharedPreferences.edit().apply{
-               putString(key, value.toString())
-               putInt(key, value as Int)
-            }.apply()
-        }
-        fun setChecked(context: Context,key:String): Boolean {
-            val sharedPreferences =context.getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
-            return sharedPreferences.getBoolean(key,false)
-        }
     }
 }
 
