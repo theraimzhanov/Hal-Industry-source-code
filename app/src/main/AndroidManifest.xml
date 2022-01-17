@@ -16,7 +16,6 @@
 
         <activity
             android:name=".ui.main.HomeActivity"
-            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
             android:exported="true" >
 
             <intent-filter>
