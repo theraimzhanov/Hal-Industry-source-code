@@ -7,16 +7,44 @@
     tools:context=".ui.main.HomeActivity">
 
 
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        style="@style/toolbar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:background="@color/halal"
+        android:visibility="visible"
+        tools:ignore="MissingConstraints">
+
+        <ImageView
+            android:id="@+id/toolbar_back"
+            android:visibility="visible"
+            style="@style/back_image" />
+
+        <TextView
+            android:id="@+id/toolbar_text"
+            android:visibility="visible"
+            style="@style/text_toolbar"
+            android:text="@string/catalog"
+            />
+        <ImageView
+            android:id="@+id/toolbar_scanner"
+            android:visibility="visible"
+            style="@style/scanner"/>
+    </androidx.appcompat.widget.Toolbar>
+
+
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/fragmentContainerViewmain"
         android:name="androidx.navigation.fragment.NavHostFragment"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
         android:layout_height="0dp"
         app:defaultNavHost="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
         app:layout_constraintBottom_toTopOf="@+id/bottomNavigationView"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
         app:navGraph="@navigation/main_nav" />
 
 

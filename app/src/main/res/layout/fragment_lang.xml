@@ -7,21 +7,6 @@
     tools:context=".ui.choose.LangFragment">
 
 
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/language_toolbar"
-        style="@style/toolbar"
-        tools:ignore="MissingConstraints">
-
-        <ImageView
-            android:id="@+id/btnBackFromLanguage"
-            style="@style/back_image" />
-
-        <TextView
-            android:id="@+id/text_lang"
-            style="@style/text_toolbar"
-            android:text="@string/text_language"
-            />
-    </androidx.appcompat.widget.Toolbar>
 
     <RadioGroup
         android:id="@+id/group_lang"
@@ -29,9 +14,7 @@
         android:layout_height="0dp"
         android:layout_marginHorizontal="@dimen/recycler_margin_horizontal"
         android:layout_marginTop="@dimen/marginTopRecyclerView"
-        style="@style/constraint"
-
-        app:layout_constraintTop_toBottomOf="@id/language_toolbar"
+     style="@style/center"
         tools:ignore="MissingConstraints">
 
         <RadioButton

@@ -25,6 +25,7 @@ open class ScreenFragment : BaseFragment(R.layout.fragment_screen) {
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().bottomNavigationView.visibility = View.GONE
+        requireActivity().toolbar.visibility = View.GONE
     }
 
     override fun setupUI() {

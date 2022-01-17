@@ -142,9 +142,9 @@
     </fragment>
     <fragment
         android:id="@+id/namazTimeFragment"
-        android:name="com.motion.halal.ui.time.NamazTimeFragment"
+        android:name="com.motion.halal.ui.time.TimeFragment"
         android:label="fragment_namaz_time"
-        tools:layout="@layout/fragment_namaz_time" >
+        tools:layout="@layout/fragment_time" >
         <action
             android:id="@+id/action_namazTimeFragment_to_mainFragment"
             app:destination="@id/mainFragment" />

@@ -12,8 +12,7 @@
     <string name="catalog">Каталог</string>
     <string name="text_calendar_btn">Хижрий</string>
     <string name="text_calendar_data">22 Мухаррам 1443</string>
-    <string name="text_prayer">Бешим</string>
-    <string name="text_time_nz">13:02</string>
+    <string name="text_time_nz">Время намаза</string>
     <string name="text_search">Поищи здесь</string>
     <string name="hint_search">Поиск</string>
     <string name="E_scanner">E кодды</string>
@@ -75,6 +74,20 @@
     <string name="country_7">Россия</string>
     <string name="country_8">Северная Америка</string>
     <string name="country_9">Южная Америка</string>
+    <string name="hint_name" translatable="false">Раимжанов Нурсултан</string>
+    <string name="hint_phone" translatable="false">0707 43 43 90</string>
+    <string name="hint_gmail" translatable="false">raimjanovnursultan@mail.com</string>
+    <string name="hint_password" translatable="false">***********</string>
+    <string name="time_hour" translatable="false">03:32</string>
+    <string name="text_time1" translatable="false">Багымдат</string>
+    <string name="text_startSun" translatable="false">Искупитель</string>
+    <string name="text_time2" translatable="false">Бешим</string>
+    <string name="text_time3" translatable="false">Аср</string>
+    <string name="text_time4" translatable="false">Шам</string>
+    <string name="text_time5" translatable="false">Куптан</string>
+    <string name="text_time6" translatable="false">Тахажжуд</string>
+    <string name="example_time" translatable="false">10:18:24</string>
+    <string name="text_line" translatable="false">_____________________________________</string>
 
 
 </resources>

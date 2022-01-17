@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:background="@color/halal"
-    android:layout_height="match_parent"
+    style="@style/match"
     tools:context=".ui.choose.ScreenFragment">
 
 
@@ -13,8 +12,7 @@
         android:layout_height="wrap_content"
         android:fontFamily="@font/ttv"
         android:src="@drawable/logo_splash_screen"
-        style="@style/constraint"
-        app:layout_constraintTop_toTopOf="parent"
+        style="@style/center"
         tools:ignore="MissingConstraints" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

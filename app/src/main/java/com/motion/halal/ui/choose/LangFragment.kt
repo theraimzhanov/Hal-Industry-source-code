@@ -27,6 +27,9 @@ open class LangFragment : BaseFragment(R.layout.fragment_lang) {
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().bottomNavigationView.visibility = View.GONE
+        requireActivity().toolbar.visibility = View.VISIBLE
+        requireActivity().toolbar_scanner.visibility = View.GONE
+        requireActivity().toolbar_text.text = resources.getString(R.string.text_language)
     }
     override fun setupUI() {
         super.setupUI()
@@ -52,11 +55,11 @@ open class LangFragment : BaseFragment(R.layout.fragment_lang) {
             if (i == R.id.btn_ky) {
                 saveLang("ky")
                 saveChecked(1)
-                text_lang.text = btn_ky.text
+                requireActivity().toolbar_text.text = btn_ky.text
             } else if (i == R.id.btn_ru) {
                 saveLang("ru")
                 saveChecked(2)
-                text_lang.text = btn_ru.text
+                requireActivity().toolbar_text.text = btn_ru.text
             }
         }
     }
@@ -78,7 +81,7 @@ open class LangFragment : BaseFragment(R.layout.fragment_lang) {
 
     private fun navigate() {
         val oneTime = sharedPreferences.getBoolean("oneTime",false)
-        btnBackFromLanguage.setOnClickListener {
+        requireActivity().toolbar_back.setOnClickListener {
           when(oneTime){
            true -> (activity as HomeActivity).navController.navigate(R.id.action_langFragment_to_settingFragment)
            false-> (activity as HomeActivity).navController.navigate(R.id.action_langFragment_to_chooseFragment)

@@ -118,7 +118,7 @@
                 android:layout_marginBottom="@dimen/bottom_text"
                 android:layout_toEndOf="@+id/img_clock"
                 android:fontFamily="@font/ttv"
-                android:text="@string/text_prayer"
+                android:text="@string/text_time_nz"
                 android:textColor="#FFFFFF"
                 android:textSize="@dimen/text_btn_main"
                 android:textStyle="normal" />

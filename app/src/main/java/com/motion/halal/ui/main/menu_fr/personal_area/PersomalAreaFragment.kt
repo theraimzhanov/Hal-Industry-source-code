@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ui.main.HomeActivity
+import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_persomal_area.*
 
 
@@ -20,8 +21,13 @@ class PersomalAreaFragment :BaseFragment(R.layout.fragment_persomal_area) {
         super.setupUI()
         backMenu()
     }
+
+    override fun showBottomNavigation() {
+        super.showBottomNavigation()
+        requireActivity().toolbar_text.text = resources.getString(R.string.text_personal_area)
+    }
     private fun backMenu(){
-        btn_back_menu.setOnClickListener{
+        requireActivity().toolbar_back.setOnClickListener{
             (activity as HomeActivity).navController.navigate(R.id.action_persomalAreaFragment_to_menuFragment)
         }
     }
