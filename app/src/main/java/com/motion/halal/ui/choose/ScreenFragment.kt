@@ -33,13 +33,14 @@ open class ScreenFragment : BaseFragment(R.layout.fragment_screen) {
             requireActivity().getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
         val click = sharedPreferences.getBoolean("click", false)
         Helper.setLang(requireContext())
+        Helper.changeTheme(requireContext())
         Handler().postDelayed({
             when (click) {
                 true -> (activity as HomeActivity).navController.navigate(R.id.action_screenFragment_to_mainFragment)
                 false -> (activity as HomeActivity).navController.navigate(R.id.action_screenFragment_to_chooseFragment)
             }
 
-        }, 2000)
+        }, 1000)
     }
 
     override fun showConnectedState() {

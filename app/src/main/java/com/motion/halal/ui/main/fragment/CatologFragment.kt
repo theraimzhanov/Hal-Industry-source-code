@@ -12,8 +12,6 @@ import kotlinx.android.synthetic.main.fragment_catalog2.*
 
 open class CatologFragment : BaseFragment(R.layout.fragment_catalog2) {
 
-
-
     override fun setupObservers() {
 
     }
@@ -28,9 +26,9 @@ open class CatologFragment : BaseFragment(R.layout.fragment_catalog2) {
 
     }
      private fun nextCatolog(){
-         btn_fast_fud.setOnClickListener{
+         /*btn_fast_fud.setOnClickListener{
              (activity as HomeActivity).navController.navigate(R.id.action_catologFragment_to_company_directory_Fragment)
-         }
+         }*/
          btnBackFromCatalog.setOnClickListener {
              (activity as HomeActivity).navController.navigate(R.id.action_catologFragment_to_mainFragment)
          }

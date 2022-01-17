@@ -1,12 +1,10 @@
 package com.motion.halal.data.remote
 
 import com.motion.halal.data_gson.CodeItem
+import com.motion.halal.data_gson.TimesItem
 import com.motion.halal.helper.Question
 import retrofit2.Response
-import retrofit2.http.Body
-import retrofit2.http.GET
-import retrofit2.http.POST
-import retrofit2.http.Path
+import retrofit2.http.*
 
 interface Service {
 
@@ -24,4 +22,11 @@ interface Service {
 
     @GET("codes/{id}/")
     suspend fun getCodeByID(@Path("id") id:Int):Response<CodeItem>
+
+    @GET("times/time/all/")
+    suspend fun getAllTimes():Response<List<TimesItem>>
+    @GET("/times/time/{date}/")
+    suspend fun getAllDateTime(@Path("date")date:String):Response<TimesItem>
+    @DELETE("/times/time/{date}/")
+    suspend fun deleteDate(@Path("date")date:String):Response<TimesItem>
 }

@@ -13,6 +13,7 @@ class CodeViewModel(private  val repository: CodeRepository): BaseViewModel() {
     private var _code = MutableLiveData<Resource<CodeItem>>()
     private var _code_list = MutableLiveData<Resource<List<CodeItem>>>()
 
+
     fun getCodeID(id:Int) {
         _code = repository.getCodeById(id) as MutableLiveData<Resource<CodeItem>>
     }

@@ -62,7 +62,6 @@ open class CountryFragment : BaseFragment(R.layout.fragment_country) {
 
     private fun setValue() {
         group_country.setOnCheckedChangeListener { radioGroup, i ->
-
             when (i) {
                 R.id.country_1 -> saveLocale(country_1.text.toString(), 1)
                 R.id.country_2 -> saveLocale(country_2.text.toString(), 2)
