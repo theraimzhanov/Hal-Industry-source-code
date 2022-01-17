@@ -58,6 +58,9 @@
         <action
             android:id="@+id/action_menuFragment_to_catologFragment"
             app:destination="@id/catologFragment" />
+        <action
+            android:id="@+id/action_menuFragment_to_companyFragment"
+            app:destination="@id/companyFragment" />
     </fragment>
     <fragment
         android:id="@+id/persomalAreaFragment"
@@ -227,5 +230,14 @@
         <action
             android:id="@+id/action_langFragment_to_settingFragment"
             app:destination="@id/settingFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/companyFragment"
+        android:name="com.motion.halal.ui.main.menu.company.CompanyFragment"
+        android:label="fragment_company"
+        tools:layout="@layout/fragment_company" >
+        <action
+            android:id="@+id/action_companyFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
     </fragment>
 </navigation>
