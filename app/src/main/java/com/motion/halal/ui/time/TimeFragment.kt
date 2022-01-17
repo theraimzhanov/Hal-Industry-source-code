@@ -1,18 +1,19 @@
 package com.motion.halal.ui.time
 
-import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ui.main.HomeActivity
-import kotlinx.android.synthetic.main.fragment_namaz_time.*
+import kotlinx.android.synthetic.main.activity_home.*
 
 
-class NamazTimeFragment : BaseFragment(R.layout.fragment_namaz_time) {
+
+class TimeFragment : BaseFragment(R.layout.fragment_time) {
     override fun setupObservers() {
+    }
+
+    override fun showBottomNavigation() {
+        super.showBottomNavigation()
+        requireActivity().toolbar_text.text = resources.getString(R.string.text_time_nz)
     }
 
     override fun showConnectedState() {
@@ -22,7 +23,7 @@ class NamazTimeFragment : BaseFragment(R.layout.fragment_namaz_time) {
         super.setupUI()
     }
     private fun backMain(){
-        btn_back_main_to_prear.setOnClickListener{
+        requireActivity().toolbar_back.setOnClickListener{
             (activity as HomeActivity).navController.navigate(R.id.action_namazTimeFragment_to_mainFragment)
         }
     }

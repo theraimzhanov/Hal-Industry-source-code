@@ -15,4 +15,6 @@
   
   
     <color name="halal">#0A8791</color>
+    <color name="background_setting_fr">#DEDEDE</color>
+    <color name="colorOfImagePersonal">#FFFF</color>
 </resources>

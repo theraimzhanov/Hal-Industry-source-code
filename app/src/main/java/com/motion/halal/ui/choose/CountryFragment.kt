@@ -21,6 +21,11 @@ open class CountryFragment : BaseFragment(R.layout.fragment_country) {
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().bottomNavigationView.visibility = View.GONE
+        requireActivity().toolbar.visibility = View.VISIBLE
+        requireActivity().toolbar_scanner.visibility = View.GONE
+        requireActivity().toolbar_text.text = resources.getString(R.string.text_country)
+
+
     }
 
     override fun setupObservers() {
@@ -36,11 +41,12 @@ open class CountryFragment : BaseFragment(R.layout.fragment_country) {
         navigate()
         setValue()
         installRadioButton()
+
     }
 
     private fun installRadioButton() {
         val state = sharedPreferences.getInt("position", 0)
-        text_country.text = sharedPreferences.getString("country", "Кыргызстан")
+        requireActivity().toolbar_text.text = sharedPreferences.getString("country", "Кыргызстан")
         when (state) {
             1 -> country_1.isChecked = true
             2 -> country_2.isChecked = true
@@ -73,7 +79,7 @@ open class CountryFragment : BaseFragment(R.layout.fragment_country) {
 
     @SuppressLint("CommitPrefEdits")
     private fun saveLocale(value: String, position: Int) {
-        text_country.text = value
+        requireActivity().toolbar_text.text = value
         sharedPreferences.edit().apply {
             putInt("position", position)
             putString("country", value)
@@ -82,7 +88,7 @@ open class CountryFragment : BaseFragment(R.layout.fragment_country) {
 
     private fun navigate() {
         val oneTime = sharedPreferences.getBoolean("oneTime", false)
-        btnBackFromCountry.setOnClickListener {
+        requireActivity().toolbar_back.setOnClickListener {
             when (oneTime) {
                 true -> (activity as HomeActivity).navController.navigate(R.id.action_countryFragment_to_settingFragment)
 

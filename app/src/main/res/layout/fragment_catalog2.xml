@@ -192,6 +192,7 @@
             app:layout_constraintTop_toTopOf="parent">
 
             <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/btn_fast_fud"
                 android:layout_width="374dp"
                 android:layout_height="77dp"
                 android:background="@drawable/radious_shape"
@@ -211,7 +212,7 @@
                     android:layout_width="88dp"
                     android:layout_height="21dp"
                     android:layout_marginLeft="97dp"
-                    android:text="string/fast_fud"
+                    android:text="Фасфуд"
                     android:textColor="#0A8791"
                     android:textSize="17dp"
                     android:textStyle="normal"

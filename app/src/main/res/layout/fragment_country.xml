@@ -1,34 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".ui.choose.CountryFragment">
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/country_toolbar"
-        style="@style/toolbar"
-        tools:ignore="MissingConstraints">
 
-        <ImageView
-            android:id="@+id/btnBackFromCountry"
-            style="@style/back_image" />
-
-        <TextView
-            android:id="@+id/text_country"
-            style="@style/text_toolbar"
-            android:text="@string/text_country"
-            />
-    </androidx.appcompat.widget.Toolbar>
 
     <RadioGroup
         android:id="@+id/group_country"
+        style="@style/center"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:layout_marginHorizontal="@dimen/recycler_margin_horizontal"
         android:layout_marginTop="@dimen/marginTopRecyclerView"
-        style="@style/constraint"
-        app:layout_constraintTop_toBottomOf="@id/country_toolbar"
+        app:layout_constraintTop_toTopOf="parent"
         tools:ignore="MissingConstraints">
 
         <RadioButton
@@ -46,6 +32,7 @@
             android:text="@string/country_2" />
 
         <View style="@style/view_line" />
+
         <RadioButton
             android:id="@+id/country_3"
             style="@style/radio_btn"
@@ -53,6 +40,7 @@
             android:text="@string/country_3" />
 
         <View style="@style/view_line" />
+
         <RadioButton
             android:id="@+id/country_4"
             style="@style/radio_btn"
@@ -60,6 +48,7 @@
             android:text="@string/country_4" />
 
         <View style="@style/view_line" />
+
         <RadioButton
             android:id="@+id/country_5"
             style="@style/radio_btn"
@@ -67,6 +56,7 @@
             android:text="@string/country_5" />
 
         <View style="@style/view_line" />
+
         <RadioButton
             android:id="@+id/country_6"
             style="@style/radio_btn"
@@ -74,6 +64,7 @@
             android:text="@string/country_6" />
 
         <View style="@style/view_line" />
+
         <RadioButton
             android:id="@+id/country_7"
             style="@style/radio_btn"
@@ -81,6 +72,7 @@
             android:text="@string/country_7" />
 
         <View style="@style/view_line" />
+
         <RadioButton
             android:id="@+id/country_8"
             style="@style/radio_btn"
@@ -88,6 +80,7 @@
             android:text="@string/country_8" />
 
         <View style="@style/view_line" />
+
         <RadioButton
             android:id="@+id/country_9"
             style="@style/radio_btn"

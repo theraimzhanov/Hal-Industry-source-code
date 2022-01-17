@@ -16,7 +16,9 @@ class SettingFragment : BaseFragment(R.layout.fragment_setting) {
     override fun setupUI() {
         super.setupUI()
         navigate()
-
+        requireActivity().toolbar.visibility = View.VISIBLE
+        requireActivity().toolbar_scanner.visibility = View.VISIBLE
+requireActivity().toolbar_text.text = resources.getString(R.string.settings)
     }
     override fun showBottomNavigation() {
         super.showBottomNavigation()
@@ -30,7 +32,7 @@ class SettingFragment : BaseFragment(R.layout.fragment_setting) {
 
     private fun navigate() {
         saveClick(true)
-        btn_back_menu_to_settings.setOnClickListener {
+        requireActivity().toolbar_back.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_settingFragment_to_menuFragment)
         }
         setting_country.setOnClickListener {
@@ -38,9 +40,6 @@ class SettingFragment : BaseFragment(R.layout.fragment_setting) {
         }
         setting_lang.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_settingFragment_to_langFragment)
-        }
-        repair_theme.setOnClickListener {
-
         }
     }
     @SuppressLint("CommitPrefEdits")
