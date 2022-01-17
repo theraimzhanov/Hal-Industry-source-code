@@ -1,37 +1,83 @@
 package com.motion.halal.ui.main.e_code
 
-import android.os.Bundle
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
+import android.util.Log
+import androidx.navigation.NavDirections
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
-import com.motion.halal.data_gson.CodeItem
+
+import com.motion.halal.ext.showMessage
+import com.motion.halal.ext.visible
+import com.motion.halal.network.result.Status
+import com.motion.halal.ui.main.HomeActivity
+import com.motion.halal.ui.main.e_code.adapter.E_Code_Adapter
 import kotlinx.android.synthetic.main.fragment_e_code.*
+import org.koin.android.ext.android.inject
 
 
 open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
 
-     val adapterECode by lazy {
-         E_Code_Adapter()
-     }
+
+    private val viewModel:CodeViewModel by inject()
+    private val adapter:E_Code_Adapter by lazy {
+        E_Code_Adapter()
+    }
+
+
+
         override fun setupObservers() {
 
         }
 
         override fun showConnectedState() {
+initData()
+            adapter.setItemClickListener(object :E_Code_Adapter.ItemClickListener{
+                override fun onItemClick(position: Int) {
+                 val id =adapter.getList()[position].id
+                    val action = E_CodeFragmentDirections.actionECodeFragmentToECodeTextFragment(id)
+                    (activity as HomeActivity).navController.navigate(action)
+                }
 
+            })
         }
 
-         override fun setupUI() {
+    private fun initData() {
+            viewModel.laoding.observe(this,{loading_codes.visible = it})
+            viewModel.getAllCode()
+            viewModel.getAllCode.observe(this,{resource->
+                when (resource.status) {
+                    Status.LOADING -> {
+                        viewModel.laoding.postValue(true)
+                    }
+                    Status.SUCCESS -> {
+                        viewModel.laoding.postValue(false)
+                        resource.data?.let {
+                            if (it.isNotEmpty()){
+                        adapter.setList(resource.data)
+                                Log.d("TAG", "initData:${resource.data[0].code} ")
+                        }
+                            initRecycler()
+                        }
+                        context?.showMessage("Ssssssss")
+                    }
+                    Status.ERROR -> {
+                        viewModel.laoding.postValue(false)
+                        context?.showMessage(resource.message)
+                    }
+                }
+            })
+        }
+
+
+
+    override fun setupUI() {
                  super.setupUI()
-             initRecycler()//
          }
+
      private fun initRecycler() {
-         tec_e_code.layoutManager = LinearLayoutManager(context)
-         tec_e_code.adapter = adapterECode
+         recycler_codes.layoutManager = LinearLayoutManager(context)
+         recycler_codes.adapter = adapter
+
      }
 
 

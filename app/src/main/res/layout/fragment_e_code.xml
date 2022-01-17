@@ -6,6 +6,14 @@
     android:background="#DEDEDE"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".ui.main.e_code.E_CodeFragment">
+<ProgressBar
+    android:id="@+id/loading_codes"
+    style="@style/center"
+    android:indeterminateTint="@color/halal"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:visibility="gone"
+    tools:ignore="MissingConstraints" />
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/main_toolbar"
@@ -182,8 +190,9 @@
 
     <androidx.recyclerview.widget.RecyclerView
         android:layout_width="match_parent"
-        android:id="@+id/tec_e_code"
+        android:id="@+id/recycler_codes"
         android:layout_height="0dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
         android:layout_marginTop="16dp"
         tools:listitem="@layout/list_e_code"
         app:layout_constraintBottom_toBottomOf="parent"

@@ -24,5 +24,10 @@ class RemoteDataSource(private val apiService: Service) : BaseDataSource() {
         apiService.getAllQuestions()
     }
 
-
+   suspend fun getAllCodes() = getResult {
+       apiService.getAllCodes()
+   }
+    suspend fun getCodeById(id: Int) = getResult {
+        apiService.getCodeByID(id)
+    }
 }
