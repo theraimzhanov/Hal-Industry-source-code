@@ -35,7 +35,7 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
     }
     @SuppressLint("ResourceAsColor")
     private fun initData(id:Int) {
-        viewModel.laoding.observe(this,{loading_codes.visible = it})
+      //  viewModel.laoding.observe(this,{loading_codes.visible = it})
             viewModel.getCodeID(id)
         viewModel.get.observe(this,{resource->
             when (resource.status) {

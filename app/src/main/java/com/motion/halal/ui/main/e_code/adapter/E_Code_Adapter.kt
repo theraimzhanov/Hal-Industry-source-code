@@ -9,8 +9,7 @@ import com.motion.halal.R
 import com.motion.halal.data_gson.CodeItem
 
 
-class E_Code_Adapter() :
-    RecyclerView.Adapter<E_Code_Adapter.ECodeViewHolder>() {
+class E_Code_Adapter() : RecyclerView.Adapter<E_Code_Adapter.ECodeViewHolder>() {
 
     private var list: List<CodeItem> = emptyList()
 
@@ -19,9 +18,10 @@ class E_Code_Adapter() :
         notifyDataSetChanged()
     }
 
-fun getList():List<CodeItem>{
-    return list
-}
+    fun getList(): List<CodeItem> {
+        return list
+    }
+
     private lateinit var click: ItemClickListener
 
 
