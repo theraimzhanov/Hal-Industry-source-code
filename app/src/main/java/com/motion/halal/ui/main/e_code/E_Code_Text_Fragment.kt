@@ -41,9 +41,12 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
     }
     @SuppressLint("ResourceAsColor")
     private fun initData(id:Int) {
+
+
         viewModel.laoding.observe(this,{})
             viewModel.getAllCode()
         viewModel.getAllCode.observe(this,{resource->
+
             when (resource.status) {
                 Status.LOADING -> {
                     viewModel.laoding.postValue(true)
