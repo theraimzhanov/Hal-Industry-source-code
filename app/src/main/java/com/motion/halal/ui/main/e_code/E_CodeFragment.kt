@@ -35,7 +35,7 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
 
 initData()
      
-            adapter.setItemClickListener(object :E_Code_Adapter.ItemClickListener{
+            adapter.setItemClickListener(object :ItemClickListener{
                 override fun onItemClick(position: Int) {
                  val id =adapter.getList()[position].id
                     val action = E_CodeFragmentDirections.actionECodeFragmentToECodeTextFragment(id)
