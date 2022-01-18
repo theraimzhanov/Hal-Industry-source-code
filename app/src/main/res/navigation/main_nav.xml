@@ -59,8 +59,8 @@
             android:id="@+id/action_menuFragment_to_catologFragment"
             app:destination="@id/catologFragment" />
         <action
-            android:id="@+id/action_menuFragment_to_companyFragment"
-            app:destination="@id/companyFragment" />
+            android:id="@+id/action_menuFragment_to_certificateFragment"
+            app:destination="@id/certificateFragment" />
     </fragment>
     <fragment
         android:id="@+id/persomalAreaFragment"
@@ -232,12 +232,12 @@
             app:destination="@id/settingFragment" />
     </fragment>
     <fragment
-        android:id="@+id/companyFragment"
-        android:name="com.motion.halal.ui.main.menu.company.CompanyFragment"
-        android:label="fragment_company"
-        tools:layout="@layout/fragment_company" >
+        android:id="@+id/certificateFragment"
+        android:name="com.motion.halal.ui.main.menu.certificate.CertificateFragment"
+        android:label="fragment_certificate"
+        tools:layout="@layout/fragment_certificate" >
         <action
-            android:id="@+id/action_companyFragment_to_menuFragment"
+            android:id="@+id/action_certificateFragment_to_menuFragment"
             app:destination="@id/menuFragment" />
     </fragment>
 </navigation>

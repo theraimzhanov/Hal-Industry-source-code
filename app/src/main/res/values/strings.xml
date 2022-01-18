@@ -13,6 +13,7 @@
     <string name="text_calendar_btn">Хижрий</string>
     <string name="text_calendar_data">22 Мухаррам 1443</string>
     <string name="text_time_nz">Время намаза</string>
+    <string name="sertificate">Об органе по сертификации халяль</string>
     <string name="text_search">Поищи здесь</string>
     <string name="hint_search">Поиск</string>
     <string name="E_scanner">E кодды</string>
@@ -90,6 +91,12 @@
     <string name="text_time6" translatable="false">Тахажжуд</string>
     <string name="example_time" translatable="false">10:18:24</string>
     <string name="text_line" translatable="false">_____________________________________</string>
-
+    <string name="theme_company">Центр развития Халал индустрии. Орган по сертификации</string>
+<string name="certificate1">Центр развития Халал индустрии.
+Орган по сертификации</string>
+<string name="certificate2">Gulftic-ICSC Halal Сертификация "Халяль" для экспорта</string>
+<string name="certificate3">
+ООО «БелХаляль» — официальный орган по сертификации системы Халяль в Республике Беларусь
+</string>
 
 </resources>

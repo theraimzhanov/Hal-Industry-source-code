@@ -13,6 +13,7 @@ import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ext.showMessage
 import com.motion.halal.ext.visible
 import com.motion.halal.network.result.Status
+import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_e__code__text.*
 import kotlinx.android.synthetic.main.fragment_e_code.*
 import org.koin.android.ext.android.inject
@@ -26,6 +27,11 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
     override fun setupObservers() {
     }
 
+    override fun showBottomNavigation() {
+        super.showBottomNavigation()
+        requireActivity().toolbar.visibility = View.VISIBLE
+    }
+
     override fun showConnectedState() {
         initData(args.codeId)
     }
@@ -35,9 +41,12 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
     }
     @SuppressLint("ResourceAsColor")
     private fun initData(id:Int) {
-      //  viewModel.laoding.observe(this,{loading_codes.visible = it})
-            viewModel.getCodeID(id)
-        viewModel.get.observe(this,{resource->
+
+
+        viewModel.laoding.observe(this,{})
+            viewModel.getAllCode()
+        viewModel.getAllCode.observe(this,{resource->
+
             when (resource.status) {
                 Status.LOADING -> {
                     viewModel.laoding.postValue(true)
@@ -45,15 +54,7 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
                 Status.SUCCESS -> {
                     viewModel.laoding.postValue(false)
                     resource.data?.let {
-                      text_text.text = resource.data.code
-                      text_des.text = resource.data.use_description_ky
-                      text_text.text = resource.data.type
-                       when(resource.data.type){
-                           "good"->text_xaram.setBackgroundColor(android.R.color.holo_green_dark)
-                               "doubt"->text_xaram.setBackgroundColor(android.R.color.holo_orange_light)
-                           else->text_xaram.setBackgroundColor(android.R.color.holo_red_dark)
-                       }
-                    }
+                           }
                 }
                 Status.ERROR -> {
                     viewModel.laoding.postValue(false)

@@ -5,6 +5,7 @@ import androidx.navigation.NavDirections
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
+import com.motion.halal.ext.ItemClickListener
 
 import com.motion.halal.ext.showMessage
 import com.motion.halal.ext.visible
@@ -31,12 +32,15 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
 
 
         override fun showConnectedState() {
-        initData()
+
+initData()
+     
             adapter.setItemClickListener(object :E_Code_Adapter.ItemClickListener{
                 override fun onItemClick(position: Int) {
                  val id =adapter.getList()[position].id
                     val action = E_CodeFragmentDirections.actionECodeFragmentToECodeTextFragment(id)
                     (activity as HomeActivity).navController.navigate(action)
+                    Log.d("TAG", "onItemClick:$id ")
                 }
 
             })
@@ -55,7 +59,6 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
                         resource.data?.let {
                             if (it.isNotEmpty()){
                         adapter.setList(resource.data)
-                                Log.d("TAG", "initData:${resource.data[0].code} ")
                         }
                             initRecycler()
                         }
