@@ -6,23 +6,4 @@
     android:orientation="vertical"
     tools:context=".ui.main.e_code.E_Code_Text_Fragment">
 
-  <TextView
-      android:id="@+id/text_text"
-      android:layout_gravity="center"
-      android:layout_width="wrap_content"
-      android:layout_height="wrap_content"
-      />
-    <TextView
-        android:id="@+id/text_des"
-        android:layout_gravity="center"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        />
-    <TextView
-        android:id="@+id/text_xaram"
-        android:layout_gravity="center"
-        android:background="@color/halal"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        />
 </LinearLayout>

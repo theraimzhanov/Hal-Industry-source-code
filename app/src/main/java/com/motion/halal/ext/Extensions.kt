@@ -37,3 +37,6 @@ var View.invisible: Boolean
     set(value) {
         visibility = if (value) View.GONE else View.VISIBLE
     }
+interface ItemClickListener {
+    fun onItemClick(position: Int)
+}

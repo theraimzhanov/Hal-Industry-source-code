@@ -8,6 +8,7 @@
     <string name="text_ru">Русский</string>
     <string name="text_ky">Кыргызча</string>
     <string name="main">Негизги</string>
+    <string name="sertificate">Халал сертификаттоо органы жөнүндө</string>
     <string name="catalog">Каталог</string>
     <string name="text_calendar_btn">Хижрий</string>
     <string name="text_calendar_data">22 Мухаррам 1443</string>
@@ -71,10 +72,20 @@
     <string name="country_7">Россия</string>
     <string name="country_8">Тундук Америка</string>
     <string name="country_9">Туштук Америка</string>
+
+    <string name="theme_company">Халал индустриясын өнүктүрүү борбору. Тастыктоо органы</string>
+
     <string name="vybrat_theme">Теманы тандаңыз</string>
     <string name="svetlaya_tx">Жарык</string>
     <string name="theme_otmena_btn">ЖОК </string>
     <string name="theme_ok_btn">ОК</string>
     <string name="temnay">Караңгы</string>
 
+
+    <string name="certificate1">Халал индустриясын өнүктүрүү борбору.
+Тастыктоо органы</string>
+    <string name="certificate2">Экспортко Gulftic-ICSC Halal Halal сертификаты</string>
+    <string name="certificate3">
+«БелХалал» ЖЧКсы Беларусь Республикасындагы Халал системасын тастыктаган расмий орган болуп саналат
+</string>
 </resources>
