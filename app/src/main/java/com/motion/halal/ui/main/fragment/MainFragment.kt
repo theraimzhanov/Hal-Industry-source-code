@@ -1,10 +1,15 @@
 package com.motion.halal.ui.main.fragment
 
+import android.Manifest
+import android.content.pm.PackageManager
 import android.view.View
 import android.os.Bundle
 import android.widget.SearchView
 import android.widget.Toast
 import android.widget.Toolbar
+import androidx.activity.result.ActivityResultLauncher
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.navigation.fragment.findNavController
 import androidx.navigation.ui.AppBarConfiguration
@@ -14,6 +19,7 @@ import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ui.main.HomeActivity
 import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_main.*
+private lateinit var pLauncher: ActivityResultLauncher<String>
 
 
 open class MainFragment : BaseFragment(R.layout.fragment_main) {
@@ -21,11 +27,13 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
     override fun setupObservers() {
 
     }
+
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().bottomNavigationView.visibility = View.VISIBLE
 
     }
+
     override fun showConnectedState() {
 
     }
@@ -45,10 +53,10 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
         E_cod.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_e_CodeFragment)
         }
-        namaz_taime.setOnClickListener{
+        namaz_taime.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_namazTimeFragment)
         }
-        Izbrannoe.setOnClickListener{
+        Izbrannoe.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_favorite_Fragment)
         }
         btnBackFromMain.setOnClickListener {
@@ -56,12 +64,35 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
         }
 
     }
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        (R.layout.fragment_main)
+        regiterPermissionListener()
+        checkCameraPermission()
+    }
+    private fun checkCameraPermission() {
+        when {
+            ContextCompat.checkSelfPermission(requireContext(), Manifest.permission.CAMERA)
+                    == PackageManager.PERMISSION_GRANTED -> {
+                Toast.makeText(requireContext(), "Camera run", Toast.LENGTH_LONG).show()
+            }
+            /*shouldShowRequestPermissionRationale(Manifest.permission.CAMERA) -> {
+                Toast.makeText(requireContext(), "Уруксат беришиниз керек", Toast.LENGTH_LONG).show()
+            }*/
 
+            else -> {
+                pLauncher.launch(Manifest.permission.CAMERA)
+            }
+        }
+    }
 
-
-
-
-
-
-
+    private fun regiterPermissionListener(){
+        pLauncher = registerForActivityResult(ActivityResultContracts.RequestPermission()){
+            if (it) {
+                Toast.makeText(requireContext(), "Camera run", Toast.LENGTH_LONG).show()
+            }else {
+                Toast.makeText(requireContext(), "Уруксат беришиниз керек ", Toast.LENGTH_LONG).show()
+            }
+        }
+    }
 }

@@ -54,6 +54,7 @@
     <string name="tip_pradukt">Буюмдун түрү</string>
     <string name="kontack_inff">Байланыш маалымат</string>
     <string name="fio">Ф.И.О</string>
+    <string name="fast_fud">Фаст фуды</string>
     <string name="myasoiproducty">Эт жана эт азыктары</string>
     <string name="Sahariconditerskoe">Кант ж-а кондитердик азыктар</string>
     <string name="zernoe_zernowyeproducty">Дан жана дан азыктары</string>
@@ -62,7 +63,6 @@
     <string name="catalog_directory">Компаниянын каталогу</string>
     <string name="answer_otprav">Отправить вопрос</string>
     <string name="hint_text">Суроо берүү үчүн чыкылдатыңыз</string>
-
     <string name="country_1">Кыргызстан</string>
     <string name="country_2">Австралия</string>
     <string name="country_3">Азия</string>
@@ -72,7 +72,15 @@
     <string name="country_7">Россия</string>
     <string name="country_8">Тундук Америка</string>
     <string name="country_9">Туштук Америка</string>
+
     <string name="theme_company">Халал индустриясын өнүктүрүү борбору. Тастыктоо органы</string>
+
+    <string name="vybrat_theme">Теманы тандаңыз</string>
+    <string name="svetlaya_tx">Жарык</string>
+    <string name="theme_otmena_btn">ЖОК </string>
+    <string name="theme_ok_btn">ОК</string>
+    <string name="temnay">Караңгы</string>
+
 
     <string name="certificate1">Халал индустриясын өнүктүрүү борбору.
 Тастыктоо органы</string>
