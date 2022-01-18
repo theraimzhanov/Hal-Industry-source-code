@@ -7,6 +7,7 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.motion.halal.R
 import com.motion.halal.data_gson.CodeItem
+import com.motion.halal.ext.ItemClickListener
 
 
 class E_Code_Adapter() :
@@ -29,9 +30,7 @@ fun getList():List<CodeItem>{
         click = clickListener
     }
 
-    interface ItemClickListener {
-        fun onItemClick(position: Int)
-    }
+
 
     class ECodeViewHolder(itemView: View, clickListener: ItemClickListener) :
         RecyclerView.ViewHolder(itemView) {
@@ -60,7 +59,7 @@ fun getList():List<CodeItem>{
 
     }
 
-    override fun getItemCount() = list.size
+    override fun getItemCount() = list.size-1
 
 
 }

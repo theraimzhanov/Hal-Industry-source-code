@@ -37,6 +37,9 @@ open class MenuFragment : BaseFragment(R.layout.fragment_menu) {
             (activity as HomeActivity).navController.navigate(R.id.action_menuFragment_to_catologFragment)
 
         }
+        btn_sertification_ob.setOnClickListener {
+            (activity as HomeActivity).navController.navigate(R.id.action_menuFragment_to_certificateFragment)
+        }
 
     }
     private fun shareApp() {

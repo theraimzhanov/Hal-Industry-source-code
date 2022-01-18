@@ -12,6 +12,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseActivity
 import com.motion.halal.utils.networkConnectivityChecker.NetworkConnectivityChecker
+import kotlinx.android.synthetic.main.activity_home.*
 
 class HomeActivity : BaseActivity(R.layout.activity_home) {
     lateinit var navController: NavController
@@ -22,6 +23,7 @@ class HomeActivity : BaseActivity(R.layout.activity_home) {
         if (navController != null) {
             bottomNavigationView.setupWithNavController(navController)
        navigat()
+
         }
     }
     private fun navigat() {
