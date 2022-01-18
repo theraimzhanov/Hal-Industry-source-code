@@ -74,11 +74,8 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
         when {
             ContextCompat.checkSelfPermission(requireContext(), Manifest.permission.CAMERA)
                     == PackageManager.PERMISSION_GRANTED -> {
-                Toast.makeText(requireContext(), "Camera run", Toast.LENGTH_LONG).show()
             }
-            /*shouldShowRequestPermissionRationale(Manifest.permission.CAMERA) -> {
-                Toast.makeText(requireContext(), "Уруксат беришиниз керек", Toast.LENGTH_LONG).show()
-            }*/
+
 
             else -> {
                 pLauncher.launch(Manifest.permission.CAMERA)
