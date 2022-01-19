@@ -1,6 +1,7 @@
 package com.motion.halal.ui.time
 
 import android.util.Log
+import android.view.View
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ext.showMessage
@@ -21,6 +22,7 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
 
     override fun showBottomNavigation() {
         super.showBottomNavigation()
+        requireActivity().layout_helper.visibility = View.GONE
         requireActivity().toolbar_text.text = resources.getString(R.string.text_time_nz)
     }
 
@@ -52,10 +54,11 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
     }
     override fun setupUI() {
         super.setupUI()
+        backMain()
     }
     private fun backMain(){
         requireActivity().toolbar_back.setOnClickListener{
-            (activity as HomeActivity).navController.navigate(R.id.action_namazTimeFragment_to_mainFragment)
+            requireActivity().onBackPressed()
         }
     }
 

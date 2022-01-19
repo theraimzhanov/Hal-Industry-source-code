@@ -24,7 +24,8 @@ class ChooseFragment : BaseFragment(R.layout.fragment_choose) {
 
     override fun showBottomNavigation() {
         super.showBottomNavigation()
-        requireActivity().bottomNavigationView.visibility = View.GONE
+        requireActivity().toolbar.visibility = View.GONE
+        requireActivity().layout_helper.visibility = View.GONE
     }
 
 
@@ -44,7 +45,7 @@ class ChooseFragment : BaseFragment(R.layout.fragment_choose) {
             (activity as HomeActivity).navController.navigate(R.id.action_chooseFragment_to_langFragment)
         }
         btnNext.setOnClickListener {
-            saveOnBoard(true)
+            saveOnBoard("1")
             (activity as HomeActivity).navController.navigate(R.id.action_chooseFragment_to_mainFragment)
 
         }
@@ -52,11 +53,11 @@ class ChooseFragment : BaseFragment(R.layout.fragment_choose) {
 
 
     @SuppressLint("CommitPrefEdits")
-    private fun saveOnBoard(click: Boolean) {
+    private fun saveOnBoard(click: String) {
         val sharedPreferences =
             requireActivity().getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
         sharedPreferences.edit().apply {
-            putBoolean("click", click)
+            putString("one", click)
         }.apply()
 
     }

@@ -31,7 +31,7 @@ requireActivity().toolbar_text.text = resources.getString(R.string.settings)
     override fun showConnectedState() {}
 
     private fun navigate() {
-        saveClick(true)
+
         requireActivity().toolbar_back.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_settingFragment_to_menuFragment)
         }
@@ -42,13 +42,5 @@ requireActivity().toolbar_text.text = resources.getString(R.string.settings)
             (activity as HomeActivity).navController.navigate(R.id.action_settingFragment_to_langFragment)
         }
     }
-    @SuppressLint("CommitPrefEdits")
-    private fun saveClick(click: Boolean) {
-        val sharedPreferences =
-            requireActivity().getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
-        sharedPreferences.edit().apply {
-            putBoolean("oneTime", click)
-        }.apply()
 
-    }
 }
