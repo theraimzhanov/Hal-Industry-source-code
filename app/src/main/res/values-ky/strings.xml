@@ -1,22 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-
+    <string name="hint_search">Поиск</string>
     <string name="text_next">Кийинки</string>
     <string name="text_country">Страна</string>
     <string name="text_language">Тил</string>
     <string name="text_language_label">Язык</string>
     <string name="text_country_Label">Страна</string>
     <string name="text_ru">Русский</string>
+    <string name="E_scanner">E кодду</string>
     <string name="txx_calendar">Хижра календары</string>
     <string name="text_ky">Кыргызча</string>
+    <string name="fast_fud">Фаст фуддар</string>
     <string name="main">Негизги</string>
     <string name="sertificate">Халал сертификаттоо органы жөнүндө</string>
     <string name="catalog">Каталог</string>
     <string name="text_calendar_btn">Хижрий</string>
     <string name="text_calendar_data">22 Мухаррам 1443</string>
     <string name="text_search">Бул жерден издөө</string>
-    <string name="hint_search">Издөө</string>
     <string name="E_code_text">E кодду</string>
     <string name="Favorites">Тандалгандар</string>
     <string name="zav_ka">Тиркемелер</string>
@@ -84,7 +85,8 @@
     <string name="theme_ok_btn">ОК</string>
     <string name="temnay">Караңгы</string>
 
-
+    <string name="text_kumon">Күмөн</string>
+    <string name="halal_text">Халал</string>
     <string name="certificate1">Халал индустриясын өнүктүрүү борбору.
 Тастыктоо органы</string>
     <string name="certificate2">Экспортко Gulftic-ICSC Halal Halal сертификаты</string>

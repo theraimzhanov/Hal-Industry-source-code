@@ -1,5 +1,6 @@
 package com.motion.halal.ui.time
 
+import android.view.View
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ext.showMessage
