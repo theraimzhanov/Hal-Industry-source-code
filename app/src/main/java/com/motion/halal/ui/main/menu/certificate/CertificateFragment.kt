@@ -17,6 +17,7 @@ open class CertificateFragment : BaseFragment(R.layout.fragment_certificate) {
         super.showBottomNavigation()
         requireActivity().toolbar_text.text = resources.getString(R.string.sertificate)
         requireActivity().toolbar_scanner.visibility = View.GONE
+
     }
 
     override fun setupObservers() {

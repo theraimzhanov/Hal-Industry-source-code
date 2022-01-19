@@ -2,10 +2,13 @@
 <resources>
 
 
-    <string name="text_country">Мамлекет</string>
     <string name="text_next">Кийинки</string>
+    <string name="text_country">Страна</string>
     <string name="text_language">Тил</string>
+    <string name="text_language_label">Язык</string>
+    <string name="text_country_Label">Страна</string>
     <string name="text_ru">Русский</string>
+    <string name="txx_calendar">Хижра календары</string>
     <string name="text_ky">Кыргызча</string>
     <string name="main">Негизги</string>
     <string name="sertificate">Халал сертификаттоо органы жөнүндө</string>
@@ -72,5 +75,28 @@
     <string name="country_7">Россия</string>
     <string name="country_8">Тундук Америка</string>
     <string name="country_9">Туштук Америка</string>
+
+    <string name="theme_company">Халал индустриясын өнүктүрүү борбору. Тастыктоо органы</string>
+
+    <string name="vybrat_theme">Теманы тандаңыз</string>
+    <string name="svetlaya_tx">Жарык</string>
+    <string name="theme_otmena_btn">ЖОК </string>
+    <string name="theme_ok_btn">ОК</string>
+    <string name="temnay">Караңгы</string>
+
+
+    <string name="certificate1">Халал индустриясын өнүктүрүү борбору.
+Тастыктоо органы</string>
+    <string name="certificate2">Экспортко Gulftic-ICSC Halal Halal сертификаты</string>
+    <string name="certificate3">
+«БелХалал» ЖЧКсы Беларусь Республикасындагы Халал системасын тастыктаган расмий орган болуп саналат
+</string>
+    <string name="industry_halal">Халал индустрия</string>
+    <string name="version_halal">Варсия 2.21.17.24</string>
+    <string name="begin">2021-2022 “Халал индустрия“</string>
+    <string name="lis">
+ЛИЦЕНЗИЯЛАР</string>
+    <string name="text_link_app">Приложениянын ссылкасы</string>
+    <string name="text_to_share">Болушуу</string>
 
 </resources>

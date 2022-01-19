@@ -29,7 +29,7 @@ open class LangFragment : BaseFragment(R.layout.fragment_lang) {
         requireActivity().bottomNavigationView.visibility = View.GONE
         requireActivity().toolbar.visibility = View.VISIBLE
         requireActivity().toolbar_scanner.visibility = View.GONE
-        requireActivity().toolbar_text.text = resources.getString(R.string.text_language)
+        requireActivity().toolbar_text.text = resources.getString(R.string.text_language_label)
     }
     override fun setupUI() {
         super.setupUI()
@@ -55,17 +55,14 @@ open class LangFragment : BaseFragment(R.layout.fragment_lang) {
             if (i == R.id.btn_ky) {
                 saveLang("ky")
                 saveChecked(1)
-                requireActivity().toolbar_text.text = btn_ky.text
             } else if (i == R.id.btn_ru) {
                 saveLang("ru")
                 saveChecked(2)
-                requireActivity().toolbar_text.text = btn_ru.text
             }
         }
     }
     @SuppressLint("CommitPrefEdits")
     private fun saveLang(value: String) {
-
         sharedPreferences.edit().apply {
             putString("lang", value)
         }.apply()
@@ -80,12 +77,8 @@ open class LangFragment : BaseFragment(R.layout.fragment_lang) {
     }
 
     private fun navigate() {
-        val oneTime = sharedPreferences.getBoolean("oneTime",false)
         requireActivity().toolbar_back.setOnClickListener {
-          when(oneTime){
-           true -> (activity as HomeActivity).navController.navigate(R.id.action_langFragment_to_settingFragment)
-           false-> (activity as HomeActivity).navController.navigate(R.id.action_langFragment_to_chooseFragment)
-            }
+            requireActivity().onBackPressed()
         }
         }
     }

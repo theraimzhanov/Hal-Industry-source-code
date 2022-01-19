@@ -26,9 +26,14 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
 
     override fun setupObservers() {
     }
+
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().bottomNavigationView.visibility = View.VISIBLE
+        requireActivity().toolbar.visibility = View.VISIBLE
+        requireActivity().layout_helper.visibility = View.VISIBLE
+        requireActivity().search_.queryHint = resources.getString(R.string.hint_search)
+        requireActivity().toolbar_text.text = resources.getString(R.string.main)
 
     }
 
@@ -51,15 +56,18 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
         E_cod.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_e_CodeFragment)
         }
-        namaz_taime.setOnClickListener {
+        requireActivity().layout_time.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_namazTimeFragment)
         }
         Izbrannoe.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_favorite_Fragment)
         }
-       /* btnBackFromMain.setOnClickListener {
+        requireActivity().toolbar_back.setOnClickListener {
             activity?.finish()
-        }*/
+        }
+        requireActivity().layout_calendar.setOnClickListener {
+            (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_calendarFragment)
+        }
 
     }
     override fun onCreate(savedInstanceState: Bundle?) {

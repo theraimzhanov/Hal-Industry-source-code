@@ -22,10 +22,13 @@
         <action
             android:id="@+id/action_mainFragment_to_favorite_Fragment"
             app:destination="@id/favorite_Fragment" />
+        <action
+            android:id="@+id/action_mainFragment_to_calendarFragment"
+            app:destination="@id/calendarFragment" />
     </fragment>
     <fragment
         android:id="@+id/catologFragment"
-        android:name="com.motion.halal.ui.main.fragment.CatologFragment"
+        android:name="com.motion.halal.ui.main.fragment.CatalogFragment"
         android:label="fragment_catolog"
         tools:layout="@layout/fragment_catalog2">
         <action
@@ -34,6 +37,15 @@
         <action
             android:id="@+id/action_catologFragment_to_mainFragment"
             app:destination="@id/mainFragment" />
+        <action
+            android:id="@+id/action_catologFragment_to_applications_Fragment"
+            app:destination="@id/applications_Fragment" />
+        <action
+            android:id="@+id/action_catologFragment_to_namazTimeFragment"
+            app:destination="@id/namazTimeFragment" />
+        <action
+            android:id="@+id/action_catologFragment_to_calendarFragment"
+            app:destination="@id/calendarFragment" />
     </fragment>
     <fragment
         android:id="@+id/menuFragment"
@@ -133,6 +145,12 @@
         <action
             android:id="@+id/action_e_CodeFragment_to_e_Code_Text_Fragment"
             app:destination="@id/e_Code_Text_Fragment" />
+        <action
+            android:id="@+id/action_e_CodeFragment_to_namazTimeFragment"
+            app:destination="@id/namazTimeFragment" />
+        <action
+            android:id="@+id/action_e_CodeFragment_to_calendarFragment"
+            app:destination="@id/calendarFragment" />
     </fragment>
     <fragment
         android:id="@+id/company_directory_Fragment"
@@ -173,6 +191,12 @@
         <action
             android:id="@+id/action_favorite_Fragment_to_mainFragment"
             app:destination="@id/mainFragment" />
+        <action
+            android:id="@+id/action_favorite_Fragment_to_namazTimeFragment"
+            app:destination="@id/namazTimeFragment" />
+        <action
+            android:id="@+id/action_favorite_Fragment_to_calendarFragment"
+            app:destination="@id/calendarFragment" />
     </fragment>
     <fragment
         android:id="@+id/screenFragment"
@@ -240,4 +264,9 @@
             android:id="@+id/action_certificateFragment_to_menuFragment"
             app:destination="@id/menuFragment" />
     </fragment>
+    <fragment
+        android:id="@+id/calendarFragment"
+        android:name="com.motion.halal.ui.time.CalendarFragment"
+        android:label="fragment_calendar"
+        tools:layout="@layout/fragment_calendar" />
 </navigation>

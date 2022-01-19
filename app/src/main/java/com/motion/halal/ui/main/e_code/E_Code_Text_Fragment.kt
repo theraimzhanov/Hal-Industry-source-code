@@ -23,15 +23,23 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().toolbar.visibility = View.VISIBLE
-        requireActivity().toolbar_text.text = resources.getString(R.string.E_code_text)
+        requireActivity().layout_helper.visibility = View.GONE
+        requireActivity().toolbar_text.text = resources.getString(R.string.E_scanner)
     }
 
     override fun showConnectedState() {
         initData(args.codeId)
     }
 
-    private fun backMethod() {
+    override fun setupUI() {
+        super.setupUI()
+        backMethod()
+    }
 
+    private fun backMethod(){
+    requireActivity().toolbar_back.setOnClickListener {
+        requireActivity().onBackPressed()
+    }
     }
 
     @SuppressLint("ResourceAsColor")

@@ -16,6 +16,7 @@ import com.motion.halal.ui.main.e_code.adapter.E_Code_Adapter
 import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_e__code__text.*
 import kotlinx.android.synthetic.main.fragment_e__code__text.text_haram_red
+import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_e_code.*
 import kotlinx.android.synthetic.main.list_e_code.*
 import org.koin.android.ext.android.inject
@@ -28,13 +29,13 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
     private val adapter:E_Code_Adapter by lazy {
         E_Code_Adapter()
     }
+
     override fun showBottomNavigation() {
         super.showBottomNavigation()
+        requireActivity().layout_helper.visibility = View.VISIBLE
         requireActivity().toolbar.visibility = View.VISIBLE
-        requireActivity().toolbar_text.text = resources.getString(R.string.E_code_text)
+        requireActivity().toolbar_text.text = resources.getString(R.string.E_scanner)
     }
-
-
 
         override fun setupObservers() {
 
@@ -73,7 +74,6 @@ initData()
                             }
                             initRecycler()
                         }
-                        context?.showMessage("Ssssssss")
                     }
                     Status.ERROR -> {
                         viewModel.laoding.postValue(false)
@@ -87,9 +87,19 @@ initData()
 
     override fun setupUI() {
                  super.setupUI()
+        navigate()
          }
 
-     private fun initRecycler() {
+    private fun navigate() {
+        requireActivity().layout_time.setOnClickListener{
+            (activity as HomeActivity).navController.navigate(R.id.action_e_CodeFragment_to_namazTimeFragment)
+        }
+        requireActivity().layout_calendar.setOnClickListener{
+            (activity as HomeActivity).navController.navigate(R.id.action_e_CodeFragment_to_calendarFragment)
+        }
+    }
+
+    private fun initRecycler() {
          recycler_codes.layoutManager = LinearLayoutManager(context)
          recycler_codes.adapter = adapter
 

@@ -4,17 +4,21 @@
 
     <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
     <string name="text_country">Страна</string>
+    <string name="text_country_Label">Страна</string>
     <string name="text_next">Далее</string>
+    <string name="text_language_label">Язык</string>
     <string name="text_language">Язык</string>
     <string name="main">Главный</string>
     <string name="text_ru">Русский</string>
     <string name="text_ky">Кыргызча</string>
+    <string name="txx_calendar">Хижрий календарь</string>
     <string name="catalog">Каталог</string>
     <string name="text_calendar_btn">Хижрий</string>
     <string name="text_calendar_data">22 Мухаррам 1443</string>
     <string name="text_time_nz">Время намаза</string>
     <string name="sertificate">Об органе по сертификации халяль</string>
     <string name="text_search">Поищи здесь</string>
+    <string name="E_scanner">E кодды</string>
     <string name="hint_search">Поиск</string>
     <string name="E_code_text">E кодды</string>
     <string name="Favorites">Избранное</string>
@@ -99,6 +103,14 @@
 <string name="certificate3">
 ООО «БелХаляль» — официальный орган по сертификации системы Халяль в Республике Беларусь
 </string>
+    <string name="text_example_tool" translatable="false">Toolbar</string>
+    <string name="hint_search">Поиск</string>
+    <string name="industry_halal">Халал индустрия</string>
+    <string name="version_halal">Варсия 2.21.17.24</string>
+    <string name="begin">2021-2022 “Халал индустрия“</string>
+    <string name="lis">ЛИЦЕНЗИИ</string>
+    <string name="text_link_app">Ссылка приложении</string>
+    <string name="text_to_share">Поделиться</string>
     <string name="text_kumon">Күмөн</string>
     <string name="halal_text">Халал</string>
 
