@@ -16,7 +16,7 @@
     <string name="sertificate">Об органе по сертификации халяль</string>
     <string name="text_search">Поищи здесь</string>
     <string name="hint_search">Поиск</string>
-    <string name="E_scanner">E кодды</string>
+    <string name="E_code_text">E кодды</string>
     <string name="Favorites">Избранное</string>
     <string name="zav_ka">Заявки</string>
     <string name="menu">Меню</string>
@@ -99,5 +99,7 @@
 <string name="certificate3">
 ООО «БелХаляль» — официальный орган по сертификации системы Халяль в Республике Беларусь
 </string>
+    <string name="text_kumon">Күмөн</string>
+    <string name="halal_text">Халал</string>
 
 </resources>

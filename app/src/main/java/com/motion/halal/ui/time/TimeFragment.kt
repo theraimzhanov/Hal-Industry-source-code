@@ -1,21 +1,23 @@
 package com.motion.halal.ui.time
 
 import android.util.Log
+import androidx.recyclerview.widget.LinearLayoutManager
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ext.showMessage
 import com.motion.halal.ext.visible
 import com.motion.halal.network.result.Status
 import com.motion.halal.ui.main.HomeActivity
-import com.motion.halal.ui.main.e_code.CodeViewModel
-import com.motion.halal.ui.main.e_code.adapter.E_Code_Adapter
 import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_e_code.*
+import kotlinx.android.synthetic.main.fragment_time.*
 import org.koin.android.ext.android.inject
 
 
 class TimeFragment : BaseFragment(R.layout.fragment_time) {
     private val viewModel: TimesViewModel by inject()
+
+
     override fun setupObservers() {
     }
 
@@ -29,9 +31,9 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
     }
 
     private fun initData() {
-       viewModel.laoding.observe(this,{loading_codes.visible = it})
-        viewModel.getAllTime
-        viewModel.getAllTime.observe(this, { resource ->
+       viewModel.laoding.observe(this,{load_time.visible = it})
+        viewModel.getDate("2022-01-16")
+        viewModel.getdataDate.observe(this, { resource ->
           when(resource.status){
               Status.LOADING -> {
                   viewModel.laoding.postValue(true)
@@ -39,6 +41,7 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
               Status.SUCCESS -> {
                   viewModel.laoding.postValue(false)
                   resource.data?.let {
+
 
                   }
                   context?.showMessage("Ssssssss")
@@ -58,6 +61,7 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
             (activity as HomeActivity).navController.navigate(R.id.action_namazTimeFragment_to_mainFragment)
         }
     }
+
 
 
 }

@@ -22,13 +22,6 @@ class Favorite_Fragment : BaseFragment(R.layout.fragment_favorite) {
 
     override fun setupUI() {
         super.setupUI()
-        backMain()
-
-    }
-    private fun backMain(){
-        btn_back_From_Main.setOnClickListener{
-            (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_favorite_Fragment)
-        }
 
 
     }

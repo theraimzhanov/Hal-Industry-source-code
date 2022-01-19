@@ -1,6 +1,7 @@
 package com.motion.halal.ui.main.e_code
 
 import android.util.Log
+import android.view.View
 import androidx.navigation.NavDirections
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.motion.halal.R
@@ -12,7 +13,11 @@ import com.motion.halal.ext.visible
 import com.motion.halal.network.result.Status
 import com.motion.halal.ui.main.HomeActivity
 import com.motion.halal.ui.main.e_code.adapter.E_Code_Adapter
+import kotlinx.android.synthetic.main.activity_home.*
+import kotlinx.android.synthetic.main.fragment_e__code__text.*
+import kotlinx.android.synthetic.main.fragment_e__code__text.text_haram_red
 import kotlinx.android.synthetic.main.fragment_e_code.*
+import kotlinx.android.synthetic.main.list_e_code.*
 import org.koin.android.ext.android.inject
 
 
@@ -22,6 +27,11 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
     private val viewModel:CodeViewModel by inject()
     private val adapter:E_Code_Adapter by lazy {
         E_Code_Adapter()
+    }
+    override fun showBottomNavigation() {
+        super.showBottomNavigation()
+        requireActivity().toolbar.visibility = View.VISIBLE
+        requireActivity().toolbar_text.text = resources.getString(R.string.E_code_text)
     }
 
 
@@ -37,7 +47,7 @@ initData()
      
             adapter.setItemClickListener(object :ItemClickListener{
                 override fun onItemClick(position: Int) {
-                 val id =adapter.getList()[position].id
+                 val id = position             /*  adapter.getList()[position].id*/
                     val action = E_CodeFragmentDirections.actionECodeFragmentToECodeTextFragment(id)
                     (activity as HomeActivity).navController.navigate(action)
                     Log.d("TAG", "onItemClick:$id ")
@@ -59,7 +69,8 @@ initData()
                         resource.data?.let {
                             if (it.isNotEmpty()){
                         adapter.setList(resource.data)
-                        }
+
+                            }
                             initRecycler()
                         }
                         context?.showMessage("Ssssssss")

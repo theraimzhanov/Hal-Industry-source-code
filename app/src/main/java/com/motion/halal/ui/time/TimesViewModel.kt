@@ -28,7 +28,7 @@ class TimesViewModel(private  val repository: TimesRepazitory): BaseViewModel() 
 
     val getAllTime: LiveData<Resource<List<TimesItem>>>
         get() = _time_list
-    val getAllDate: LiveData<Resource<TimesItem>>
+    val getdataDate: LiveData<Resource<TimesItem>>
         get() = _data
     val deleteDate: LiveData<Resource<TimesItem>>
         get() = _delete

@@ -1,138 +1,147 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-   style="@style/match"
-    android:background="@drawable/time_"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/match"
+    android:background="@drawable/time_"
+    android:gravity="center"
+    android:orientation="vertical"
     tools:context=".ui.time.TimeFragment">
 
-  <androidx.constraintlayout.widget.ConstraintLayout
-      android:layout_width="@dimen/cons_time"
-      android:layout_height="@dimen/cons_time"
-      android:background="@drawable/shape_of_time"
-      style="@style/center"
-      tools:ignore="MissingConstraints">
-
-    <TextView
-        android:id="@+id/text_time"
-        style="@style/wrap"
-        android:layout_marginTop="@dimen/marginStartExampleTime"
-        android:gravity="center"
-        android:text="@string/example_time"
-        android:textColor="#F3DC4A"
-        android:textSize="@dimen/day_namaz"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <TextView
-        android:id="@+id/time_line"
-        android:layout_width="match_parent"
+    <ProgressBar
+        android:id="@+id/load_time"
+        style="@style/center"
+        android:indeterminateTint="@color/halal"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/mar_line"
-        android:gravity="center"
-        android:text="@string/text_line"
-        android:textColor="@color/white"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <TextView
-        android:id="@+id/text_time_1"
-        style="@style/text_time"
-        android:text="@string/text_time1"
-        android:layout_marginTop="@dimen/marginTopTime1"
+        android:visibility="gone"
         tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/time_1"
-        style="@style/time_hour"
-        android:layout_marginTop="@dimen/marginTopTime1"
-        tools:ignore="MissingConstraints" />
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="@dimen/cons_time"
+        android:layout_height="@dimen/cons_time"
+        android:background="@drawable/shape_of_time"
+        style="@style/center"
+        tools:ignore="MissingConstraints">
 
-    <TextView
-        android:id="@+id/text_time_startSun"
-        style="@style/text_time"
-        android:layout_marginTop="@dimen/marginTopStartSun"
-        android:text="@string/text_startSun"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/text_time"
+            style="@style/wrap"
+            android:layout_marginTop="@dimen/marginStartExampleTime"
+            android:gravity="center"
+            android:text="@string/example_time"
+            android:textColor="#F3DC4A"
+            android:textSize="@dimen/day_namaz"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
-    <TextView
-        android:id="@+id/time_start_sun"
-        style="@style/time_hour"
-        android:layout_marginTop="@dimen/marginTopStartSun"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/time_line"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/mar_line"
+            android:gravity="center"
+            android:text="@string/text_line"
+            android:textColor="@color/white"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
-    <TextView
-        android:id="@+id/text_time2"
-        style="@style/text_time"
-        android:layout_marginTop="@dimen/marginTopTime2"
-        android:text="@string/text_time2"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/text_time_1"
+            style="@style/text_time"
+            android:text="@string/text_time1"
+            android:layout_marginTop="@dimen/marginTopTime1"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/time_2"
-        style="@style/time_hour"
-        android:layout_marginTop="@dimen/marginTopTime2"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/time_1"
+            style="@style/time_hour"
+            android:layout_marginTop="@dimen/marginTopTime1"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/text_time3"
-        style="@style/text_time"
-        android:layout_marginTop="@dimen/marginTopTime3"
-        android:text="@string/text_time3"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/text_time_startSun"
+            style="@style/text_time"
+            android:layout_marginTop="@dimen/marginTopStartSun"
+            android:text="@string/text_startSun"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/time_3"
-        style="@style/time_hour"
-        android:layout_marginTop="@dimen/marginTopTime3"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/time_start_sun"
+            style="@style/time_hour"
+            android:layout_marginTop="@dimen/marginTopStartSun"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/text_time4"
-    style="@style/text_time"
-        android:layout_marginTop="@dimen/marginTopTime4"
-        android:text="@string/text_time4"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/text_time2"
+            style="@style/text_time"
+            android:layout_marginTop="@dimen/marginTopTime2"
+            android:text="@string/text_time2"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/time_4"
-        style="@style/time_hour"
-        android:layout_marginTop="@dimen/marginTopTime4"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/time_2"
+            style="@style/time_hour"
+            android:layout_marginTop="@dimen/marginTopTime2"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/text_time5"
-        style="@style/text_time"
-        android:layout_marginTop="@dimen/marginTopTime5"
-        android:text="@string/text_time5"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/text_time3"
+            style="@style/text_time"
+            android:layout_marginTop="@dimen/marginTopTime3"
+            android:text="@string/text_time3"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/time_5"
-        style="@style/time_hour"
-        android:layout_marginTop="@dimen/marginTopTime5"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/time_3"
+            style="@style/time_hour"
+            android:layout_marginTop="@dimen/marginTopTime3"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/text_time6"
-        style="@style/text_time"
-        android:layout_marginTop="@dimen/marginTopTime6"
-        android:text="@string/text_time6"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/text_time4"
+            style="@style/text_time"
+            android:layout_marginTop="@dimen/marginTopTime4"
+            android:text="@string/text_time4"
+            tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/time_6"
-        style="@style/time_hour"
-        android:layout_marginTop="@dimen/marginTopTime6"
-        tools:ignore="MissingConstraints" />
+        <TextView
+            android:id="@+id/time_4"
+            style="@style/time_hour"
+            android:layout_marginTop="@dimen/marginTopTime4"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/text_time5"
+            style="@style/text_time"
+            android:layout_marginTop="@dimen/marginTopTime5"
+            android:text="@string/text_time5"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/time_5"
+            style="@style/time_hour"
+            android:layout_marginTop="@dimen/marginTopTime5"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/text_time6"
+            style="@style/text_time"
+            android:layout_marginTop="@dimen/marginTopTime6"
+            android:text="@string/text_time6"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/time_6"
+            style="@style/time_hour"
+            android:layout_marginTop="@dimen/marginTopTime6"
+            tools:ignore="MissingConstraints" />
 
 
-  </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

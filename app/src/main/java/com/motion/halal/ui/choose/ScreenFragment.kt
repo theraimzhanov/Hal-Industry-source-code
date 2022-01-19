@@ -33,7 +33,7 @@ open class ScreenFragment : BaseFragment(R.layout.fragment_screen) {
             requireActivity().getSharedPreferences("sharedPrefs", Context.MODE_PRIVATE)
         val click = sharedPreferences.getBoolean("click", false)
         Helper.setLang(requireContext())
-        Helper.changeTheme(requireContext())
+
         Handler().postDelayed({
             when (click) {
                 true -> (activity as HomeActivity).navController.navigate(R.id.action_screenFragment_to_mainFragment)

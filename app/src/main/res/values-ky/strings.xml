@@ -14,7 +14,7 @@
     <string name="text_calendar_data">22 Мухаррам 1443</string>
     <string name="text_search">Бул жерден издөө</string>
     <string name="hint_search">Издөө</string>
-    <string name="E_scanner">E кодду</string>
+    <string name="E_code_text">E кодду</string>
     <string name="Favorites">Тандалгандар</string>
     <string name="zav_ka">Тиркемелер</string>
     <string name="menu">Меню</string>
@@ -54,7 +54,6 @@
     <string name="tip_pradukt">Буюмдун түрү</string>
     <string name="kontack_inff">Байланыш маалымат</string>
     <string name="fio">Ф.И.О</string>
-    <string name="fast_fud">Фаст фуды</string>
     <string name="myasoiproducty">Эт жана эт азыктары</string>
     <string name="Sahariconditerskoe">Кант ж-а кондитердик азыктар</string>
     <string name="zernoe_zernowyeproducty">Дан жана дан азыктары</string>
@@ -63,6 +62,7 @@
     <string name="catalog_directory">Компаниянын каталогу</string>
     <string name="answer_otprav">Отправить вопрос</string>
     <string name="hint_text">Суроо берүү үчүн чыкылдатыңыз</string>
+
     <string name="country_1">Кыргызстан</string>
     <string name="country_2">Австралия</string>
     <string name="country_3">Азия</string>
@@ -73,19 +73,4 @@
     <string name="country_8">Тундук Америка</string>
     <string name="country_9">Туштук Америка</string>
 
-    <string name="theme_company">Халал индустриясын өнүктүрүү борбору. Тастыктоо органы</string>
-
-    <string name="vybrat_theme">Теманы тандаңыз</string>
-    <string name="svetlaya_tx">Жарык</string>
-    <string name="theme_otmena_btn">ЖОК </string>
-    <string name="theme_ok_btn">ОК</string>
-    <string name="temnay">Караңгы</string>
-
-
-    <string name="certificate1">Халал индустриясын өнүктүрүү борбору.
-Тастыктоо органы</string>
-    <string name="certificate2">Экспортко Gulftic-ICSC Halal Halal сертификаты</string>
-    <string name="certificate3">
-«БелХалал» ЖЧКсы Беларусь Республикасындагы Халал системасын тастыктаган расмий орган болуп саналат
-</string>
 </resources>

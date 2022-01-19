@@ -31,7 +31,7 @@
         <TextView
             android:id="@+id/code_description"
             android:layout_width="245dp"
-            android:layout_height="wrap_content"
+            android:layout_height="40dp"
             android:layout_marginStart="6dp"
             android:layout_marginTop="8dp"
             android:fontFamily="@font/montserrat"
@@ -42,7 +42,7 @@
             app:layout_constraintTop_toTopOf="parent" />
 
         <TextView
-            android:id="@+id/text_x"
+            android:id="@+id/text_red"
             android:layout_width="50dp"
             android:layout_height="20dp"
             android:background="@drawable/btn_e_code_red"
@@ -62,21 +62,21 @@
             android:layout_marginStart="10dp"
             android:background="@drawable/btn_e_code_shape_yellow"
             android:gravity="center"
-            android:text="@string/text_haram"
+            android:text="@string/text_kumon"
             android:textColor="#F6882F"
             android:textSize="12dp"
             app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintStart_toEndOf="@+id/text_x"
+            app:layout_constraintStart_toEndOf="@+id/text_red"
             app:layout_constraintTop_toBottomOf="@+id/e_code_text" />
 
         <TextView
-            android:id="@+id/text_a"
+            android:id="@+id/tv_gr"
             android:layout_width="50dp"
             android:layout_height="20dp"
             android:layout_marginStart="10dp"
             android:background="@drawable/btn_e_code_shape_green"
             android:gravity="center"
-            android:text="@string/text_haram"
+            android:text="@string/halal_text"
             android:textColor="@color/white"
             android:textSize="12dp"
             app:layout_constraintBottom_toBottomOf="parent"

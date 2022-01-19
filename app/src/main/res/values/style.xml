@@ -282,4 +282,19 @@
         <item name="layout_constraintStart_toStartOf">parent</item>
         <item name="layout_constraintTop_toTopOf">parent</item>
     </style>
+    <style name="btn_halal_harm">
+        <item name="android:layout_height">20dp</item>
+        <item name="android:layout_width">50dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">12dp</item>
+       <item name="android:gravity">center</item>
+        <item name="fontFamily">@font/ttv</item>
+
+    </style>
+    <style name="text_e_code_des">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:textSize">16dp</item>
+        <item name="android:textColor">#E40F0F</item>
+    </style>
 </resources>

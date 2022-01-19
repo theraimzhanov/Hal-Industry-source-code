@@ -24,13 +24,10 @@ class EventFragment : BaseFragment(R.layout.fragment_event) {
 
     override fun setupUI() {
         super.setupUI()
-        backMenu()
-    }
-
-    private fun backMenu(){
-        btn_back_menu_to_event.setOnClickListener{
-            (activity as HomeActivity).navController.navigate(R.id.action_eventFragment_to_menuFragment)
-        }
 
     }
+
+
+
+
 }
