@@ -13,24 +13,7 @@
         app:layout_constraintLeft_toLeftOf="parent"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
-        <androidx.appcompat.widget.Toolbar
-            android:id="@+id/main_toolbar"
-            style="@style/toolbar"
-            tools:ignore="MissingConstraints">
 
-            <ImageView
-                android:id="@+id/btnBackFromMain"
-                style="@style/back_image" />
-
-            <TextView
-                android:id="@+id/text_main"
-                style="@style/text_toolbar"
-                android:text="@string/main"
-                />
-            <ImageView
-                android:id="@+id/scanner_main"
-               style="@style/scanner"/>
-        </androidx.appcompat.widget.Toolbar>
 
     <LinearLayout
         android:id="@+id/line_btn"
@@ -40,7 +23,7 @@
         android:orientation="horizontal"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/main_toolbar">
+        app:layout_constraintTop_toTopOf="parent">
 
         <RelativeLayout
             android:layout_width="@dimen/btn_width_main"
@@ -225,7 +208,7 @@
             android:layout_marginEnd="195dp"
             android:layout_marginBottom="@dimen/main_top"
             android:fontFamily="@font/ttv"
-            android:text="@string/E_scanner"
+            android:text="@string/E_code_text"
             android:textColor="#FFFFFF"
             android:textSize="18dp"
             android:textStyle="normal" />

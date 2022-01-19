@@ -6,24 +6,7 @@
     android:background="#DEDEDE"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     tools:context=".ui.main.fragment.MenuFragment">
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/menu_toolbar"
-        style="@style/toolbar"
-        tools:ignore="MissingConstraints">
 
-        <ImageView
-            android:id="@+id/btnBackFromMain"
-            style="@style/back_image" />
-
-        <TextView
-            android:id="@+id/text_menu"
-            style="@style/text_toolbar"
-            android:text="@string/main"
-            />
-        <ImageView
-            android:id="@+id/scanner_menu"
-            style="@style/scanner"/>
-    </androidx.appcompat.widget.Toolbar>
 
 
     <de.hdodenhof.circleimageview.CircleImageView

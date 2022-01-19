@@ -33,10 +33,10 @@ open class MenuFragment : BaseFragment(R.layout.fragment_menu) {
         btn_application.setOnClickListener{
             (activity as HomeActivity).navController.navigate(R.id.action_menuFragment_to_about_applicationFragment)
         }
-        btnBackFromMain.setOnClickListener {
+        /*btnBackFromMain.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_menuFragment_to_catologFragment)
 
-        }
+        }*/
         btn_sertification_ob.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_menuFragment_to_certificateFragment)
         }

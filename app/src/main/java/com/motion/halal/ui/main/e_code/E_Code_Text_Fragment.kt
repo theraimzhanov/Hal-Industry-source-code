@@ -1,28 +1,21 @@
 package com.motion.halal.ui.main.e_code
 
 import android.annotation.SuppressLint
-import android.os.Bundle
-import android.util.Log
-import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
 import android.view.View
-import android.view.ViewGroup
 import androidx.navigation.fragment.navArgs
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
 import com.motion.halal.ext.showMessage
-import com.motion.halal.ext.visible
 import com.motion.halal.network.result.Status
 import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_e__code__text.*
-import kotlinx.android.synthetic.main.fragment_e_code.*
 import org.koin.android.ext.android.inject
 
 
 class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
 
-    private val viewModel:CodeViewModel by inject()
-      val  args:E_Code_Text_FragmentArgs by navArgs()
+    private val viewModel: CodeViewModel by inject()
+    val args: E_Code_Text_FragmentArgs by navArgs()
 
     override fun setupObservers() {
     }
@@ -30,22 +23,24 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().toolbar.visibility = View.VISIBLE
+        requireActivity().toolbar_text.text = resources.getString(R.string.E_code_text)
     }
 
     override fun showConnectedState() {
         initData(args.codeId)
     }
 
-    private fun backMethod(){
+    private fun backMethod() {
 
     }
+
     @SuppressLint("ResourceAsColor")
-    private fun initData(id:Int) {
+    private fun initData(id: Int) {
 
 
-        viewModel.laoding.observe(this,{})
-            viewModel.getAllCode()
-        viewModel.getAllCode.observe(this,{resource->
+        viewModel.laoding.observe(this, {})
+        viewModel.getAllCode()
+        viewModel.getAllCode.observe(this, { resource ->
 
             when (resource.status) {
                 Status.LOADING -> {
@@ -54,7 +49,17 @@ class E_Code_Text_Fragment : BaseFragment(R.layout.fragment_e__code__text) {
                 Status.SUCCESS -> {
                     viewModel.laoding.postValue(false)
                     resource.data?.let {
-                           }
+                        text_code_e_code.text = resource.data[id].code
+                        text_description_e_text.text = resource.data[id].title_ky
+                        tv_zn.text = resource.data[id].damage_description_ky
+                        tv_profit_text.text = resource.data[id].useful_description_ky
+                        tv_use_up_text.text = resource.data[id].use_description_ky
+                        when(resource.data[id].type){
+                            "doubt"->text_kumon.setBackgroundResource(R.drawable.yellowbacr)
+                            "good"->tv_hala_text.setBackgroundResource(R.drawable.greenbacr)
+                            "harm "->text_haram_red.setBackgroundResource(R.drawable.redbacr)
+                        }
+                    }
                 }
                 Status.ERROR -> {
                     viewModel.laoding.postValue(false)

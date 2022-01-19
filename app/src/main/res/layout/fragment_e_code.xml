@@ -15,22 +15,7 @@
     android:visibility="gone"
     tools:ignore="MissingConstraints" />
 
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/main_toolbar"
-        style="@style/toolbar"
-        tools:ignore="MissingConstraints">
 
-    <ImageView
-        android:id="@+id/btnBackFromEcode"
-        style="@style/back_image" />
-
-    <TextView
-        style="@style/text_toolbar"
-        android:text="@string/E_scanner"/>
-
-        <ImageView
-            style="@style/scanner" />
-    </androidx.appcompat.widget.Toolbar>
 
 
 
@@ -42,7 +27,7 @@
         android:orientation="horizontal"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/main_toolbar">
+       app:layout_constraintTop_toTopOf="parent" >
 
         <RelativeLayout
             android:layout_width="@dimen/btn_width_main"

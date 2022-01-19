@@ -1,9 +1,180 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     tools:context=".ui.main.e_code.E_Code_Text_Fragment">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:orientation="vertical">
 
-</LinearLayout>
+        <TextView
+            android:id="@+id/text_code_e_code"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="25dp"
+            android:fontFamily="@font/montserraf"
+            android:text="Е105"
+            android:textColor="@color/black"
+            android:textSize="36dp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/text_kumon"
+            style="@style/btn_halal_harm"
+            android:layout_marginStart="77dp"
+            android:layout_marginTop="42dp"
+            android:background="@drawable/btn_e_code_shape_yellow"
+            android:text="@string/text_kumon"
+            android:textColor="#F6882F"
+            app:layout_constraintStart_toEndOf="@+id/text_code_e_code"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_hala_text"
+            style="@style/btn_halal_harm"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="42dp"
+            android:background="@drawable/btn_e_code_shape_green"
+            android:text="@string/halal_text"
+            android:textColor="#00A91D"
+            app:layout_constraintStart_toEndOf="@+id/text_haram_red"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/text_haram_red"
+            style="@style/btn_halal_harm"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="42dp"
+            android:background="@drawable/btn_e_code_red"
+            android:text="@string/text_haram"
+            android:textColor="#FF0000"
+            app:layout_constraintStart_toEndOf="@+id/text_kumon"
+            app:layout_constraintTop_toTopOf="parent" />
+        <TextView
+            android:id="@+id/text_description_e_text"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/ttv"
+            android:textColor="@color/black"
+            android:textSize="14dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/text_code_e_code" />
+
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginStart="17dp"
+            android:layout_marginTop="16dp"
+            android:text="Организмге таасири"
+            android:textColor="@color/black"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/text_description_e_text" />
+
+        <TextView
+            android:id="@+id/textView3"
+            style="@style/text_e_code_des"
+            android:layout_marginTop="15dp"
+            android:text="ЗЫЯН"
+            android:textColor="#D51111"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/textView2"
+            app:layout_constraintTop_toBottomOf="@+id/textView2" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:src="@drawable/line_red"
+            app:layout_constraintStart_toEndOf="@+id/textView3"
+            app:layout_constraintTop_toBottomOf="@+id/textView2" />
+
+        <TextView
+            android:id="@+id/tv_zn"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="15dp"
+            android:fontFamily="@font/ttv"
+            android:textColor="@color/black"
+            android:textSize="14dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView3" />
+
+        <TextView
+            android:id="@+id/tv_paa"
+            style="@style/text_e_code_des"
+            android:layout_marginStart="17dp"
+            android:layout_marginTop="25dp"
+            android:text="ПАЙДА"
+            android:textColor="#17D61F"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_zn" />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:src="@drawable/line_green"
+            app:layout_constraintStart_toEndOf="@+id/tv_paa"
+            app:layout_constraintTop_toBottomOf="@+id/tv_zn" />
+
+        <TextView
+            android:id="@+id/tv_profit_text"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="17dp"
+            android:layout_marginTop="15dp"
+            android:fontFamily="@font/ttv"
+            android:textColor="@color/black"
+            android:textSize="14dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_paa" />
+
+        <TextView
+            android:id="@+id/tv__text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Колдонуу"
+            android:textColor="@color/black"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/tv_profit_text"
+            app:layout_constraintTop_toBottomOf="@+id/tv_profit_text" />
+        <TextView
+            android:id="@+id/tv_use_up_text"
+            android:layout_width="374dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:fontFamily="@font/ttv"
+            android:textColor="@color/black"
+            android:textSize="14dp"
+            android:textStyle="normal"
+            app:layout_constraintStart_toStartOf="@+id/tv__text"
+            app:layout_constraintTop_toBottomOf="@+id/tv__text" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

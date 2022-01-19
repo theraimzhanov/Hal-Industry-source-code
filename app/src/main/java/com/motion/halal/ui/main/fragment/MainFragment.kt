@@ -25,9 +25,7 @@ private lateinit var pLauncher: ActivityResultLauncher<String>
 open class MainFragment : BaseFragment(R.layout.fragment_main) {
 
     override fun setupObservers() {
-
     }
-
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().bottomNavigationView.visibility = View.VISIBLE
@@ -59,9 +57,9 @@ open class MainFragment : BaseFragment(R.layout.fragment_main) {
         Izbrannoe.setOnClickListener {
             (activity as HomeActivity).navController.navigate(R.id.action_mainFragment_to_favorite_Fragment)
         }
-        btnBackFromMain.setOnClickListener {
+       /* btnBackFromMain.setOnClickListener {
             activity?.finish()
-        }
+        }*/
 
     }
     override fun onCreate(savedInstanceState: Bundle?) {
