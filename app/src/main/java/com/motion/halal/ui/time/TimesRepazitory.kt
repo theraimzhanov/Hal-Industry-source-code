@@ -16,14 +16,10 @@ class TimesRepazitory(private val remoDataSource: RemoteDataSource) {
     }
     fun getAllDate(date:String):LiveData<Resource<TimesItem>> = liveData (Dispatchers.IO) {
         emit(Resource.loading(null))
-        val result = remoDataSource.getAllDateTime(date)
+        val result = remoDataSource.getDateTime(date)
         emit(result)
     }
-    fun deleteDate(date:String):LiveData<Resource<TimesItem>> = liveData (Dispatchers.IO) {
-        emit(Resource.loading(null))
-        val result = remoDataSource.deleteDateTime(date)
-        emit(result)
-    }
+
 
 
 }

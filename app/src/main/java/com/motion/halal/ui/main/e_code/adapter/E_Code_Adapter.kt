@@ -32,9 +32,6 @@ class E_Code_Adapter() : RecyclerView.Adapter<E_Code_Adapter.ECodeViewHolder>() 
     }
 
 
-
-
-
     class ECodeViewHolder(itemView: View, clickListener: ItemClickListener) :
         RecyclerView.ViewHolder(itemView) {
         val textViewECode = itemView.findViewById<TextView>(R.id.e_code_text)

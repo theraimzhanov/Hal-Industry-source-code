@@ -44,7 +44,7 @@ open class E_CodeFragment :BaseFragment(R.layout.fragment_e_code) {
 
         override fun showConnectedState() {
 
-initData()
+        initData()
      
             adapter.setItemClickListener(object :ItemClickListener{
                 override fun onItemClick(position: Int) {

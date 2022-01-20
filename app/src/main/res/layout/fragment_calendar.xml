@@ -6,4 +6,29 @@
     android:layout_height="match_parent"
     tools:context=".ui.time.CalendarFragment">
 
+
+    <ProgressBar
+        android:id="@+id/loading_calendar"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:indeterminateTint="@color/halal"
+        android:visibility="gone"
+        android:layout_marginStart="120dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/calendarView"
+        android:layout_width="397dp"
+        android:layout_height="354dp"
+        android:layout_marginStart="31dp"
+        android:layout_marginEnd="32dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/list_calendar"
+        android:layout_marginBottom="100dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>

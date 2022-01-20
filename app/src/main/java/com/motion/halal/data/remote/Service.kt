@@ -27,6 +27,7 @@ interface Service {
     suspend fun getAllTimes():Response<List<TimesItem>>
     @GET("/times/time/{date}/")
     suspend fun getAllDateTime(@Path("date")date:String):Response<TimesItem>
-    @DELETE("/times/time/{date}/")
-    suspend fun deleteDate(@Path("date")date:String):Response<TimesItem>
+
+
+
 }

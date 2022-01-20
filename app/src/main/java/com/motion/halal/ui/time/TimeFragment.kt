@@ -5,6 +5,7 @@ import android.view.View
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.motion.halal.R
 import com.motion.halal.core.base.BaseFragment
+import com.motion.halal.data_gson.TimesItem
 import com.motion.halal.ext.showMessage
 import com.motion.halal.ext.visible
 import com.motion.halal.network.result.Status
@@ -13,6 +14,8 @@ import kotlinx.android.synthetic.main.activity_home.*
 import kotlinx.android.synthetic.main.fragment_e_code.*
 import kotlinx.android.synthetic.main.fragment_time.*
 import org.koin.android.ext.android.inject
+import java.time.LocalDateTime
+import java.time.format.DateTimeFormatter
 
 
 class TimeFragment : BaseFragment(R.layout.fragment_time) {
@@ -34,8 +37,8 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
 
     private fun initData() {
        viewModel.laoding.observe(this,{load_time.visible = it})
-        viewModel.getDate("2022-01-16")
-        viewModel.getdataDate.observe(this, { resource ->
+        viewModel.getDate("date")
+        viewModel.getAllTime.observe(this, { resource ->
           when(resource.status){
               Status.LOADING -> {
                   viewModel.laoding.postValue(true)
@@ -43,6 +46,8 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
               Status.SUCCESS -> {
                   viewModel.laoding.postValue(false)
                   resource.data?.let {
+                  time_1.text = resource.data[id].date
+
 
 
                   }
@@ -64,7 +69,6 @@ class TimeFragment : BaseFragment(R.layout.fragment_time) {
             requireActivity().onBackPressed()
         }
     }
-
 
 
 }
