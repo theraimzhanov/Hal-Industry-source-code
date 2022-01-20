@@ -101,4 +101,14 @@
     <string name="text_link_app">Приложениянын ссылкасы</string>
     <string name="text_to_share">Болушуу</string>
 
+
+
+    <string name="text_time1">Багымдат</string>
+    <string name="text_startSun" >Күндүн чыгуусу</string>
+    <string name="text_time2" >Бешим</string>
+    <string name="text_time3" >Аср</string>
+    <string name="text_time4" >Шам</string>
+    <string name="text_time5" >Куптан</string>
+    <string name="text_time6">Тахажжуд</string>
+
 </resources>

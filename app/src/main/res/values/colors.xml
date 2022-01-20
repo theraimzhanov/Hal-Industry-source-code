@@ -20,4 +20,5 @@
     <color name="green">#00A91D</color>
     <color name="yellow">#F6882F</color>
     <color name="red">#FF0000</color>
+    <color name="time_color">#F3DC4A</color>
 </resources>

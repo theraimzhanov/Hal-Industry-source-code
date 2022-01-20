@@ -7,6 +7,7 @@ import com.motion.halal.data_gson.CodeItem
 import com.motion.halal.data_gson.TimesItem
 import com.motion.halal.network.result.Resource
 import kotlinx.coroutines.Dispatchers
+import java.text.SimpleDateFormat
 
 class TimesRepazitory(private val remoDataSource: RemoteDataSource) {
 
@@ -14,7 +15,7 @@ class TimesRepazitory(private val remoDataSource: RemoteDataSource) {
         emit(Resource.loading(null))
         emit(remoDataSource.getAllTime())
     }
-    fun getAllDate(date:String):LiveData<Resource<TimesItem>> = liveData (Dispatchers.IO) {
+    fun getAllDate(date: String):LiveData<Resource<TimesItem>> = liveData (Dispatchers.IO) {
         emit(Resource.loading(null))
         val result = remoDataSource.getDateTime(date)
         emit(result)

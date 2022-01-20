@@ -1,4 +1,4 @@
-package com.motion.halal.ui.main.fragment
+package com.motion.halal.ui.main.fragment.catolog
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
