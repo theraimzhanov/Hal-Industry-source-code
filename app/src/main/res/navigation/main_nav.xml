@@ -28,7 +28,7 @@
     </fragment>
     <fragment
         android:id="@+id/catologFragment"
-        android:name="com.motion.halal.ui.main.fragment.CatalogFragment"
+        android:name="com.motion.halal.ui.main.fragment.catolog.CatalogFragment"
         android:label="fragment_catolog"
         tools:layout="@layout/fragment_catalog2">
         <action
