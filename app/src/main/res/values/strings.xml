@@ -86,13 +86,13 @@
     <string name="hint_gmail" translatable="false">raimjanovnursultan@mail.com</string>
     <string name="hint_password" translatable="false">***********</string>
     <string name="time_hour" translatable="false">03:32</string>
-    <string name="text_time1" translatable="false">Багымдат</string>
-    <string name="text_startSun" translatable="false">Искупитель</string>
-    <string name="text_time2" translatable="false">Бешим</string>
-    <string name="text_time3" translatable="false">Аср</string>
-    <string name="text_time4" translatable="false">Шам</string>
-    <string name="text_time5" translatable="false">Куптан</string>
-    <string name="text_time6" translatable="false">Тахажжуд</string>
+    <string name="text_time1">Фаджр</string>
+    <string name="text_startSun" >Восход</string>
+    <string name="text_time2" >Зухр</string>
+    <string name="text_time3" >Аср</string>
+    <string name="text_time4" >Магриб</string>
+    <string name="text_time5" >Иша</string>
+    <string name="text_time6">Тахажжуд</string>
     <string name="example_time" translatable="false">10:18:24</string>
     <string name="text_line" translatable="false">_____________________________________</string>
     <string name="theme_company">Центр развития Халал индустрии. Орган по сертификации</string>

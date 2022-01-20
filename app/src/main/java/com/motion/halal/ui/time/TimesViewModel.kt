@@ -3,10 +3,9 @@ package com.motion.halal.ui.time
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import com.motion.halal.core.base.BaseViewModel
-import com.motion.halal.data_gson.CodeItem
 import com.motion.halal.data_gson.TimesItem
 import com.motion.halal.network.result.Resource
-import com.motion.halal.ui.main.e_code.CodeRepository
+import java.text.SimpleDateFormat
 
 class TimesViewModel(private  val repository: TimesRepazitory): BaseViewModel() {
     var laoding = MutableLiveData<Boolean>()
@@ -16,7 +15,7 @@ class TimesViewModel(private  val repository: TimesRepazitory): BaseViewModel() 
     fun getTime() {
         _time_list = repository.getAllTime() as MutableLiveData<Resource<List<TimesItem>>>
     }
-    fun getDate(date:String) {
+    fun getDate(date: String) {
         _data = repository.getAllDate(date) as MutableLiveData<Resource<TimesItem>>
     }
 
