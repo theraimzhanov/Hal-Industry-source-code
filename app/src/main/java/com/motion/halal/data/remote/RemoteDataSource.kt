@@ -31,14 +31,19 @@ class RemoteDataSource(private val apiService: Service) : BaseDataSource() {
     suspend fun getCodeById(id: Int) = getResult {
         apiService.getCodeByID(id)
     }
-
-
-
     suspend fun getAllTime() = getResult {
      apiService.getAllTimes()
     }
     suspend fun getDateTime(date:String) = getResult {
         apiService.getAllDateTime(date)
     }
+
+    suspend fun deleteDateTime(date:String) = getResult {
+        apiService.deleteDate(date)
+    }
+    suspend fun getAllBanner() = getResult {
+        apiService.getAllBanner()
+    }
+
 
 }
