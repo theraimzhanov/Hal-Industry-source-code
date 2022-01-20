@@ -37,10 +37,8 @@ class RemoteDataSource(private val apiService: Service) : BaseDataSource() {
     suspend fun getAllTime() = getResult {
      apiService.getAllTimes()
     }
-    suspend fun getAllDateTime(date:String) = getResult {
+    suspend fun getDateTime(date:String) = getResult {
         apiService.getAllDateTime(date)
     }
-    suspend fun deleteDateTime(date:String) = getResult {
-        apiService.deleteDate(date)
-    }
+
 }
