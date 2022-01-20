@@ -30,6 +30,7 @@ requireActivity().toolbar_text.text = resources.getString(R.string.settings)
     override fun showBottomNavigation() {
         super.showBottomNavigation()
         requireActivity().bottomNavigationView.visibility = View.VISIBLE
+        requireActivity().layout_helper.visibility = View.GONE
 
     }
 
