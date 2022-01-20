@@ -1,5 +1,6 @@
 package com.motion.halal.data.remote
 
+import com.motion.halal.data_gson.BannersItem
 import com.motion.halal.data_gson.CodeItem
 import com.motion.halal.data_gson.TimesItem
 import com.motion.halal.helper.Question
@@ -25,8 +26,12 @@ interface Service {
 
     @GET("times/time/all/")
     suspend fun getAllTimes():Response<List<TimesItem>>
-    @GET("/times/time/{date}/")
+    @GET("times/time/{date}/")
     suspend fun getAllDateTime(@Path("date")date:String):Response<TimesItem>
-    @DELETE("/times/time/{date}/")
+    @DELETE("times/time/{date}/")
     suspend fun deleteDate(@Path("date")date:String):Response<TimesItem>
+
+    @GET("banners/all/")
+    suspend fun getAllBanner():Response<List<BannersItem>>
+
 }

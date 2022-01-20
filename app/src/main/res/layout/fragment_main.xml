@@ -16,20 +16,30 @@
 
 
 
-    <RelativeLayout
-        android:id="@+id/banner"
-        android:layout_width="@dimen/drop_text_btn"
-        android:layout_height="@dimen/banner_height"
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/viewPagerBanner"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
         android:layout_marginTop="@dimen/top_dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
-
-        <ImageView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:src="@drawable/banner" />
-
-    </RelativeLayout>
+        app:layout_constraintTop_toTopOf="parent"/>
+<me.relex.circleindicator.CircleIndicator
+    android:id="@+id/indicator"
+    android:layout_width="0dp"
+    android:layout_height="40dp"
+    app:layout_constraintStart_toStartOf="@id/viewPagerBanner"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintBottom_toBottomOf="@id/viewPagerBanner"/>
+<ProgressBar
+    android:id="@+id/progress_banner"
+    android:layout_width="30dp"
+    android:layout_height="30dp"
+    android:visibility="gone"
+    app:layout_constraintTop_toTopOf="@id/viewPagerBanner"
+    app:layout_constraintBottom_toBottomOf="@id/viewPagerBanner"
+    app:layout_constraintStart_toStartOf="@id/viewPagerBanner"
+    app:layout_constraintEnd_toEndOf="@id/viewPagerBanner"/>
     <RelativeLayout
         android:id="@+id/E_cod"
         android:layout_width="@dimen/drop_text_btn"
@@ -38,7 +48,7 @@
         android:background="@drawable/btn_shape"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/banner">
+        app:layout_constraintTop_toBottomOf="@+id/viewPagerBanner">
 
 
         <ImageView

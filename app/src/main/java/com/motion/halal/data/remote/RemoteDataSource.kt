@@ -31,9 +31,6 @@ class RemoteDataSource(private val apiService: Service) : BaseDataSource() {
     suspend fun getCodeById(id: Int) = getResult {
         apiService.getCodeByID(id)
     }
-
-
-
     suspend fun getAllTime() = getResult {
      apiService.getAllTimes()
     }
@@ -42,5 +39,8 @@ class RemoteDataSource(private val apiService: Service) : BaseDataSource() {
     }
     suspend fun deleteDateTime(date:String) = getResult {
         apiService.deleteDate(date)
+    }
+    suspend fun getAllBanner() = getResult {
+        apiService.getAllBanner()
     }
 }
