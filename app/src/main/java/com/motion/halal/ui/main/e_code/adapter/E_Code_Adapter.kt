@@ -66,12 +66,6 @@ class E_Code_Adapter() : RecyclerView.Adapter<E_Code_Adapter.ECodeViewHolder>() 
             changeBckGround(3,holder.text_haram_reda)
         }
 
-    /*    when(code.type){
-
-            "doubt"->holder.text_kumona.setBackgroundResource(R.drawable.yellowbacr)
-            "good"->holder.tv_hala_texta.setBackgroundResource(R.drawable.greenbacr)
-            "harm "->holder.text_haram_reda.setBackgroundResource(R.drawable.redbacr)
-        }*/
 
     }
     override fun getItemCount() = list.size-1
